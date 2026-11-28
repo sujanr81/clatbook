@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Revision handouts · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "📚", "Revision handouts", "violet" %}
+{% set lede = "A weekly handout every Sunday night and a monthly one on the last day of each month, each with a revision test." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<div class="handout-list">
+  {% for h in handouts %}
+  <a class="card handout-teaser" href="{{ site.base }}/handouts/{{ h.id }}/">
+    <span class="ht-icon" aria-hidden="true">{{ "🗓️" if h.kind == "monthly" else "📅" }}</span>
+    <span><span class="ht-kicker">{{ h.kind|capitalize }}</span><span class="ht-title">{{ h.title }}</span><span class="ht-meta">{{ h.test|length }}-question revision test →</span></span>
+  </a>
+  {% else %}
+  <p class="card empty">📅 The first weekly handout appears on Sunday night.</p>
+  {% endfor %}
+</div>
+</div>
+{% endblock %}

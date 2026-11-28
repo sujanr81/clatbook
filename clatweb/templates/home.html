@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}{{ site.name }} – {{ site.slogan }}: current affairs, GK and legal reasoning{% endblock %}
+{% block content %}
+{% if day %}
+{% set hero_title = "Today's CLAT brief" %}
+{% set hero_lede = "Current affairs, GK, legal reasoning and English in one 25-minute read. Free, every evening, no sign-up." %}
+{% set crumbs = False %}
+{% include "_day.html" %}
+{% else %}
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Welcome</p>
+      <h1>{{ site.name }}</h1>
+      <p class="hero-lede">{{ site.tagline }}. The first day's notes are on their way: they appear every evening at about 11 pm IST.</p>
+    </div>
+    <div class="hero-side">{{ m.countdown(days_left) }}</div>
+  </div>
+</section>
+{% endif %}
+
+<div class="wrap">
+  {% if handout %}
+  <a class="card handout-teaser" href="{{ site.base }}/handouts/{{ handout.id }}/">
+    <span class="ht-icon" aria-hidden="true">📚</span>
+    <span><span class="ht-kicker">Latest revision handout</span><span class="ht-title">{{ handout.title }}</span><span class="ht-meta">with a {{ handout.test|length }}-question revision test →</span></span>
+  </a>
+  {% endif %}
+
+  {% if recent %}
+  <section class="recent">
+    {{ m.section_head("earlier", "🗓️", "Earlier days", "Missed a day? Catch up here.", "slate") }}
+    <div class="day-tiles">{% for d in recent %}{{ m.day_tile(d) }}{% endfor %}</div>
+    <p class="more"><a class="pill-btn" href="{{ site.base }}/archive/">See all days →</a></p>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Terms of use · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, tone = "📜", "slate" %}
+{% set heading = 'Terms of use' %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<article class="card prose">
+  <p><em>Last updated: November 2026</em></p>
+  <ol>
+    <li><strong>Free educational resource.</strong> {{ site.name }} is provided free of charge for exam preparation. It is not official material and is not affiliated with the Consortium of National Law Universities, any law school, any coaching institute or any newspaper.</li>
+    <li><strong>AI-generated content.</strong> Notes, questions and passages are written by an AI model and may contain errors or omissions. They are provided "as is", without any warranty. Always check important facts in the linked official sources. We are not responsible for any loss arising from reliance on this content.</li>
+    <li><strong>Sources and credit.</strong> Notes are based on Press Information Bureau releases (Government of India) and on Wikipedia's Current events portal, which is licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>. Newspaper headlines are shown only as links to the publishers' websites; their content belongs to them.</li>
+    <li><strong>Licence for our text.</strong> Text on this site is available under CC BY-SA 4.0. You may copy and adapt it, including for your own notes and study groups, if you give credit, link back, and share adaptations under the same licence.</li>
+    <li><strong>Practice questions.</strong> Practice and revision questions are for self-study and are not predictions of actual exam questions.</li>
+    <li><strong>Corrections and removal requests.</strong> {% if site.contact %}Write to <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>.{% else %}Contact details will be listed here.{% endif %} We correct mistakes and act on removal requests promptly.</li>
+    <li><strong>Changes.</strong> These terms may be updated; the date above shows the latest version.</li>
+  </ol>
+</article>
+</div>
+{% endblock %}

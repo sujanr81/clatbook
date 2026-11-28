@@ -1,0 +1,786 @@
+{
+ "version": 1,
+ "date": "2026-11-28",
+ "summary": "Today's news highlights significant national developments including the inauguration of Kashi Tamil Sangamam 5.0 in Varanasi, the birth centenary closing ceremony of Bharat Ratna Dr. Bhupen Hazarika, and trade outreach sessions by the Commerce Ministry regarding FTAs. In infrastructure and welfare, Indian Railways achieved a breakthrough in Tunnel No. 10 of the Sivok-Rangpo railway project, while the government launched NAVYA 2.0 for women's skill development and updated the Dr. Ambedkar Medical Aid Scheme. Internationally, France entered a technical recession, New Zealand faced coalition majority shifts, and political changes unfolded in Victoria, Australia.",
+ "motivation": "Consistency is the quiet engine that turns ordinary study hours into extraordinary legal ranks. Focus on understanding core concepts rather than memorizing isolated facts.",
+ "stories": [
+  {
+   "id": "2026-11-28-s1",
+   "headline": "Kashi Tamil Sangamam 5.0 Launched in Varanasi",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "Vice-President C. P. Radhakrishnan inaugurated the fifth edition of Kashi Tamil Sangamam in Varanasi.",
+    "The event celebrates the deep cultural and civilisational links between Tamil Nadu and Kashi.",
+    "Editions of the ancient Tamil classic Thirukkural were released in 50 languages, including 10 foreign languages.",
+    "This year's theme is 'Thirukkural Payilvom – Thirukkural Abhyas Karen'.",
+    "The initiative promotes national unity under the Ek Bharat Shreshtha Bharat framework."
+   ],
+   "why_it_matters": "Crucial for CLAT questions on national integration, government cultural initiatives, and linguistic diversity under the Indian Constitution.",
+   "static_link": "Article 29 and 30 of the Constitution protect cultural and educational rights of linguistic and cultural minorities.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Vice President's Secretariat",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343027"
+   }
+  },
+  {
+   "id": "2026-11-28-s2",
+   "headline": "Centenary Celebrations of Dr. Bhupen Hazarika",
+   "category": "Awards & Honours",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi attended the closing ceremony of Dr. Bhupen Hazarika's birth centenary at Bharat Mandapam.",
+    "Dr. Hazarika was born on September 8, 1926, in Sadiya, Assam, and was famously known as the 'Bard of the Brahmaputra'.",
+    "He was a legendary playback singer, musician, poet, and filmmaker who rooted his art in Assamese folk traditions.",
+    "He received the prestigious Dadasaheb Phalke Award for his contribution to Indian cinema and music.",
+    "He was posthumously conferred the Bharat Ratna, India's highest civilian honor, in 2019."
+   ],
+   "why_it_matters": "Important for static GK questions on recipients of India's highest civilian awards and cultural figures from Northeast India.",
+   "static_link": "The Bharat Ratna award does not carry any monetary grant and is conferred for exceptional service in any field of human endeavor.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343016"
+   }
+  },
+  {
+   "id": "2026-11-28-s3",
+   "headline": "Commerce Ministry Expands Free Trade Agreements Outreach",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "The Ministry of Commerce and Industry organized outreach workshops in Jaipur and Dehradun on Free Trade Agreements (FTAs).",
+    "India's preferential market access has expanded to around USD 70 trillion and is expected to reach USD 85 trillion.",
+    "Commerce Secretary Shri Rajesh Agrawal highlighted global market opportunities for Rajasthan's traditional crafts and textiles.",
+    "The India-UAE CEPA has reduced customs duty on whole cumin seeds to zero, benefiting farmers.",
+    "Export promotion missions aim to assist MSMEs in tapping into international trade networks and cross-border e-commerce."
+   ],
+   "why_it_matters": "Relevant for CLAT economic awareness questions regarding international trade agreements, bilateral pacts, and export economics.",
+   "static_link": "Free Trade Agreements are international treaties that reduce or eliminate barriers to imports and exports between nations.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Commerce & Industry",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342953"
+   }
+  },
+  {
+   "id": "2026-11-28-s4",
+   "headline": "DHTI Conducts Capacity Building for Fiji Defence Officers",
+   "category": "Defence",
+   "region": "India",
+   "notes": [
+    "Phase-I of the maiden Global Leadership Programme in Defence Governance for Fiji officials concluded in Suva.",
+    "The training was organized by the Defence Headquarters Training Institute (DHTI) of India's Ministry of Defence.",
+    "The curriculum covered administrative law, defence procurement, ethics in governance, and artificial intelligence.",
+    "The initiative highlights India's defense diplomacy and commitment to international capacity building.",
+    "The second phase of the training program is scheduled in New Delhi in early 2027."
+   ],
+   "why_it_matters": "Important for questions on India's strategic foreign policy, defense partnerships, and bilateral cooperation with Pacific Island nations.",
+   "static_link": "India follows the policy of SAGAR (Security and Growth for All in the Region) for maritime neighbors and friendly island nations.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Defence",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342998"
+   }
+  },
+  {
+   "id": "2026-11-28-s5",
+   "headline": "CLC Central Interacts with NHAI on Labour Codes Compliance",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "The Chief Labour Commissioner (Central) held a key coordination meeting with senior officials of the NHAI in New Delhi.",
+    "The discussions focused on the effective implementation of the new Labour Codes, 2020 across infrastructure projects.",
+    "Topics included registration of contractors, welfare of inter-State migrant workers, and digital compliance platforms.",
+    "Immediate reporting of accidents under the Occupational Safety, Health and Working Conditions Code was emphasized.",
+    "A joint working group will be established to examine statutory benefits for women workers at linear project sites."
+   ],
+   "why_it_matters": "Essential for CLAT legal aptitude and current affairs questions concerning labor laws, workplace safety, and administrative governance.",
+   "static_link": "Labor falls under the Concurrent List (List III, Schedule VII) of the Indian Constitution, allowing both Parliament and state legislatures to enact laws.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Labour & Employment",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342985"
+   }
+  },
+  {
+   "id": "2026-11-28-s6",
+   "headline": "Sivok-Rangpo Railway Project Breakthrough in Tunnel No. 10",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "Indian Railways completed excavation in the 5.3-km-long Tunnel No. 10 of the Sivok-Rangpo new line project.",
+    "This milestone marks the completion of excavation across all 14 tunnels of the strategic rail project.",
+    "The 45-kilometer rail line connects West Bengal to Sikkim through challenging Himalayan terrain.",
+    "Approximately 86 percent of the entire project route consists of tunnels to navigate the mountainous geography.",
+    "Once fully operational, the project will integrate Sikkim into the national railway network for the first time."
+   ],
+   "why_it_matters": "Important for questions on major national infrastructure projects, connectivity in Northeast India, and engineering milestones.",
+   "static_link": "Indian Railways is divided into several administrative zones, with Northeast Frontier Railway managing connectivity in the northeastern states.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Railways",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343068"
+   }
+  },
+  {
+   "id": "2026-11-28-s7",
+   "headline": "NAVYA 2.0 Launched to Upskill Young Women in India",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launched NAVYA 2.0 in Haridwar, Uttarakhand.",
+    "NAVYA stands for Nurturing Aspirations through Vocational Training for Young Women and Adolescent Girls.",
+    "The scheme is a collaborative effort of the Ministry of Women and Child Development and Ministry of Skill Development.",
+    "The second phase expands coverage to 100 aspirational districts across 24 States and Union Territories.",
+    "Eligibility age has been widened to 16-25 years, focusing on emerging non-traditional job roles like drone assembly and solar installation."
+   ],
+   "why_it_matters": "Crucial for CLAT questions on central welfare schemes, skill development initiatives, and women empowerment goals.",
+   "static_link": "Article 15(3) of the Indian Constitution empowers the State to make special provisions for women and children.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Skill Development and Entrepreneurship",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343109"
+   }
+  },
+  {
+   "id": "2026-11-28-s8",
+   "headline": "Dr. Ambedkar Medical Aid Scheme Revised for SC and ST Patients",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The Dr. Ambedkar Foundation revised its medical aid scheme to assist SC and ST patients with serious ailments.",
+    "Individuals with an annual family income of up to ₹5 lakh are now eligible for financial assistance.",
+    "The scheme provides up to ₹3.50 lakh for life-threatening diseases such as cancer, heart surgery, and organ transplantation.",
+    "100 percent of the estimated treatment cost is released directly to the recognized hospital through digital banking.",
+    "Beneficiaries covered under PM-JAY for renal diseases are also eligible for assistance under specific provisions."
+   ],
+   "why_it_matters": "Relevant for CLAT questions on social justice welfare measures, health rights, and affirmative action policies.",
+   "static_link": "Article 46 of the Directive Principles of State Policy directs the State to promote educational and economic interests of Scheduled Castes and Scheduled Tribes.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Social Justice & Empowerment",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343084"
+   }
+  },
+  {
+   "id": "2026-11-28-s9",
+   "headline": "France's Economy Enters Recession After Two Quarters Decline",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "The French economy has officially contracted for two consecutive quarters, signaling a technical recession.",
+    "Economic downturn in major European nations impacts broader Eurozone financial stability and trade.",
+    "Analysts attribute the contraction to subdued domestic demand and tighter monetary conditions across Europe.",
+    "France remains one of the largest economies within the European Union block.",
+    "Financial authorities are reviewing fiscal policies to stimulate economic growth and recovery."
+   ],
+   "why_it_matters": "Useful for international current affairs questions concerning global macroeconomic trends and major Western economies.",
+   "static_link": "A technical recession is commonly defined as two successive quarters of negative economic growth measured by Gross Domestic Product.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"
+   }
+  },
+  {
+   "id": "2026-11-28-s10",
+   "headline": "Mexico Files Formal Complaint Against US DEA Tip Lines",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Mexican government filed a formal diplomatic complaint against the United States Drug Enforcement Administration.",
+    "The dispute centers on anonymous DEA tip lines established to gather intelligence on Mexican organized crime syndicates.",
+    "Mexico contends that such unilateral foreign intelligence operations infringe upon national sovereignty.",
+    "Bilateral relations face strains over cooperative strategies addressing the ongoing Mexican drug war.",
+    "Diplomatic channels are being utilized to resolve concerns regarding cross-border law enforcement actions."
+   ],
+   "why_it_matters": "Important for international relations questions involving sovereignty disputes and bilateral security tensions.",
+   "static_link": "The principle of sovereign equality of states is a foundational tenet of public international law and the United Nations Charter.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"
+   }
+  },
+  {
+   "id": "2026-11-28-s11",
+   "headline": "New Zealand Coalition Government Drops Below Majority",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Final special vote counts from the 2026 New Zealand general election resulted in the National Party losing two seats.",
+    "The National-ACT-NZ First ruling coalition majority dropped to 65 seats, falling short of a working majority.",
+    "The unexpected shift places the Opportunity Party into a crucial kingmaker legislative position.",
+    "New Zealand's mixed-member proportional electoral system frequently necessitates coalition or minority arrangements.",
+    "Political negotiations are underway to ensure parliamentary stability following the vote recount."
+   ],
+   "why_it_matters": "Relevant for world politics and constitutional governance questions regarding parliamentary democracies and coalition politics.",
+   "static_link": "New Zealand operates under a constitutional monarchy with a unicameral parliament elected through the MMP voting system.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"
+   }
+  },
+  {
+   "id": "2026-11-28-s12",
+   "headline": "Ilia Malinin Sets Figure Skating Short Programme Record",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "American figure skater Ilia Malinin set a new men's short programme world record at the NHK Trophy in Tokyo.",
+    "Malinin scored 114.81 points to surpass Nathan Chen's previous record of 113.97 points set at the 2022 Winter Olympics.",
+    "The competition forms a leg of the prestigious 2026-27 ISU Grand Prix of Figure Skating series.",
+    "Malinin is globally renowned for executing difficult elements such as the quadruple axel in international competition.",
+    "The record-breaking performance solidifies his status as a top contender for upcoming global championships."
+   ],
+   "why_it_matters": "Valuable for sports static GK and current affairs questions regarding international athletic records and world championships.",
+   "static_link": "The International Skating Union governs international ice skating disciplines including figure skating and speed skating.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_27"
+   }
+  },
+  {
+   "id": "2026-11-28-s13",
+   "headline": "Jess Wilson Wins Victorian State Election in Australia",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Liberal leader Jess Wilson won the 2026 Victorian state election, defeating incumbent Labor Premier Ben Carroll.",
+    "The election saw a significant anti-incumbency swing and decline in support for the Labor Party.",
+    "Jess Wilson makes history as the first millennial leader of Victoria and the first female Premier to win a general election.",
+    "The transition of power ends a prolonged period of Labor administration in the Australian state.",
+    "The newly elected government has pledged policy overhauls focusing on economic management and public infrastructure."
+   ],
+   "why_it_matters": "Useful for international political updates and questions regarding government changes in Commonwealth federations.",
+   "static_link": "Australia operates as a federal parliamentary democracy with state governments managing regional public services and policing.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Kashi Tamil Sangamam initiative celebrates the civilisational linkages between Uttar Pradesh and Tamil Nadu.",
+   "type": "Dynamic",
+   "topic": "Culture",
+   "verify": false
+  },
+  {
+   "fact": "Dr. Bhupen Hazarika was posthumously awarded the Bharat Ratna in the year 2019.",
+   "type": "Static",
+   "topic": "Awards",
+   "verify": false
+  },
+  {
+   "fact": "India's preferential market access through Free Trade Agreements has expanded significantly in recent years.",
+   "type": "Dynamic",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Fiji is an island nation located in the South Pacific Ocean with Suva as its capital city.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The four new Labour Codes consolidate numerous central labor enactments into a unified regulatory framework.",
+   "type": "Dynamic",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "The Sivok-Rangpo railway project connects West Bengal directly to the mountainous state of Sikkim.",
+   "type": "Dynamic",
+   "topic": "Infrastructure",
+   "verify": false
+  },
+  {
+   "fact": "NAVYA 2.0 is a joint skilling initiative targeted at empowering young women and adolescent girls across India.",
+   "type": "Dynamic",
+   "topic": "Government Schemes",
+   "verify": false
+  },
+  {
+   "fact": "The Dr. Ambedkar Foundation functions under the administrative control of the Ministry of Social Justice and Empowerment.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "A technical recession is traditionally classified as two consecutive quarters of negative Gross Domestic Product growth.",
+   "type": "Static",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "The International Skating Union is the governing body for competitive ice skating disciplines globally.",
+   "type": "Static",
+   "topic": "Sports",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-11-28-l1",
+   "question": "Is the infrastructure authority liable under the legal principle for the omissions of its sub-contractor?",
+   "options": [
+    "Yes, because principal employers and statutory bodies share supervisory and compliance obligations to ensure contractors adhere to labour safety codes.",
+    "No, because sub-contractors are solely and exclusively responsible for independent labor registration and accident reporting.",
+    "Yes, provided the workers were permanent government employees rather than contractual laborers.",
+    "No, because infrastructure projects are completely exempt from national labor regulations."
+   ],
+   "answer": "A",
+   "explanation": "Under labour governance principles and the Labour Codes, principal organizations undertaking public projects must oversee statutory compliance and safety reporting by all contractors and sub-contractors.",
+   "title": "Labour Compliance and Statutory Obligations",
+   "area": "Labour Law",
+   "principle": "Principal employers engaging contractors for project sites must ensure strict statutory registration, timely licensing, and adherence to occupational safety standards under the applicable Labour Codes.",
+   "facts": "A major national infrastructure authority engaged a sub-contractor for a highway construction project without verifying mandatory statutory licenses under the new Labour Codes. During construction, a serious workplace accident occurred due to a lack of safety gear, and the contractor failed to report it within the statutory timeline. The labour inspector slapped penalties on the authority.",
+   "context": "Relates to the recent coordination meetings between the Chief Labour Commissioner and NHAI regarding Labour Codes implementation and workplace safety.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2343016"
+   }
+  },
+  {
+   "id": "2026-11-28-l2",
+   "question": "Can Ramesh successfully claim financial assistance under the scheme?",
+   "options": [
+    "Yes, because life-threatening medical emergencies exempt applicants from financial ceiling limits.",
+    "No, because his annual family income exceeds the explicit statutory ceiling prescribed by the scheme guidelines.",
+    "Yes, if he submits an affidavit promising to repay the amount in installments.",
+    "No, unless the Supreme Court grants a special medical waiver in writ jurisdiction."
+   ],
+   "answer": "B",
+   "explanation": "Administrative eligibility criteria established under public welfare schemes must be strictly enforced. Since Ramesh's income exceeds the ₹5 lakh ceiling, he does not qualify under the rules.",
+   "title": "State Welfare Schemes and Income Eligibility",
+   "area": "Administrative Law",
+   "principle": "Where a statutory welfare scheme explicitly prescribes an annual family income ceiling as a mandatory eligibility criterion, any applicant exceeding that financial threshold is legally disqualified from claiming financial assistance.",
+   "facts": "Ramesh, whose annual family income is ₹6.5 lakh, applied for financial assistance under the revised Dr. Ambedkar Medical Aid Scheme for a critical surgical procedure. The scheme guidelines clearly state that only Scheduled Caste and Scheduled Tribe patients with an annual family income of up to ₹5 lakh are eligible.",
+   "context": "Relates to the revised Dr. Ambedkar Medical Aid Scheme guidelines specifying income thresholds for medical assistance to SC and ST patients.",
+   "source": {
+    "name": "PIB · Ministry of Commerce & Industry",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342953"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Bridging Civilisations and Borders: The Power of Cultural Diplomacy",
+  "passage": [
+   "Cultural diplomacy has long served as an invisible bridge connecting nations and regions divided by geography yet united by shared history. Initiatives such as the Kashi Tamil Sangamam exemplify how modern statecraft can leverage ancient civilisational bonds to foster robust national integration. By celebrating millennium-old links between Varanasi and Tamil Nadu through linguistic milestones like translating the Thirukkural into numerous global and local tongues, the state attempts to transcend regional alienation. Critics, however, argue that such spectacular cultural pageantry risks being superficial, masking deep-seated economic grievances or contemporary political friction under a veneer of historical nostalgia. They contend that unity forged through festive events is fragile unless anchored in structural equity and mutual respect for federal autonomies. On the flip side, proponents maintain that cultural outreach is not merely symbolic; it acts as a vital psychological anchor that fortifies the concept of a cohesive nation, encapsulated by the philosophy of Ek Bharat Shreshtha Bharat. In an era where regional chauvinism and linguistic friction often threaten the social fabric, systematic cultural exchanges remind citizens of a larger, shared civilisational ethos. Furthermore, expanding this ethos globally through multilingual literary releases projects soft power effectively. Ultimately, while cultural diplomacy cannot replace substantive economic reforms or political dialogue, it plays an indispensable role in cultivating national solidarity. The challenge lies in ensuring that these initiatives remain inclusive dialogues rather than top-down impositions, allowing diverse regional voices to celebrate their unique heritage while participating in a larger national identity."
+  ],
+  "central_argument": "Cultural diplomacy and heritage initiatives are essential tools for reinforcing national unity and civilisational links, provided they complement rather than substitute substantive socio-economic engagement.",
+  "arguments_for": [
+   "1. Cultural initiatives actively reinforce national unity by reminding diverse populations of their shared historical and spiritual roots.",
+   "2. Translating classical texts like the Thirukkural into multiple languages projects national soft power and global cultural heritage.",
+   "3. Systematic exchange programmes help mitigate regional alienation and foster mutual appreciation among distinct linguistic communities."
+  ],
+  "counterpoints": [
+   "1. Large-scale cultural festivals can sometimes be criticized as superficial spectacles that mask underlying economic and political disparities.",
+   "2. There is a risk that state-sponsored cultural integration could impose a majoritarian or monolithic narrative over unique regional identities.",
+   "3. Festive unity without concurrent structural reforms in governance and economic equity remains fragile and short-lived."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Cultural Diplomacy - the exchange of ideas, information, art, and other aspects of culture among nations and their peoples to foster mutual understanding",
+   "Soft Power - the ability to co-opt rather than coerce, shaping the preferences of others through appeal and attraction",
+   "Civilisational Ethos - the characteristic spirit, culture, and beliefs of an advanced human society over a long historical duration",
+   "Federal Autonomy - the right or condition of self-government in local matters by a constituent unit within a federal system",
+   "National Integration - the process of unifying a society so that it functions as a harmonious whole despite internal diversities"
+  ],
+  "questions": [
+   {
+    "id": "2026-11-28-r1",
+    "question": "What is the primary thesis advanced by the author regarding cultural diplomacy?",
+    "options": [
+     "A) It is entirely useless and only serves political propaganda.",
+     "B) It must replace all economic reforms to achieve national harmony.",
+     "C) It is vital for reinforcing unity if paired with structural equity.",
+     "D) It inevitably destroys regional and linguistic diversities."
+    ],
+    "answer": "C",
+    "explanation": "The passage argues that cultural diplomacy is essential for national solidarity provided it complements, rather than substitutes, substantive socio-economic engagement."
+   },
+   {
+    "id": "2026-11-28-r2",
+    "question": "Which of the following can be inferred about the critics' viewpoint from the passage?",
+    "options": [
+     "A) They believe historical ties are completely fictitious.",
+     "B) They fear cultural events might distract from core systemic issues like economic grievances.",
+     "C) They support the immediate translation of all ancient texts into foreign languages.",
+     "D) They want to abolish all regional festivals across the country."
+    ],
+    "answer": "B",
+    "explanation": "The text notes that critics argue such pageantry risks masking deep-seated economic grievances under historical nostalgia."
+   },
+   {
+    "id": "2026-11-28-r3",
+    "question": "What is the overall tone of the passage?",
+    "options": [
+     "A) Highly sarcastic and dismissive",
+     "B) Biased and emotionally charged",
+     "C) Analytical and balanced",
+     "D) Indifferent and detached"
+    ],
+    "answer": "C",
+    "explanation": "The author weighs both sides of cultural initiatives, presenting arguments for and against them in a measured, analytical style."
+   },
+   {
+    "id": "2026-11-28-r4",
+    "question": "As used in the passage, what does the term 'soft power' most closely mean?",
+    "options": [
+     "A) Military might and coercion",
+     "B) Economic sanctions and trade tariffs",
+     "C) The capacity to persuade through cultural and ideological appeal",
+     "D) Strict legal enforcement of constitutional provisions"
+    ],
+    "answer": "C",
+    "explanation": "In political science and the context of the passage, soft power refers to shaping preferences through cultural appeal rather than coercion."
+   },
+   {
+    "id": "2026-11-28-r5",
+    "question": "Which of the following underlying assumptions is made by the author?",
+    "options": [
+     "A) Citizens completely ignore economic policies if they have cultural events.",
+     "B) Shared civilisational heritage has a psychological impact on national cohesion.",
+     "C) Foreign translations of texts have no impact on international relations.",
+     "D) Regional chauvinism can never be overcome by any means."
+    ],
+    "answer": "B",
+    "explanation": "The author assumes that cultural outreach acts as a vital psychological anchor that fortifies national cohesion."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Statecraft",
+   "meaning": "the skill or activity of governing a country, especially in international relations",
+   "pos": "noun",
+   "sentence": "Effective statecraft was displayed through the strategic launch of multi-lingual literary translations.",
+   "synonyms": "manship, diplomacy, governance",
+   "antonyms": "maladministration, ineptitude"
+  },
+  {
+   "word": "Pageantry",
+   "meaning": "elaborate display or ceremony",
+   "pos": "noun",
+   "sentence": "Critics often view massive cultural festivals as mere political pageantry rather than substantive reform.",
+   "synonyms": "spectacle, display, pomp",
+   "antonyms": "simplicity, austerity"
+  },
+  {
+   "word": "Alienation",
+   "meaning": "the state or experience of being isolated from a group or an activity to which one should belong",
+   "pos": "noun",
+   "sentence": "Cultural outreach initiatives are designed to reduce regional alienation among diverse linguistic groups.",
+   "synonyms": "estrangement, isolation, detachment",
+   "antonyms": "integration, inclusion, belonging"
+  },
+  {
+   "word": "Cohesive",
+   "meaning": "characterized by or tending to form a united whole",
+   "pos": "adjective",
+   "sentence": "A cohesive national fabric requires mutual respect for both regional languages and federal principles.",
+   "synonyms": "integrated, united, unified",
+   "antonyms": "fragmented, disjointed, divided"
+  },
+  {
+   "word": "Substantive",
+   "meaning": "having a firm basis in reality and therefore important, meaningful, or considerable",
+   "pos": "adjective",
+   "sentence": "Symbolic gestures must be accompanied by substantive economic policies to benefit marginalized communities.",
+   "synonyms": "meaningful, significant, substantial",
+   "antonyms": "superficial, trivial, symbolic"
+  },
+  {
+   "word": "Chauvinism",
+   "meaning": "exaggerated or aggressive patriotism or biased devotion to any group",
+   "pos": "noun",
+   "sentence": "Regional chauvinism can severely threaten the broader spirit of national harmony and integration.",
+   "synonyms": "jingoism, sectarianism, bigotry",
+   "antonyms": "cosmopolitanism, tolerance, inclusivity"
+  },
+  {
+   "word": "Solidarity",
+   "meaning": "unity or agreement of feeling or action, especially among individuals with a common interest",
+   "pos": "noun",
+   "sentence": "National solidarity is strengthened when citizens appreciate diverse cultural traditions.",
+   "synonyms": "harmony, unity, accord",
+   "antonyms": "discord, disunity, antagonism"
+  },
+  {
+   "word": "Imposition",
+   "meaning": "the action of forcing something unwelcome or unnecessary on someone",
+   "pos": "noun",
+   "sentence": "Care must be taken to ensure that cultural integration programs do not feel like a top-down imposition.",
+   "synonyms": "infliction, burden, enforcement",
+   "antonyms": "choice, voluntary action"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-11-28-q1",
+   "question": "Who inaugurated the fifth edition of Kashi Tamil Sangamam (KTS 5.0) in Varanasi?",
+   "options": [
+    "A) Shri Narendra Modi",
+    "B) Shri C. P. Radhakrishnan",
+    "C) Shri Yogi Adityanath",
+    "D) Shri Piyush Goyal"
+   ],
+   "answer": "B",
+   "explanation": "Vice-President Shri C. P. Radhakrishnan inaugurated the fifth edition of Kashi Tamil Sangamam in Varanasi.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-28-q2",
+   "question": "What is the birth centenary milestone being celebrated for Dr. Bhupen Hazarika?",
+   "options": [
+    "A) 8 September 2026",
+    "B) 29 November 2026",
+    "C) 26 January 2026",
+    "D) 15 August 2026"
+   ],
+   "answer": "A",
+   "explanation": "Dr. Bhupen Hazarika was born on 8 September 1926, and his birth centenary was marked across 2025-2026.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-28-q3",
+   "question": "Which foundation implements the revised Dr. Ambedkar Medical Aid Scheme?",
+   "options": [
+    "A) Dr. Ambedkar Foundation (DAF)",
+    "B) National Scheduled Castes Finance Corporation",
+    "C) Ministry of Health and Family Welfare",
+    "D) Tribal Cooperative Marketing Federation"
+   ],
+   "answer": "A",
+   "explanation": "The Dr. Ambedkar Foundation (DAF) under the Ministry of Social Justice and Empowerment implements the scheme.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-28-q4",
+   "question": "Tunnel No. 10, where excavation was recently completed, belongs to which railway project?",
+   "options": [
+    "A) Udhampur-Srinagar-Baramulla",
+    "B) Sivok-Rangpo New Line Project",
+    "C) Char Dham Railway Project",
+    "D) Bogibeel Rail Link Project"
+   ],
+   "answer": "B",
+   "explanation": "Indian Railways achieved a breakthrough in Tunnel No. 10 of the Sivok-Rangpo broad gauge new line project.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-28-q5",
+   "question": "Which constitutional provision empowers Parliament to regulate recruitment and conditions of service of persons serving the Union?",
+   "options": [
+    "A) Article 309",
+    "B) Article 324",
+    "C) Article 356",
+    "D) Article 246"
+   ],
+   "answer": "A",
+   "explanation": "Article 309 of the Constitution empowers the appropriate Legislature to regulate the recruitment and conditions of service.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-11-28-q6",
+   "question": "Bharat Ratna, India's highest civilian honour, was instituted in which year?",
+   "options": [
+    "A) 1947",
+    "B) 1950",
+    "C) 1954",
+    "D) 1956"
+   ],
+   "answer": "C",
+   "explanation": "The Bharat Ratna award was instituted on January 2, 1954, by the President of India.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-28-q7",
+   "question": "Under the Indian Contract Act, 1872, an agreement not enforceable by law is defined as what?",
+   "options": [
+    "A) Voidable contract",
+    "B) Void agreement",
+    "C) Illegal contract",
+    "D) Contingent contract"
+   ],
+   "answer": "B",
+   "explanation": "Section 2(g) of the Indian Contract Act defines an agreement not enforceable by law as a void agreement.",
+   "section": "Legal",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-28-q8",
+   "question": "According to the Code of Civil Procedure, 1908, 'Res Judicata' implies that:",
+   "options": [
+    "A) A court has no jurisdiction over a foreign national.",
+    "B) No court shall try a suit or issue in which the matter has been directly and substantially in issue in a former suit.",
+    "C) An appeal can be filed without limitation of time.",
+    "D) Arbitration awards are final and binding."
+   ],
+   "answer": "B",
+   "explanation": "Section 11 CPC embodies the doctrine of Res Judicata, preventing the retrial of a previously adjudicated matter.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-11-28-q9",
+   "question": "Choose the synonym for the word 'Pragmatic' as tested in legal contexts.",
+   "options": [
+    "A) Idealistic",
+    "B) Practical",
+    "C) Theoretical",
+    "D) Impractical"
+   ],
+   "answer": "B",
+   "explanation": "Pragmatic means dealing with things sensibly and realistically; a synonym is practical.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-28-q10",
+   "question": "Identify the meaning of the legal term 'Amicus Curiae'.",
+   "options": [
+    "A) Friend of the court",
+    "B) Hostile witness",
+    "C) Accused party",
+    "D) Public prosecutor"
+   ],
+   "answer": "A",
+   "explanation": "Amicus curiae translates literally to 'friend of the court', someone who is not a party to a case but assists the court.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
+   "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Lifting off: on China’s launch of Pakistan’s first astronaut",
+   "url": "https://www.thehindu.com/opinion/editorial/lifting-off-on-chinas-launch-of-pakistans-first-astronaut/article71751065.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Villagers protest as wild elephants continue to roam, damaging crops; all eyes on Monday meeting",
+   "url": "https://www.thehindu.com/news/national/karnataka/villagers-protest-as-wild-elephants-continue-to-roam-damaging-crops-all-eyes-on-monday-meeting/article71754898.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "1,082 students, including 18 PhD scholars, conferred degrees at MAHE convocation in Bengaluru",
+   "url": "https://www.thehindu.com/news/national/karnataka/1082-students-including-18-phd-scholars-conferred-degrees-at-mahe-convocation-in-bengaluru/article71755088.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Three-day science exhibition begins in Karimnagar",
+   "url": "https://www.thehindu.com/news/national/telangana/three-day-science-exhibition-begins-in-karimnagar/article71755004.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "HMWS&SB plans 10-km pipeline network to boost city’s water supply",
+   "url": "https://www.thehindu.com/news/national/telangana/hmwssb-plans-10-km-pipeline-network-to-boost-citys-water-supply/article71754742.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Excise officials seize marijuana, 1,000 kgs of black jaggery and 68 liquor bottles in separate raids",
+   "url": "https://www.thehindu.com/news/national/telangana/excise-officials-seize-marijuana-1000-kgs-of-black-jaggery-and-68-liquor-bottles-in-separate-raids/article71755023.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "‘Mandya risks losing ARAI centre over land delay as A.P. offers 500 acres’",
+   "url": "https://www.thehindu.com/news/national/karnataka/mandya-risks-losing-arai-centre-over-land-delay-as-ap-offers-500-acres/article71755112.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Albania police, protesters clash as thousands rally against the government",
+   "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+   "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+   "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+   "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+   "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
+   "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Explainer: What is Modi's automated takedown law, which has embroiled Meta in a political storm?",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVTZ2bTRUanBuNS1mNExCQzNNSHlnNmhab0pKZjNQM0JhbS1GUEpnaV80UWVzb0JZMkR1RE0wYk03djRVdmdGY0I1ZkF6S3RBOW53Y0dKNU15b1hXTlQ0SlhKYTE3RzBkUUtVMnR1NEtpRk1UclhZcFpOR1VnX2JCeHFDQ291bnZUaWZoU1BuT3Z1NFFWdTlBVHFZMWRnUmg3aGxFRXVpN0Q3Vnl3Qm1UUFQ3Y25XY3BlRmFtaDM1WF95NEVucWR3N2dyVks?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "US disables ship trying to leave Iran, as Tehran vows to confront blockade",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Afghanistan school blast kills 7 students, injures up to 99",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaTNrOUM2bGxPN1JCeFAyRWhrUlJoQWN3TThQTERfMGp5ZGRXNTRWR3paSlp0NHludEZZN3ZrV0hSeFYtcUNCQlFTSlFPbWVZYTNSdUpDbzYtUXQ4OXFEdFhxeG80THotOF80X0lPNmlyRGhzVnhBMWMwZkU1WXNKa2VJOV9SZUlHUTh0WEJTdUdWNVl3czFab2h0UWV6dGVyMjNYLVdjOWZDNzZuYlJ6YjE3VF9sODRyQk5ndlJNem5xeW5SM3loRV9pcmFDYm9OUFg4R29MS0pIcTZRcURZajE5UVVQdmpP?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Vice-President inaugurates fifth edition of Kashi Tamil Sangamam in Varanasi",
+  "PM to participate in Closing Ceremony of Birth Centenary Celebrations of Bharat Ratna Dr. Bhupen Hazarika on 29 November",
+  "Commerce Ministry Organises Series of Workshops on Opportunities Arising from Free Trade Agreements (FTAs)",
+  "Phase-I of DHTI’s first international capacity-building programme for officers of Fiji’s Ministry of Defence & Veteran Affairs concludes at Suva",
+  "Chief Labour Commissioner (Central) engages with National Highways Authority of India to strengthen implementation of Labour Codes and enhance stakeholder consultation",
+  "Indian Railways Achieves Breakthrough in 5.3-km-long Tunnel No. 10 of Sivok-Rangpo New Line Project",
+  "Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar",
+  "SC, ST Patients with Annual Family Income of up to ₹5 Lakh Eligible for Medical Assistance under the Revised Dr. Ambedkar Medical Aid Scheme",
+  "France's economy is contracted for two consecutive quarters and enters into a recession.",
+  "The Mexican government files a formal complaint with the United States regarding the anonymous tip lines set up by the Drug Enforcement Administration to receive information about members of organized crime and officials allegedly linked to them.",
+  "The counting of special votes results in the National Party losing two electorate seats, including one overhang seat. The National–ACT–NZ First coalition government falls below a majority to 65 seats, placing the Opportunity Party into a kingmaker position.",
+  "In figure skating, Ilia Malinin of the United States sets a men's short programme world record with 114.81 points at the NHK Trophy in Tokyo, Japan, surpassing compatriot Nathan Chen's previous record of 113.97 points set at the 2022 Winter Olympics.",
+  "Premier and Labor leader Ben Carroll concedes defeat to Liberal leader Jess Wilson, with preliminary results suggesting a significant decline in the Labor vote. Wilson is set to become the first millennial to lead Victoria, and the first woman to do so by winning a general election."
+ ]
+}

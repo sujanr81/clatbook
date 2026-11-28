@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}About · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, tone = "ℹ️", "slate" %}
+{% set heading = 'About ' ~ site.name ~ '' %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<article class="card prose">
+  <p>{{ site.name }} is a free website for students preparing for the CLAT UG exam. Every evening it publishes a short set of study notes on the day's news: current affairs, GK facts, legal reasoning sets, an English reading passage, new words and a 10-question practice set. Weekly and monthly revision handouts follow.</p>
+  <p>There are no fees, no sign-ups and no adverts.</p>
+
+  <h2>How the notes are made</h2>
+  <ul>
+    <li><strong>Sources.</strong> Notes are written from Government of India press releases published by the <a href="https://pib.gov.in" rel="noopener">Press Information Bureau (PIB)</a> and from Wikipedia's <a href="https://en.wikipedia.org/wiki/Portal:Current_events" rel="noopener">Current events</a> portal. Each story links to its source.</li>
+    <li><strong>Written by AI.</strong> Google's Gemini model picks the most exam-relevant items and writes the notes, questions and reading passages in its own words. Nothing is copied from newspapers.</li>
+    <li><strong>Newspapers.</strong> The "In the press" list only shows headlines from The Hindu, Al Jazeera and Reuters (through Google News), linking to their websites for further reading.</li>
+  </ul>
+
+  <h2>Please verify important facts</h2>
+  <p>AI can get details wrong. Lines it was unsure about are marked <span class="chip warn small">⚠ Verify</span>. Before relying on a fact for an exam, check it in the linked source.</p>
+
+  <h2>How to use it (about 25 minutes a day)</h2>
+  <ol>
+    <li>Read "At a glance", then the India and World stories. Tap <em>Mark as read</em>.</li>
+    <li>Go through the GK facts and say each one aloud once.</li>
+    <li>Solve the legal reasoning sets using only the principle given.</li>
+    <li>Read the passage in under 4 minutes and answer the comprehension questions.</li>
+    <li>Learn the words of the day, then take "Today's 10".</li>
+    <li>On Sunday, do the weekly handout and its revision test.</li>
+  </ol>
+
+  <h2>Reuse</h2>
+  <p>Text on this site is available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>: you may share and adapt it with credit and a link back, under the same licence.</p>
+
+  {% if site.contact %}
+  <h2>Contact</h2>
+  <p>Found a mistake, or want something removed? Email <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>.</p>
+  {% endif %}
+</article>
+</div>
+{% endblock %}

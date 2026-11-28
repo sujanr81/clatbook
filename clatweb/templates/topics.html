@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Topics: current affairs by subject · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "🧭", "Topics", "teal" %}
+{% set lede = "Revise one subject at a time: every story from all days in one place." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<div class="topic-grid">
+  {% for cat, stories in by_cat.items() %}
+  <a class="topic-tile cat-{{ cat|slug }}" href="{{ site.base }}/topics/{{ cat|slug }}/">
+    <span class="tt-emoji" aria-hidden="true">{{ cat|emoji }}</span>
+    <span class="tt-name">{{ cat }}</span>
+    <span class="tt-count">{{ stories|length }} {{ "story" if stories|length == 1 else "stories" }}</span>
+  </a>
+  {% endfor %}
+</div>
+</div>
+{% endblock %}

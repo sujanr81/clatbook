@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Privacy · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, tone = "🔒", "slate" %}
+{% set heading = 'Privacy' %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<article class="card prose">
+  <p><em>Last updated: November 2026</em></p>
+  <p>Many of our readers are under 18, so this site is built to collect nothing about you.</p>
+  <ul>
+    <li><strong>No accounts.</strong> There is no sign-up, no login and no form that asks for your details.</li>
+    <li><strong>No cookies, no adverts, no tracking scripts.</strong></li>
+    <li><strong>Your progress stays on your device.</strong> The stories you mark as read, your practice answers and your word reviews are saved in your browser's local storage. They never leave your device. You can delete them any time from <a href="{{ site.base }}/progress/">My progress</a> → Reset, or by clearing this site's data in your browser.</li>
+    <li><strong>Hosting.</strong> The site is a set of static pages served by GitHub Pages. Like any web host, GitHub may record technical data such as IP addresses in server logs for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub's privacy statement</a>.</li>
+    <li><strong>Links to other sites.</strong> Source and newspaper links take you to other websites, which have their own privacy policies.</li>
+  </ul>
+  <p>If this ever changes (for example, if we add privacy-friendly visitor statistics), this page will say so first.</p>
+  {% if site.contact %}<p>Questions: <a href="mailto:{{ site.contact }}">{{ site.contact }}</a>.</p>{% endif %}
+</article>
+</div>
+{% endblock %}

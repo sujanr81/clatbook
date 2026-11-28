@@ -1,0 +1,118 @@
+{% macro source_link(src) %}
+{% if src and src.url %}<a class="src" href="{{ src.url }}" target="_blank" rel="noopener"><span aria-hidden="true">🔗</span> {{ src.name }}</a>{% endif %}
+{% endmacro %}
+
+{% macro region_chip(region) %}
+<span class="chip region {{ 'r-india' if region == 'India' else 'r-world' }}">{{ "India" if region == "India" else "World" }}</span>
+{% endmacro %}
+
+{% macro section_head(id, icon, title, sub=None, tone="indigo") %}
+<div class="sec-head" id="{{ id }}">
+  <span class="sec-icon tone-{{ tone }}" aria-hidden="true">{{ icon }}</span>
+  <div><h2>{{ title }}</h2>{% if sub %}<p class="sec-sub">{{ sub }}</p>{% endif %}</div>
+</div>
+{% endmacro %}
+
+{% macro story(s, n=None, show_date=False) %}
+<article class="card story cat-{{ s.category|slug }}" id="{{ s.id }}">
+  <div class="story-top">
+    {% if n %}<span class="story-n">{{ n }}</span>{% endif %}
+    <span class="chip cat">{{ s.category|emoji }} {{ s.category }}</span>
+    {{ region_chip(s.region) }}
+    {% if show_date %}<a class="chip date" href="{{ site.base }}/day/{{ s.date }}/{{ s|story_page }}/#{{ s.id }}">{{ s.date|short_date }}</a>{% endif %}
+    {% if s.verify %}<span class="chip warn" title="The AI was not fully sure of a detail here">⚠ Verify</span>{% endif %}
+  </div>
+  <h3>{{ s.headline }}</h3>
+  <ul class="notes">
+    {% for n in s.notes %}<li>{{ n }}</li>{% endfor %}
+  </ul>
+  {% if s.why_it_matters %}<div class="why"><span class="why-label">🎯 Why it matters for CLAT</span><p>{{ s.why_it_matters }}</p></div>{% endif %}
+  {% if s.static_link %}<div class="static"><span class="static-label">📌 Static GK link</span><p>{{ s.static_link }}</p></div>{% endif %}
+  <div class="card-foot">
+    {{ source_link(s.source) }}
+    <button type="button" class="pill-btn js-only mark-read" data-id="{{ s.id }}">Mark as read</button>
+  </div>
+</article>
+{% endmacro %}
+
+{% macro mcq(q, n) %}
+<div class="mcq" id="{{ q.id }}" data-id="{{ q.id }}" data-answer="{{ q.answer }}">
+  <p class="mcq-q"><span class="qn">{{ n }}</span><span>{{ q.question }}</span></p>
+  <div class="mcq-opts" role="group" aria-label="Options">
+    {% for o in q.options %}
+    <button type="button" class="opt" data-letter="{{ letters[loop.index0] }}"><span class="opt-l">{{ letters[loop.index0] }}</span><span class="opt-t">{{ o|opt }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="mcq-expl" hidden><strong>Answer {{ q.answer }}.</strong> {{ q.explanation }}</div>
+</div>
+{% endmacro %}
+
+{% macro quiz(set_id, questions, title=None) %}
+<div class="quiz" data-set="{{ set_id }}">
+  <div class="quiz-bar js-only"><span class="quiz-bar-fill"></span><span class="quiz-bar-text">0 / {{ questions|length }} answered</span></div>
+  {% if title %}<h3 class="quiz-title">{{ title }}</h3>{% endif %}
+  {% for q in questions %}{{ mcq(q, loop.index) }}{% endfor %}
+  <div class="quiz-score" hidden></div>
+  <button type="button" class="pill-btn js-only quiz-reset">↺ Try again</button>
+</div>
+{% endmacro %}
+
+{% macro legal_set(lg, n) %}
+<article class="card legal" id="set-{{ lg.id }}">
+  <div class="story-top"><span class="chip gold">⚖️ {{ lg.area or "Legal reasoning" }}</span></div>
+  <h3>{{ lg.title }}</h3>
+  <div class="principle"><span class="label">Principle</span><p>{{ lg.principle }}</p></div>
+  <div class="facts"><span class="label">Facts</span><p>{{ lg.facts }}</p></div>
+  {{ mcq(lg, n) }}
+  {% if lg.context %}<p class="context"><strong>📰 In the news:</strong> {{ lg.context }}</p>{% endif %}
+  <div class="card-foot">{{ source_link(lg.source) }}</div>
+</article>
+{% endmacro %}
+
+{% macro vocab_card(v, anchor=False) %}
+<div class="card vocab-card" data-word="{{ v.word|lower }}"{% if anchor %} id="w-{{ v.word|slug }}"{% endif %}>
+  <div class="vw"><span class="vw-word">{{ v.word }}</span>{% if v.pos %}<span class="vw-pos">{{ v.pos }}</span>{% endif %}</div>
+  <details class="meaning"><summary>Tap to reveal the meaning</summary><p>{{ v.meaning }}</p></details>
+  {% if v.sentence %}<p class="ex">“{{ v.sentence }}”</p>{% endif %}
+  <div class="syn">
+    {% if v.synonyms %}<p><span class="syn-tag ok">Similar</span> {{ v.synonyms }}</p>{% endif %}
+    {% if v.antonyms %}<p><span class="syn-tag bad">Opposite</span> {{ v.antonyms }}</p>{% endif %}
+  </div>
+  <div class="vocab-actions js-only">
+    <button type="button" class="pill-btn solid" data-act="know">✓ I know it</button>
+    <button type="button" class="pill-btn" data-act="again">↺ Again</button>
+    <span class="vstate"></span>
+  </div>
+</div>
+{% endmacro %}
+
+{% macro date_picker(current="", label="Jump to a date") %}
+<form class="date-pick js-only" onsubmit="return false">
+  <label><span class="dp-label">📅 {{ label }}</span>
+    <input type="date" class="date-input" min="{{ first_date }}" max="{{ last_date }}" value="{{ current }}" aria-label="{{ label }}">
+  </label>
+  <span class="date-msg" role="status"></span>
+</form>
+{% endmacro %}
+
+{% macro countdown(days_left) %}
+{% if days_left >= 0 %}
+<div class="countdown" data-exam="{{ exam.date }}" data-name="{{ exam.name }}">
+  <span class="cd-num">{{ days_left }}</span>
+  <span class="cd-label">day{{ "" if days_left == 1 else "s" }} to {{ exam.name }}</span>
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro day_tile(d) %}
+{% set dt = d.date %}
+<a class="day-tile" href="{{ site.base }}/day/{{ dt }}/" data-day="{{ dt }}">
+  <span class="dt-cal"><b>{{ dt[8:10]|int }}</b><small>{{ (dt|short_date).split(' ')[2] }}</small></span>
+  <span class="dt-body">
+    <span class="dt-title">{{ dt|nice_date }}</span>
+    <span class="dt-meta">{{ d.stories|length }} stories · {{ d.gk|length }} GK · {{ d.practice|length }} questions</span>
+    {% if d.stories %}<span class="dt-lead">{{ d.stories[0].headline }}</span>{% endif %}
+  </span>
+  <span class="dl-seen" aria-label="opened"></span>
+</a>
+{% endmacro %}

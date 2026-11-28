@@ -1,0 +1,8 @@
+{# Tab bar linking a day's overview and section pages. Needs: day, sections, current ("" = overview). #}
+{% set day_url = site.base ~ "/day/" ~ day.date ~ "/" %}
+<nav class="jump day-tabs" aria-label="Sections of this day">
+  <a href="{{ day_url }}"{% if not current %} aria-current="page"{% endif %}>✨ Overview</a>
+  {% for s in sections %}
+  <a href="{{ day_url }}{{ s.key }}/" data-tab="{{ s.key }}"{% if current == s.key %} aria-current="page"{% endif %}>{{ s.icon }} {{ s.title.split(" ")[0] if s.key in ("gk", "words", "reading", "legal") else s.title }}{% if s.key in ("india", "world") %} · {{ s.count }}{% endif %}</a>
+  {% endfor %}
+</nav>

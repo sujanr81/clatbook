@@ -1,0 +1,87 @@
+{# A day's overview: hero, plan, summary and cards that open each section page. #}
+{% import "_macros.html" as m with context %}
+{% set day_url = site.base ~ "/day/" ~ day.date ~ "/" %}
+{% set rq = day.reading.questions|length if day.reading else 0 %}
+{% set ids = namespace(india=[], world=[]) %}
+{% for s in day.stories %}{% if s|story_page == "india" %}{% set ids.india = ids.india + [s.id] %}{% else %}{% set ids.world = ids.world + [s.id] %}{% endif %}{% endfor %}
+
+<section class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      {% if crumbs %}<p class="crumbs"><a href="{{ site.base }}/archive/">Archive</a> › {{ day.date|short_date }}</p>{% endif %}
+      <p class="eyebrow">{{ day.date|nice_date }}</p>
+      <h1>{{ hero_title }}</h1>
+      <p class="hero-lede">{{ hero_lede }}</p>
+      <div class="hero-stats">
+        <span><b>{{ day.stories|length }}</b> stories</span>
+        <span><b>{{ day.gk|length }}</b> GK facts</span>
+        <span><b>{{ day.legal|length }}</b> legal sets</span>
+        <span><b>{{ day.practice|length + rq + day.legal|length }}</b> questions</span>
+        <span><b>~25</b> min</span>
+      </div>
+      <div class="hero-cta">
+        {% if sections %}<a class="btn-primary" href="{{ day_url }}{{ sections[0].key }}/">Start with {{ sections[0].title }} →</a>{% endif %}
+        {% if day.practice %}<a class="btn-glass" href="{{ day_url }}practice/">Take Today's 10</a>{% endif %}
+      </div>
+    </div>
+    <div class="hero-side">
+      {{ m.countdown(days_left) }}
+      <div class="streak js-only" hidden><span class="streak-n">0</span><span class="streak-l">day streak 🔥</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap day" data-day="{{ day.date }}">
+  {% set current = "" %}
+  {% include "_day_tabs.html" %}
+
+  <div class="date-bar">
+    {% if older %}<a class="pill-btn" href="{{ site.base }}/day/{{ older }}/" title="Previous day">← {{ older|short_date|replace(older[:4], "")|trim|trim(",") }}</a>{% else %}<span class="pill-btn disabled" aria-hidden="true">←</span>{% endif %}
+    {{ m.date_picker(day.date) }}
+    {% if newer %}<a class="pill-btn" href="{{ site.base }}/day/{{ newer }}/" title="Next day">{{ newer|short_date|replace(newer[:4], "")|trim|trim(",") }} →</a>{% else %}<span class="pill-btn disabled" aria-hidden="true">→</span>{% endif %}
+  </div>
+
+  <div class="plan card js-only"
+       data-india="{{ ids.india|join('|') }}" data-world="{{ ids.world|join('|') }}"
+       data-legal="{{ day.legal|map(attribute='id')|join('|') }}"
+       data-reading="{{ (day.reading.questions if day.reading else [])|map(attribute='id')|join('|') }}"
+       data-words="{{ day.vocab|map(attribute='word')|map('lower')|join('|') }}"
+       data-practice="{{ day.practice|map(attribute='id')|join('|') }}">
+    <div class="plan-head">
+      <h2>Today's plan</h2>
+      <span class="plan-pct">0%</span>
+    </div>
+    <div class="plan-bar"><span></span></div>
+    <ol class="plan-steps">
+      <li data-step="stories"><a href="{{ day_url }}{{ 'india' if ids.india else 'world' }}/">📰 Read the stories</a><span class="plan-count"></span></li>
+      <li data-step="legal"><a href="{{ day_url }}legal/">⚖️ Solve the legal sets</a><span class="plan-count"></span></li>
+      <li data-step="reading"><a href="{{ day_url }}reading/">📖 Reading passage</a><span class="plan-count"></span></li>
+      <li data-step="words"><a href="{{ day_url }}words/">🔤 Learn the words</a><span class="plan-count"></span></li>
+      <li data-step="practice"><a href="{{ day_url }}practice/">✍️ Today's 10</a><span class="plan-count"></span></li>
+    </ol>
+  </div>
+
+  <section class="summary card" id="summary">
+    <span class="summary-badge">✨ At a glance</span>
+    <p class="summary-text">{{ day.summary }}</p>
+    {% if day.motivation %}<p class="motivation"><span aria-hidden="true">💡</span> {{ day.motivation }}</p>{% endif %}
+  </section>
+
+  {{ m.section_head("sections", "🧭", "Today's sections", "Open one at a time, in any order", "indigo") }}
+  <div class="sec-cards">
+    {% for s in sections %}
+    <a class="sec-card tone-{{ s.tone }}" href="{{ day_url }}{{ s.key }}/" data-step="{{ s.key }}">
+      <span class="sec-card-icon" aria-hidden="true">{{ s.icon }}</span>
+      <span class="sec-card-title">{{ s.title }}</span>
+      <span class="sec-card-desc">{{ s.desc }}</span>
+      <span class="plan-count sec-card-state"></span>
+    </a>
+    {% endfor %}
+  </div>
+
+  <div class="share-row js-only">
+    <p>Found this useful? Share it with your study group.</p>
+    <button type="button" class="btn-primary share" data-title="{{ site.name }} – {{ day.date|nice_date }}">📤 Share today's notes</button>
+  </div>
+</div>

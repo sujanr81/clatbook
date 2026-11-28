@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Search · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "🔎", "Search", "indigo" %}
+{% set lede = "Search every story, legal set, GK fact, handout and word." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+  <form class="search-big" role="search" onsubmit="return false">
+    <input type="search" id="search-q" placeholder="Try: Article 21, RBI, COP, ombudsman…" aria-label="Search notes" autofocus>
+  </form>
+  <noscript><p class="card">Search needs JavaScript.</p></noscript>
+  <p id="search-count" class="muted"></p>
+  <ul id="search-results" class="results"></ul>
+</div>
+{% endblock %}

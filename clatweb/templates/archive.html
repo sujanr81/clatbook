@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}Archive: every day's notes · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "🗂️", "Archive", "slate" %}
+{% set lede = "Pick any date, or browse the calendar. Highlighted days have notes; ✓ marks the days you have opened." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+  {% if months %}
+  <div class="card archive-pick">{{ m.date_picker(last_date, "Choose a date") }}</div>
+  {% endif %}
+{% for month, days in months.items() %}
+<section>
+  <h2 class="month-head">{{ month }} <span>{{ days|length }} day{{ "" if days|length == 1 else "s" }} of notes</span></h2>
+  <div class="card cal">
+    <div class="cal-row cal-head">{% for wd in ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] %}<span>{{ wd }}</span>{% endfor %}</div>
+    {% for week in cals[month] %}
+    <div class="cal-row">
+      {% for c in week %}
+      {% if c.day %}
+      <a class="cal-day has" href="{{ site.base }}/day/{{ c.iso }}/" data-day="{{ c.iso }}" title="{{ c.iso|nice_date }}: {{ c.day.stories|length }} stories"><b>{{ c.n }}</b><small>{{ c.day.stories|length }}</small><span class="dl-seen" aria-label="opened"></span></a>
+      {% else %}
+      <span class="cal-day{{ '' if c.in else ' out' }}">{{ c.n }}</span>
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="day-tiles">{% for d in days %}{{ m.day_tile(d) }}{% endfor %}</div>
+</section>
+{% else %}
+<p class="card empty">No days published yet.</p>
+{% endfor %}
+</div>
+{% endblock %}

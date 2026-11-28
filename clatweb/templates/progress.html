@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}My progress · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "📈", "My progress", "indigo" %}
+{% set lede = "Saved only in this browser on this device. No account, and nothing is sent anywhere." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<noscript><p class="card">Progress tracking needs JavaScript.</p></noscript>
+<div class="stats js-only" id="stats">
+  <div class="stat tone-saffron"><span class="stat-i">🔥</span><span class="stat-n" data-stat="streak">0</span><span class="stat-l">day streak</span></div>
+  <div class="stat tone-indigo"><span class="stat-i">📅</span><span class="stat-n" data-stat="days">0</span><span class="stat-l">days opened</span></div>
+  <div class="stat tone-teal"><span class="stat-i">📰</span><span class="stat-n" data-stat="read">0</span><span class="stat-l">stories read</span></div>
+  <div class="stat tone-violet"><span class="stat-i">✍️</span><span class="stat-n" data-stat="answered">0</span><span class="stat-l">questions answered</span></div>
+  <div class="stat tone-gold"><span class="stat-i">🎯</span><span class="stat-n" data-stat="accuracy">–</span><span class="stat-l">accuracy</span></div>
+  <div class="stat tone-emerald"><span class="stat-i">🏅</span><span class="stat-n" data-stat="mastered">0</span><span class="stat-l">words mastered · <span data-stat="learning">0</span> learning</span></div>
+</div>
+<section class="js-only">
+  {{ m.section_head("due", "🔁", "Words to review today", "Spaced repetition: review each word just before you forget it", "emerald") }}
+  <div id="due-words" class="card"><p class="muted">Loading…</p></div>
+</section>
+<section class="js-only">
+  {{ m.section_head("manage", "⚙️", "Your data", "Moving to a new phone? Export here and import there.", "slate") }}
+  <div class="card btn-row">
+    <button type="button" class="pill-btn" id="export-progress">⬇️ Export progress</button>
+    <label class="pill-btn file-btn">⬆️ Import progress<input type="file" id="import-progress" accept="application/json" hidden></label>
+    <button type="button" class="pill-btn danger" id="reset-progress">🗑️ Reset all</button>
+  </div>
+</section>
+</div>
+{% endblock %}

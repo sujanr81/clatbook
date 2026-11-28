@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}CLAT vocabulary list · {{ site.name }}{% endblock %}
+{% block description %}Every word from our daily notes, A to Z, with meanings, examples, synonyms and antonyms.{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "🔤", "Vocabulary", "emerald" %}
+{% set lede = words|length ~ " words, A to Z. Tap “✓ I know it” and each word comes back for review after 1, 3, 7, 15 and 30 days." %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+  <div class="filters card js-only">
+    <input type="search" id="vocab-filter" placeholder="🔎 Filter words" aria-label="Filter words">
+    <label class="toggle"><input type="checkbox" id="vocab-hide-mastered"> Hide mastered</label>
+    <a class="pill-btn" href="{{ site.base }}/progress/">🔁 Words due today</a>
+  </div>
+  <div class="grid vocab-all">
+    {% for v in words %}{{ m.vocab_card(v, anchor=True) }}{% else %}
+    <p class="card empty">No words yet.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

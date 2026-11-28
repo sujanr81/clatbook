@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-IN" data-base="{{ site.base }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.tagline }}{% endblock %}">
+{% if canonical %}<link rel="canonical" href="{{ canonical }}">{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+{% if canonical %}<meta property="og:url" content="{{ canonical }}">{% endif %}
+<meta name="theme-color" content="#1e1b4b">
+<link rel="icon" href="{{ site.base }}/static/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ site.base }}/feed.xml">
+<link rel="preload" href="{{ site.base }}/static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ site.base }}/static/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ site.base }}/static/style.css">
+<noscript><style>.mcq-expl{display:block!important}.js-only{display:none!important}</style></noscript>
+</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip" href="#main">Skip to content</a>
+{% set links = [("", "Today", "☀️"), ("archive/", "Archive", "🗂️"), ("topics/", "Topics", "🧭"), ("handouts/", "Handouts", "📚"), ("vocabulary/", "Words", "🔤"), ("progress/", "Progress", "📈")] %}
+{% macro is_current(href) %}{% if (path == href) or (href and path.startswith(href)) or (href == "" and path.startswith("day/")) %} aria-current="page"{% endif %}{% endmacro %}
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="{{ site.base }}/">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 6.6C10.2 5.3 7.7 4.7 3.8 4.9v12.7c3.9-.2 6.4.4 8.2 1.8 1.8-1.4 4.3-2 8.2-1.8V4.9c-3.9-.2-6.4.4-8.2 1.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.6v12.8" stroke="currentColor" stroke-width="2"/></svg></span>
+      <span class="brand-text">{{ site.name }}<small>{{ site.slogan }}</small></span>
+    </a>
+    <nav class="nav-desktop" aria-label="Main">
+      {% for href, label, icon in links %}<a href="{{ site.base }}/{{ href }}"{{ is_current(href) }}>{{ label }}</a>{% endfor %}
+    </nav>
+    <a class="search-btn" href="{{ site.base }}/search/" aria-label="Search notes">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4.2-4.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<nav class="tabbar" aria-label="Main">
+  {% for href, label, icon in links if href != "handouts/" %}
+  <a href="{{ site.base }}/{{ href }}"{{ is_current(href) }}><span aria-hidden="true">{{ icon }}</span>{{ label }}</a>
+  {% endfor %}
+</nav>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-brand"><span class="brand-mark small" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 6.6C10.2 5.3 7.7 4.7 3.8 4.9v12.7c3.9-.2 6.4.4 8.2 1.8 1.8-1.4 4.3-2 8.2-1.8V4.9c-3.9-.2-6.4.4-8.2 1.7Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6.6v12.8" stroke="currentColor" stroke-width="2"/></svg></span> {{ site.name }}</p>
+      <p class="foot-slogan">{{ site.slogan }}</p>
+      <p>A free, independent study resource for CLAT UG aspirants. Not affiliated with the Consortium of NLUs, any law school or any newspaper.</p>
+    </div>
+    <div>
+      <p>Notes are written by AI (Google Gemini) in its own words from <a href="https://pib.gov.in" rel="noopener">PIB</a> press releases (Government of India) and Wikipedia's <a href="https://en.wikipedia.org/wiki/Portal:Current_events" rel="noopener">Current events</a> portal (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>). AI can make mistakes, so check important facts in the linked sources. Newspaper headlines link to the publishers' own websites.</p>
+      <p>Text on this site: <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>.</p>
+      <p class="foot-links"><a href="{{ site.base }}/about/">About</a><a href="{{ site.base }}/handouts/">Handouts</a><a href="{{ site.base }}/privacy/">Privacy</a><a href="{{ site.base }}/terms/">Terms</a><a href="{{ site.base }}/feed.xml">RSS</a>{% if site.contact %}<a href="mailto:{{ site.contact }}">Contact</a>{% endif %}</p>
+    </div>
+  </div>
+</footer>
+<script>window.SITE = {base: "{{ site.base }}", gaps: {{ review_gaps }}};</script>
+<script src="{{ site.base }}/static/app.js" defer></script>
+</body>
+</html>

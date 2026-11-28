@@ -1,0 +1,7 @@
+<section class="page-hero tone-{{ tone|default('indigo') }}">
+  <div class="wrap">
+    {% if crumbs %}<p class="crumbs">{{ crumbs }}</p>{% endif %}
+    <h1><span class="ph-icon" aria-hidden="true">{{ icon }}</span>{{ heading }}</h1>
+    {% if lede %}<p class="hero-lede">{{ lede }}</p>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}{{ handout.title }} · {{ site.name }}{% endblock %}
+{% block description %}CLAT revision handout: {{ handout.title }}, with a {{ handout.test|length }}-question revision test.{% endblock %}
+{% block content %}
+{% set icon, heading, tone = ("🗓️" if handout.kind == "monthly" else "📅"), handout.title, "violet" %}
+{% set lede = (handout.start|nice_date) ~ " to " ~ (handout.end|nice_date) %}
+{% set crumbs %}<a href="{{ site.base }}/handouts/">Handouts</a> › {{ handout.kind|capitalize }}{% endset %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<article class="card prose">{{ handout.markdown|md }}</article>
+{% if handout.test %}
+<section>
+  {{ m.section_head("test", "📝", "Revision test", handout.test|length ~ " questions · CLAT marking: +1 correct, −0.25 wrong", "indigo") }}
+  <div class="card practice">{{ m.quiz(handout.id ~ "-test", handout.test) }}</div>
+</section>
+{% endif %}
+</div>
+{% endblock %}

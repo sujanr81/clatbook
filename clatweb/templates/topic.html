@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}{{ category }} current affairs for CLAT · {{ site.name }}{% endblock %}
+{% block description %}All {{ category }} current-affairs notes for CLAT UG, newest first.{% endblock %}
+{% block content %}
+{% set icon, heading, tone = category|emoji, category, "teal" %}
+{% set lede = stories|length ~ (" story" if stories|length == 1 else " stories") ~ ", newest first." %}
+{% set crumbs %}<a href="{{ site.base }}/topics/">Topics</a> › {{ category }}{% endset %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+{% for s in stories %}{{ m.story(s, show_date=True) }}{% else %}
+<p class="card empty">No stories in this topic yet. New ones arrive every evening.</p>
+{% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Page not found · {{ site.name }}{% endblock %}
+{% block content %}
+{% set icon, heading, tone = "🧐", "Page not found", "slate" %}
+{% include "_pagehead.html" %}
+<div class="wrap">
+<div class="card empty">
+  <p>That page doesn't exist. Try <a href="{{ site.base }}/">today's brief</a>, the <a href="{{ site.base }}/archive/">archive</a> or <a href="{{ site.base }}/search/">search</a>.</p>
+</div>
+</div>
+{% endblock %}

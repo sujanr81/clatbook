@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}CLAT current affairs {{ day.date|nice_date }} · {{ site.name }}{% endblock %}
+{% block description %}{{ day.summary[:155] }}{% endblock %}
+{% block content %}
+{% set hero_title = "The CLAT brief" %}
+{% set hero_lede = day.stories[0].headline ~ (" and " ~ (day.stories|length - 1) ~ " more stories." if day.stories|length > 1 else ".") if day.stories else "" %}
+{% set crumbs = True %}
+{% include "_day.html" %}
+{% endblock %}

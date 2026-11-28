@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% import "_macros.html" as m with context %}
+{% block title %}{{ sec.title }} · CLAT notes {{ day.date|nice_date }} · {{ site.name }}{% endblock %}
+{% block description %}{{ sec.desc }}: CLAT UG notes for {{ day.date|nice_date }}.{% endblock %}
+{% block content %}
+{% set day_url = site.base ~ "/day/" ~ day.date ~ "/" %}
+<section class="page-hero tone-{{ sec.tone }}">
+  <div class="wrap">
+    <p class="crumbs"><a href="{{ day_url }}">{{ day.date|nice_date }}</a> › {{ sec.title }}</p>
+    <h1><span class="ph-icon" aria-hidden="true">{{ sec.icon }}</span>{{ sec.title }}</h1>
+    <p class="hero-lede">{{ sec.desc }}</p>
+  </div>
+</section>
+
+<div class="wrap day" data-day="{{ day.date }}">
+  {% set current = sec.key %}
+  {% include "_day_tabs.html" %}
+
+  {% if sec.key in ("india", "world") %}
+    {% for s in day.stories if s|story_page == sec.key %}{{ m.story(s, loop.index) }}{% endfor %}
+
+  {% elif sec.key == "gk" %}
+    <p class="hint">Say each one aloud once. ⚡ = from today's news, 📌 = static GK.</p>
+    <ol class="gk-grid">
+      {% for g in day.gk %}
+      <li class="gk-item {{ 'dyn' if g.type == 'Dynamic' else 'sta' }}">
+        <span class="gk-n">{{ loop.index }}</span>
+        <p>{{ g.fact }}{% if g.verify %} <span class="chip warn small" title="Check this fact">⚠</span>{% endif %}</p>
+        <span class="gk-type" aria-label="{{ g.type }}">{{ "⚡" if g.type == "Dynamic" else "📌" }}</span>
+      </li>
+      {% endfor %}
+    </ol>
+
+  {% elif sec.key == "legal" %}
+    <p class="hint">Apply only the principle given, even if the real law differs. Pick an option to see the answer.</p>
+    <div class="quiz" data-set="{{ day.date }}-legal">
+      {% for lg in day.legal %}{{ m.legal_set(lg, loop.index) }}{% endfor %}
+      <div class="quiz-score" hidden></div>
+    </div>
+
+  {% elif sec.key == "reading" %}
+    {% set rd = day.reading %}
+    {% set words = rd.passage|join(" ")|wordcount %}
+    <article class="card reading">
+      <div class="story-top"><span class="chip">⏱️ {{ (words / 200)|round(0, "ceil")|int }} min read</span><span class="chip">{{ words }} words</span>{% if rd.tone %}<span class="chip">🎭 {{ rd.tone }}</span>{% endif %}</div>
+      <h2 class="reading-title">{{ rd.title }}</h2>
+      <div class="passage">{% for p in rd.passage %}<p>{{ p }}</p>{% endfor %}</div>
+      <details class="analysis">
+        <summary>🔍 Passage analysis: argument, other side and key terms</summary>
+        <p class="central"><strong>Central argument:</strong> {{ rd.central_argument }}</p>
+        <div class="two-col">
+          <div class="pro"><h4>👍 The argument</h4><ul>{% for a in rd.arguments_for %}<li>{{ a }}</li>{% endfor %}</ul></div>
+          <div class="con"><h4>🤔 The other side</h4><ul>{% for a in rd.counterpoints %}<li>{{ a }}</li>{% endfor %}</ul></div>
+        </div>
+        {% if rd.key_terms %}<h4>🔑 Key terms</h4><ul class="terms">{% for k in rd.key_terms %}<li>{{ k }}</li>{% endfor %}</ul>{% endif %}
+      </details>
+      {{ m.quiz(day.date ~ "-reading", rd.questions, "Comprehension questions") }}
+    </article>
+
+  {% elif sec.key == "words" %}
+    <p class="hint">Guess the meaning first, then tap to check. “✓ I know it” schedules the next review.</p>
+    <div class="grid">{% for v in day.vocab %}{{ m.vocab_card(v) }}{% endfor %}</div>
+
+  {% elif sec.key == "practice" %}
+    <p class="hint">Mixed questions on today's notes. Your score stays on this device.</p>
+    <div class="card practice">{{ m.quiz(day.date ~ "-practice", day.practice) }}</div>
+
+  {% elif sec.key == "press" %}
+    <p class="hint">Headlines from newspapers, for further reading on their own websites. These are not summarised here.</p>
+    <div class="press-grid">
+      {% for source, items in day.press|groupby("source") %}
+      <div class="card press-col press-{{ source|slug }}">
+        <h4>{{ source }}</h4>
+        <ul>{% for it in items %}<li><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a></li>{% endfor %}</ul>
+      </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <nav class="sec-pager" aria-label="Previous and next section">
+    {% if prev_sec %}<a class="sec-pager-link prev" href="{{ day_url }}{{ prev_sec.key }}/"><small>← Previous</small><span>{{ prev_sec.icon }} {{ prev_sec.title }}</span></a>
+    {% else %}<a class="sec-pager-link prev" href="{{ day_url }}"><small>← Back to</small><span>✨ Overview</span></a>{% endif %}
+    {% if next_sec %}<a class="sec-pager-link next" href="{{ day_url }}{{ next_sec.key }}/"><small>Next →</small><span>{{ next_sec.icon }} {{ next_sec.title }}</span></a>
+    {% else %}<a class="sec-pager-link next" href="{{ day_url }}"><small>All done? →</small><span>✨ See your plan</span></a>{% endif %}
+  </nav>
+</div>
+{% endblock %}
