@@ -1,0 +1,641 @@
+{
+ "version": 1,
+ "date": "2026-11-29",
+ "summary": "Hello future lawyers! Today's current affairs cover significant global events, including tragic airstrikes during the Myanmar civil war, the regulatory shutdown of United Fidelity Bank in the United States, and ITLOS dismissing Argentina's Falklands oil petition due to jurisdictional limits. We also looked at anti-government protests in Albania, local election results in Taiwan, and Palmeiras winning the Copa Libertadores. Strengthen your preparation by revising international legal principles and global economic updates.",
+ "motivation": "Consistency is the bridge between ambition and accomplishment. Read international law updates thoroughly today to master jurisdictional nuances.",
+ "stories": [
+  {
+   "id": "2026-11-29-s1",
+   "headline": "Myanmar Military Airstrikes Cause Mass Casualties",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Myanmar military junta carried out four intense airstrikes over a span of three days.",
+    "The bombing attacks killed over 60 people across regions including Shan State, Rakhine State, and Magway Region.",
+    "Reports of the casualties and destruction were confirmed by local witnesses and the shadow opposition National Unity Government.",
+    "The ongoing civil war in Myanmar involves armed ethnic resistance groups and opposition forces fighting the military junta.",
+    "Civilians continue to bear the heavy brunt of aerial bombardments and intense ground fighting in the country."
+   ],
+   "why_it_matters": "Crucial for CLAT aspirants tracking international humanitarian crises, regional stability in Southeast Asia, and India's security concerns along its eastern border.",
+   "static_link": "Myanmar capital is Naypyidaw, currency is the Burmese Kyat, and it shares borders with India, China, Thailand, Laos, and Bangladesh.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-s2",
+   "headline": "United Fidelity Bank Fails in United States",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "United Fidelity Bank of Indiana was officially shut down by the Office of the Comptroller of the Currency.",
+    "Federal regulators intervened after discovering the institution was highly likely to default on its outstanding debts.",
+    "The failed bank held approximately 5.9 million US dollars in assets at the time of closure.",
+    "This marks the largest bank failure in the United States since the collapse of Republic First Bancorp in 2024.",
+    "Such regulatory closures highlight ongoing financial vulnerabilities and strict supervisory oversight in the US banking sector."
+   ],
+   "why_it_matters": "Important for economy questions in CLAT concerning global financial markets, central banking regulations, and corporate insolvencies.",
+   "static_link": "The US central bank is the Federal Reserve, and the Office of the Comptroller of the Currency is an independent bureau of the US Department of the Treasury.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-s3",
+   "headline": "ITLOS Rejects Argentina Bid on Falklands Oil",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The International Tribunal for the Law of the Sea dismissed Argentina's petition to halt a British-Israeli oil venture.",
+    "The disputed project is located at the Sea Lion Field near the Falkland Islands, known in Argentina as the Islas Malvinas.",
+    "The tribunal cited jurisdictional limitations regarding underlying territorial sovereignty disputes as the ground for rejection.",
+    "Argentina has long claimed sovereignty over the islands, leading to historical diplomatic and military friction with the United Kingdom.",
+    "The ruling reinforces that specialized maritime courts will generally avoid adjudicating broader land sovereignty claims."
+   ],
+   "why_it_matters": "Relevant for CLAT general knowledge on international courts like ITLOS, the UN Convention on the Law of the Sea (UNCLOS), and geopolitical territorial disputes.",
+   "static_link": "ITLOS is an independent judicial body established by the 1982 United Nations Convention on the Law of the Sea, headquartered in Hamburg, Germany.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-s4",
+   "headline": "Violent Clashes Erupt During Protests in Tirana",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Thousands of demonstrators gathered in Tirana to demand the immediate resignation of Albanian Prime Minister Edi Rama.",
+    "Protesters clashed violently with police forces during the demonstration dubbed part of the Flamingo Revolution and European unrest.",
+    "Law enforcement officials deployed tear gas and water cannons to disperse the angry crowds in the city center.",
+    "At least 30 individuals sustained injuries during the street confrontations, and three protesters were taken into custody.",
+    "The political unrest reflects growing domestic opposition and public dissatisfaction with the current government administration."
+   ],
+   "why_it_matters": "Helps CLAT candidates stay updated on European political movements, civil liberties, and democratic protests abroad.",
+   "static_link": "Albania is a Balkan nation, its capital is Tirana, and it is a member of NATO with official candidate status for the European Union.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-s5",
+   "headline": "Taiwanese Local Elections Shift Political Balance",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Taiwan recently concluded its local government elections across 22 regional administrative divisions.",
+    "The ruling Democratic Progressive Party expanded its footprint by securing control over 10 local governments, improving its previous standing.",
+    "The primary opposition party, the Kuomintang, managed to win 12 local governments, though this represented a decline from past tallies.",
+    "Local elections in Taiwan serve as a crucial barometer of domestic voter sentiment ahead of national leadership contests.",
+    "Campaign issues centered heavily on local governance, economic policies, and cross-strait relations with Beijing."
+   ],
+   "why_it_matters": "Important for international relations and democratic electoral systems tested in CLAT.",
+   "static_link": "Taiwan's capital is Taipei, its currency is the New Taiwan Dollar, and its political system is a semi-presidential representative democratic republic.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-s6",
+   "headline": "Palmeiras Claims 2026 Copa Libertadores Title",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Brazilian football club Palmeiras clinched the 2026 Copa Libertadores championship.",
+    "They defeated Argentina's Estudiantes de La Plata with a narrow 1-0 scoreline in the final match.",
+    "This victory marks the fourth continental Copa Libertadores title in the history of Palmeiras.",
+    "With this triumph, Palmeiras ties with Flamengo as the most successful Brazilian clubs in the history of the competition.",
+    "Copa Libertadores is the premier club football tournament organized by CONMEBOL in South America."
+   ],
+   "why_it_matters": "Useful for international sports updates frequently featured in competitive entrance exams.",
+   "static_link": "Copa Libertadores was founded in 1960, and CONMEBOL is the continental governing body of football in South America based in Paraguay.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The International Tribunal for the Law of the Sea has its official headquarters in Hamburg, Germany.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "United Fidelity Bank of Indiana was shut down by the US Office of the Comptroller of the Currency.",
+   "type": "Dynamic",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Palmeiras won the 2026 Copa Libertadores by defeating Estudiantes de La Plata in the final.",
+   "type": "Dynamic",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "Tirana is the capital city of Albania, where recent anti-government protests took place.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "UNCLOS stands for the United Nations Convention on the Law of the Sea, signed in 1982.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Naypyidaw serves as the capital city of Myanmar.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Democratic Progressive Party and the Kuomintang are prominent political parties in Taiwan.",
+   "type": "Static",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "CONMEBOL governs association football across the South American continent.",
+   "type": "Static",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "Republic First Bancorp was noted as a major US bank failure preceding recent regulatory actions.",
+   "type": "Dynamic",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "The Falkland Islands sovereignty dispute involves historical claims by Argentina and the United Kingdom.",
+   "type": "Static",
+   "topic": "International Relations",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-11-29-l1",
+   "question": "Can the international maritime tribunal adjudicate the broader sovereignty claim over the island chain?",
+   "options": [
+    "Yes, because all courts possess inherent jurisdiction to resolve any pending international conflict.",
+    "No, because the tribunal's mandate is limited to maritime laws and it lacks jurisdiction over underlying territorial sovereignty disputes.",
+    "Yes, provided Country X deposits a special security fee with the United Nations.",
+    "No, unless Country Y voluntarily cedes the islands before the trial begins."
+   ],
+   "answer": "B",
+   "explanation": "International tribunals are creatures of statute and possess limited, delegated jurisdiction. Under the given principle, if a tribunal lacks competence over underlying territorial sovereignty claims, it cannot rule on them, making option B correct.",
+   "title": "Jurisdiction of International Tribunals",
+   "area": "Public International Law",
+   "principle": "An international judicial body or tribunal can only exercise jurisdiction over a dispute to the extent that the subject matter falls strictly within its founding statute and the consent of the litigating states, and it cannot adjudicate broader underlying territorial sovereignty disputes unless explicitly empowered.",
+   "facts": "Country X approaches an international maritime tribunal seeking to suspend an offshore oil drilling project authorized by Country Y near a disputed island chain. Country X claims ownership of the surrounding seabed. The tribunal reviews its charter and finds it lacks the mandate to decide land or island sovereignty.",
+   "context": "Relates to the ITLOS rejecting Argentina's request regarding the Falkland Islands due to jurisdictional limits concerning sovereignty.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  },
+  {
+   "id": "2026-11-29-l2",
+   "question": "Was the banking agency legally justified in shutting down Alpha Credit Bank?",
+   "options": [
+    "No, because bank closures require a unanimous vote from all account holders.",
+    "Yes, because regulators have the statutory duty and power to close banks that face imminent debt default and insolvency.",
+    "No, because banks are private entities immune to any form of government intervention.",
+    "Yes, only if the bank voluntarily surrenders its license in writing first."
+   ],
+   "answer": "B",
+   "explanation": "As per the principle, regulatory bodies are empowered to intervene and close financial institutions when insolvency or likely default is discovered, protecting the wider financial system.",
+   "title": "Bank Regulation and Statutory Insolvency",
+   "area": "Administrative and Banking Law",
+   "principle": "Banking regulators possess statutory authority to close down a financial institution and intervene in its management if objective audits reveal that the bank is insolvent, unable to meet its financial obligations, or likely to default on its debts.",
+   "facts": "A federal banking agency in State Alpha conducts a routine financial inspection of Alpha Credit Bank. The inspectors discover that due to reckless lending, the bank's liabilities far exceed its assets, making debt default imminent. Acting under statutory powers, the agency shuts down the bank immediately to protect depositors.",
+   "context": "Relates to the closure of United Fidelity Bank of Indiana by the Office of the Comptroller of the Currency.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_28"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Unchecked Ambitions: The Limits of International Tribunals in Territorial Disputes",
+  "passage": [
+   "The recent decision by the International Tribunal for the Law of the Sea to reject Argentina's bid to halt oil exploration near the Falkland Islands highlights a fundamental constraint of global legal bodies. When faced with deep-seated sovereignty disputes, international courts frequently find themselves tethered by strict jurisdictional boundaries, unable to adjudicate the underlying political grievances that actually fuel these conflicts. For decades, the Falklands have remained a geopolitical flashpoint between London and Buenos Aires, with economic interests like offshore oil drilling serving as constant catalysts for renewed diplomatic friction. By refusing to intervene in the Sea Lion Field project, the Tribunal has underscored a recurring reality: judicial institutions are often ill-equipped to resolve territorial rivalries that nations refuse to compromise upon through bilateral diplomacy.",
+   "Critics of such rulings argue that this judicial restraint amounts to a dereliction of duty, leaving smaller nations or aggrieved parties vulnerable to unilateral resource exploitation by powerful states. They contend that international law must evolve to encompass environmental protection and equitable resource sharing in disputed zones, rather than hiding behind technicalities of jurisdiction. If global tribunals refuse to step into the breach, the law of the jungle risks superseding the rule of law, allowing military or economic might to dictate terms in contested maritime areas. From this perspective, the inability of the Tribunal to act is not merely a legal limitation, but a systemic failure of the international architecture designed to maintain peace and order.",
+   "Conversely, defenders of jurisdictional limits maintain that courts overstepping their mandate risk losing their legitimacy altogether. International tribunals derive their authority from the consent of sovereign states; if they begin issuing binding edicts on matters of core sovereignty, powerful nations will simply withdraw from treaties and ignore rulings, effectively dismantling global jurisprudence. Judicial prudence, therefore, is not cowardice but a strategic necessity to preserve the long-term utility of international law. Forcing a court to decide an issue it lacks the mandate to address only produces unenforceable judgments that degrade the standing of international institutions.",
+   "Ultimately, this impasse points to a deeper truth about international relations: law cannot substitute for political will. Whether examining maritime disputes in the South Atlantic or civil conflicts tearing apart nations like Myanmar, legal frameworks are only as robust as the willingness of actors to respect them. Until nations engage in genuine diplomatic resolution, disputes over islands and oil will continue to fester in the shadow of impotent courts."
+  ],
+  "central_argument": "International tribunals must respect strict jurisdictional boundaries in territorial disputes to preserve their legitimacy, even if it frustrates nations seeking immediate relief.",
+  "arguments_for": [
+   "1. Respecting jurisdiction prevents international courts from overstepping their mandate and losing state consent.",
+   "2. Enforcing premature rulings on core sovereignty could cause powerful nations to withdraw from global treaties.",
+   "3. Judicial prudence ensures that courts remain credible forums for disputes they are actually equipped to handle."
+  ],
+  "counterpoints": [
+   "1. Strict jurisdictional limits can leave vulnerable nations exposed to unilateral resource exploitation.",
+   "2. Refusing to intervene in disputed zones allows powerful states to dictate terms through economic might.",
+   "3. A rigid adherence to legal technicalities can render international law seem indifferent to environmental and humanitarian crises."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Jurisdiction - The official power to make legal decisions and judgments.",
+   "Sovereignty - The authority of a state to govern itself or another state.",
+   "Tribunal - A court of justice or a board appointed to adjudicate a matter.",
+   "Jurisprudence - The theory or philosophy of law."
+  ],
+  "questions": [
+   {
+    "id": "2026-11-29-r1",
+    "question": "What is the central argument presented by the author regarding international tribunals?",
+    "options": [
+     "They should aggressively rule on all territorial disputes to enforce global peace.",
+     "They must respect strict jurisdictional limits to preserve their institutional legitimacy.",
+     "They are entirely useless and should be dismantled immediately.",
+     "They should focus exclusively on environmental protection rather than oil drilling."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that international courts must respect jurisdictional boundaries to avoid losing state consent and legitimacy."
+   },
+   {
+    "id": "2026-11-29-r2",
+    "question": "It can be inferred from the passage that Argentina's request to the Tribunal was primarily motivated by:",
+    "options": [
+     "A desire to promote global environmental standards.",
+     "Economic and sovereignty claims over the Falkland Islands region.",
+     "An attempt to dissolve the United Nations.",
+     "A wish to surrender its territorial claims."
+    ],
+    "answer": "B",
+    "explanation": "The context discusses the Falkland Islands sovereignty dispute and offshore oil projects as catalysts for the legal action."
+   },
+   {
+    "id": "2026-11-29-r3",
+    "question": "Which of the following best describes the tone of the passage?",
+    "options": [
+     "Jubilant and celebratory",
+     "Sarcastic and dismissive",
+     "Analytical and balanced",
+     "Fearful and alarmist"
+    ],
+    "answer": "C",
+    "explanation": "The author weighs both sides of the debate regarding judicial restraint versus intervention without taking an overly emotional stance."
+   },
+   {
+    "id": "2026-11-29-r4",
+    "question": "In the passage, what does the word 'adjudicate' most nearly mean?",
+    "options": [
+     "To avoid or ignore",
+     "To make a formal judgment on a problem",
+     "To fund a commercial enterprise",
+     "To negotiate a bilateral treaty"
+    ],
+    "answer": "B",
+    "explanation": "Adjudicate refers to the legal process of resolving a dispute or deciding a case."
+   },
+   {
+    "id": "2026-11-29-r5",
+    "question": "Which of the following is an underlying assumption made by defenders of jurisdictional limits?",
+    "options": [
+     "States will obey any court order regardless of sovereignty.",
+     "Courts have unlimited police power globally.",
+     "State consent is essential for the survival of international legal institutions.",
+     "Economic disputes are completely separate from political power."
+    ],
+    "answer": "C",
+    "explanation": "Defenders argue that international tribunals derive their authority strictly from the consent of sovereign states."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Adjudicate",
+   "meaning": "To make a formal judgment or decision about a problem or disputed matter.",
+   "pos": "Verb",
+   "sentence": "The international tribunal refused to adjudicate the core sovereignty dispute.",
+   "synonyms": "judge, arbitrate, referee",
+   "antonyms": "ignore, abandon, hesitate"
+  },
+  {
+   "word": "Jurisdiction",
+   "meaning": "The official power to make legal decisions and judgments.",
+   "pos": "Noun",
+   "sentence": "The court dismissed the case because it fell outside its legal jurisdiction.",
+   "synonyms": "authority, purview, domain",
+   "antonyms": "powerlessness, weakness"
+  },
+  {
+   "word": "Sovereignty",
+   "meaning": "Supreme power or authority of a state to govern itself.",
+   "pos": "Noun",
+   "sentence": "Argentina and the UK remain locked in a tense dispute over island sovereignty.",
+   "synonyms": "autonomy, supremacy, independence",
+   "antonyms": "subjugation, dependence, captivity"
+  },
+  {
+   "word": "Impasse",
+   "meaning": "A situation in which no progress is possible, especially because of disagreement.",
+   "pos": "Noun",
+   "sentence": "The legal battle over oil exploration has reached a permanent diplomatic impasse.",
+   "synonyms": "stalemate, deadlock, standstill",
+   "antonyms": "breakthrough, agreement, progress"
+  },
+  {
+   "word": "Prudence",
+   "meaning": "The quality of being cautious and acting with care for the future.",
+   "pos": "Noun",
+   "sentence": "Judicial prudence requires courts not to exceed their statutory mandates.",
+   "synonyms": "caution, wisdom, discretion",
+   "antonyms": "rashness, folly, carelessness"
+  },
+  {
+   "word": "Unilateral",
+   "meaning": "Performed or effected by one person or party, often without agreement from others.",
+   "pos": "Adjective",
+   "sentence": "Critics warned against unilateral resource exploitation in contested maritime areas.",
+   "synonyms": "independent, one-sided, autonomous",
+   "antonyms": "bilateral, multilateral, cooperative"
+  },
+  {
+   "word": "Jurisprudence",
+   "meaning": "The theory or philosophy of law.",
+   "pos": "Noun",
+   "sentence": "Overstepping judicial bounds can seriously damage international jurisprudence.",
+   "synonyms": "legal science, law, legal philosophy",
+   "antonyms": "lawlessness, anarchy"
+  },
+  {
+   "word": "Catalyst",
+   "meaning": "A person or thing that precipitates an event or change.",
+   "pos": "Noun",
+   "sentence": "Offshore drilling projects often act as a catalyst for renewed territorial friction.",
+   "synonyms": "stimulus, spark, trigger",
+   "antonyms": "hindrance, deterrent, block"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-11-29-q1",
+   "question": "Which institution shut down United Fidelity Bank of Indiana after finding it likely to default?",
+   "options": [
+    "Federal Reserve",
+    "Office of the Comptroller of the Currency",
+    "Securities and Exchange Commission",
+    "Federal Deposit Insurance Corporation"
+   ],
+   "answer": "B",
+   "explanation": "The OCC shut down United Fidelity Bank of Indiana due to debt default risks.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-29-q2",
+   "question": "Which international body rejected Argentina's request to suspend the Sea Lion Field oil project?",
+   "options": [
+    "International Court of Justice",
+    "International Criminal Court",
+    "International Tribunal for the Law of the Sea",
+    "Permanent Court of Arbitration"
+   ],
+   "answer": "C",
+   "explanation": "ITLOS rejected Argentina's request citing jurisdictional limits.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-29-q3",
+   "question": "Which football club won the 2026 Copa Libertadores by defeating Estudiantes de La Plata?",
+   "options": [
+    "Flamengo",
+    "Palmeiras",
+    "River Plate",
+    "Boca Juniors"
+   ],
+   "answer": "B",
+   "explanation": "Palmeiras defeated Estudiantes de La Plata 1-0 to win their fourth Copa Libertadores title.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-29-q4",
+   "question": "Protesters in Tirana demanded the resignation of the Prime Minister of which country?",
+   "options": [
+    "Albania",
+    "Myanmar",
+    "Argentina",
+    "Taiwan"
+   ],
+   "answer": "A",
+   "explanation": "Protesters clashed with police demanding Albanian Prime Minister Edi Rama's resignation.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-29-q5",
+   "question": "Where is the headquarters of the International Tribunal for the Law of the Sea (ITLOS) located?",
+   "options": [
+    "The Hague, Netherlands",
+    "Hamburg, Germany",
+    "Geneva, Switzerland",
+    "New York, USA"
+   ],
+   "answer": "B",
+   "explanation": "ITLOS is an independent judicial body established by UNCLOS, headquartered in Hamburg.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-11-29-q6",
+   "question": "Which UN Convention governs the legal framework of maritime zones and bodies like ITLOS?",
+   "options": [
+    "Vienna Convention",
+    "Geneva Conventions",
+    "UNCLOS",
+    "Kyoto Protocol"
+   ],
+   "answer": "C",
+   "explanation": "The United Nations Convention on the Law of the Sea (UNCLOS) establishes ITLOS.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-29-q7",
+   "question": "Principle: A court cannot exercise jurisdiction over a dispute if it lacks statutory authority under its governing treaty. Facts: Tribunal T receives a petition on core sovereignty. Its charter forbids it from ruling on sovereignty.",
+   "options": [
+    "Tribunal T must hear the case to ensure justice.",
+    "Tribunal T can rule on sovereignty if both parties informally agree.",
+    "Tribunal T must reject the petition due to lack of jurisdiction.",
+    "Tribunal T can transfer the case to a domestic court."
+   ],
+   "answer": "C",
+   "explanation": "Under the given principle, a court cannot act without statutory authority, so it must reject the petition.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-29-q8",
+   "question": "Principle: State consent is a prerequisite for the binding nature of international judicial rulings. Facts: Country X refuses to sign the treaty establishing Court Y, yet Court Y issues a binding order against Country X.",
+   "options": [
+    "The order is valid because international courts have universal jurisdiction.",
+    "The order lacks foundational validity since Country X never consented.",
+    "Country X is legally bound to pay a penalty.",
+    "The UN Security Council must enforce the order automatically."
+   ],
+   "answer": "B",
+   "explanation": "Without state consent, international judicial bodies lack the jurisdiction and binding authority over that state.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-11-29-q9",
+   "question": "Choose the word most nearly opposite in meaning to 'Impasse':",
+   "options": [
+    "Stalemate",
+    "Deadlock",
+    "Breakthrough",
+    "Standstill"
+   ],
+   "answer": "C",
+   "explanation": "An impasse is a deadlock or stalemate, whereas a breakthrough represents progress and resolution.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-29-q10",
+   "question": "Choose the word most nearly similar in meaning to 'Prudence':",
+   "options": [
+    "Rashness",
+    "Discretion",
+    "Folly",
+    "Negligence"
+   ],
+   "answer": "B",
+   "explanation": "Prudence means acting with care, caution, and discretion.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Fair play: on a hurried delimitation of Lok Sabha constituencies",
+   "url": "https://www.thehindu.com/opinion/editorial/fair-play-on-a-hurried-delimitation-of-lok-sabha-constituencies/article71751034.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Lifting off: on China’s launch of Pakistan’s first astronaut",
+   "url": "https://www.thehindu.com/opinion/editorial/lifting-off-on-chinas-launch-of-pakistans-first-astronaut/article71751065.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "BJP slaps ‘anti-women’ label on Rahul Gandhi, Congress",
+   "url": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "J&K govt. notifies National Law University with headquarters in Budgam, campus in Jammu",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-govt-notifies-national-law-university-with-headquarters-in-budgam-campus-in-jammu/article71755293.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Adopt zero-tolerance towards crime, corruption: Bihar CM tells State officials",
+   "url": "https://www.thehindu.com/news/national/bihar/adopt-zero-tolerance-towards-crime-corruption-bihar-cm-tells-state-officials/article71755750.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "MCC society in Keralam’s Kannur wins national award",
+   "url": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
+   "url": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+   "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+   "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+   "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+   "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+   "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Dozens reported killed in series of Myanmar air attacks",
+   "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Weather, supply uncertainties may accelerate India inflation, report says",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Indian police disperse protest outside Meta offices with water cannon",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Australia's conservatives oust Labor, see off One Nation in Victoria state",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUp5SW1BR0dXaTY3Mmgwa2RyaHp5ODl3bENXUm1jaXhBQ3ZzUGIzTFlCVFhKdGJQUTczVXRZSXRXVmcwdUV6QTN5bGU0OEI3X1RkTW1GdjhrSHliN1BTSlMxQlFVclYzQlB0UUdBLXpXaklfRTl5M3NKUzBZUHAwUE1vdVJBV3A0MTBtU1l5Zm0xeGpERXlhMTdMUjVSOGFjenBfNWhVTXM0aHc0TnNDNnh1OWZiZjhfUXlXRXUtSGhKYkU?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Ruling party makes gains in Taiwan local elections watched by China",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd0hYazFSNFdJenpCQmdWUUh0cUZOTHhJWm5hYnB4ampiMXJRamNxVGtST2NuTV9rS2hjUHFUWElIUjhtX3VlZFlWTkpBOWh5SmJkNGdJd1VFVFFWSmR4LURfQUx0ZDVmWnk3MEpuc3hMN0QwaXFwYnZMc3kteEJpWUduWWNITVkwNTJGaGVRSWdHNVNyNjhn?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Myanmar's military carries out four airstrikes over three days, killing more than 60 people in Mobye in Shan State, Rakhine State, and Magway Region, according to witnesses and the opposition National Unity Government.",
+  "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around USD$5.9M in assets, it is the largest bank failure in the United States since Republic First Bancorp in 2024.",
+  "The International Tribunal for the Law of the Sea rejects Argentina's request to suspend a British-Israeli oil project at the Sea Lion Field near the disputed Falkland Islands, citing jurisdictional limits concerning sovereignty.",
+  "Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
+  "The ruling Democratic Progressive Party wins control of 10 of the country's 22 local governments, increasing its share from the previous election, while the opposition Kuomintang wins 12, a decline.",
+  "In association football, Palmeiras defeats the Argentine team Estudiantes de La Plata 1–0 to win their fourth Copa Libertadores title, becoming, with Flamengo, the most successful Brazilian clubs in the continental competition."
+ ]
+}
