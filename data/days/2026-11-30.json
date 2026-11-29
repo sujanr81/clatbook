@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "date": "2026-11-30",
+ "summary": "Today's international developments highlight pivotal constitutional and democratic processes across Europe. In Spain, citizens turned out in historic numbers for a snap general election. Early vote tabulations place Alberto Núñez Feijóo's conservative People's Party at the forefront of the race, though securing a functional governing majority in the Congress of Deputies will require formal coalition backing from Santiago Abascal's right-wing Vox party. Meanwhile, Switzerland showcased direct democracy through four national referendums. Swiss voters approved measures restricting fireworks to mitigate environmental noise pollution and backed the relaxation of weapons export controls. However, the electorate turned down proposed increases to value-added tax for pension funding as well as revisions to the joint tax framework for married couples.",
+ "motivation": "Democracy thrives on precision, just like your legal aptitude. Always dissect the legal principle before reading factual premises to identify operative elements swiftly and avoid falling for enticing distractor options.",
+ "stories": [
+  {
+   "id": "2026-11-30-s1",
+   "headline": "Spain Holds Snap General Election Amid High Turnout",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Spaniards voted in a snap general election to elect representatives to the Congress of Deputies and the Senate.",
+    "The national election recorded historically high voter turnout across various autonomous communities.",
+    "Preliminary results placed the conservative People's Party, led by opposition figure Alberto Núñez Feijóo, in the lead.",
+    "Vote projections indicate the People's Party requires the parliamentary backing of Santiago Abascal's Vox to form a government.",
+    "The political scenario reflects ongoing coalition dynamics and legislative fragmentation typical of contemporary European democracies."
+   ],
+   "why_it_matters": "Understanding coalition formation and parliamentary procedures in European democracies aids in comparative constitutional law questions for CLAT.",
+   "static_link": "Spain functions as a parliamentary constitutional monarchy where the executive government must secure the confidence of the lower house, the Congress of Deputies.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+   }
+  },
+  {
+   "id": "2026-11-30-s2",
+   "headline": "Swiss Voters Approve Fireworks Restrictions and Relaxed Arms Exports",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Switzerland held nationwide referendums on four distinct federal ballot propositions.",
+    "A popular initiative aimed at curbing fireworks to diminish persistent noise pollution was approved by voters.",
+    "Voters accepted a proposal to ease current legal restrictions on the export of Swiss manufactured weapons.",
+    "A measure proposing to increase the value-added tax to finance the federal pension scheme was rejected.",
+    "Citizens also voted down a proposed overhaul of the joint taxation rules applicable to married couples."
+   ],
+   "why_it_matters": "Direct democracy mechanisms like popular initiatives and referendums are core comparative public law concepts frequently tested in CLAT.",
+   "static_link": "Switzerland is a premier global example of direct democracy, allowing citizens to alter constitutional provisions via popular initiatives or veto federal laws via optional referendums.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Spain's bicameral parliament is officially called the Cortes Generales, comprising the Congress of Deputies and the Senate.",
+   "type": "Static",
+   "topic": "World Polity",
+   "verify": false
+  },
+  {
+   "fact": "Direct democracy allows citizens to directly decide policy initiatives through instruments such as referendums, plebiscites, and popular initiatives.",
+   "type": "Static",
+   "topic": "Political Systems",
+   "verify": false
+  },
+  {
+   "fact": "Switzerland does not have a single head of state; executive authority is collectively held by the seven-member Federal Council.",
+   "type": "Static",
+   "topic": "Comparative Politics",
+   "verify": false
+  },
+  {
+   "fact": "In India, Article 75(3) of the Constitution mandates that the Council of Ministers is collectively responsible to the House of the People (Lok Sabha).",
+   "type": "Static",
+   "topic": "Indian Constitution",
+   "verify": false
+  },
+  {
+   "fact": "Under the Swiss constitutional framework, constitutional amendments proposed by initiative require a double majority of both popular votes and cantons.",
+   "type": "Static",
+   "topic": "Comparative Law",
+   "verify": false
+  },
+  {
+   "fact": "Noise pollution regulations in India are primarily governed under the Noise Pollution (Regulation and Control) Rules, 2000, under the Environment (Protection) Act, 1986.",
+   "type": "Static",
+   "topic": "Environmental Law",
+   "verify": false
+  },
+  {
+   "fact": "The Supreme Court of India held in Church of God (Full Gospel) in India v. KKRMC that religious freedom under Article 25 does not extend to creating noise pollution.",
+   "type": "Static",
+   "topic": "Case Law",
+   "verify": false
+  },
+  {
+   "fact": "A Value Added Tax (VAT) is a consumption tax placed on a product whenever value is added at each stage of the supply chain.",
+   "type": "Static",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Spain joined the North Atlantic Treaty Organization (NATO) in 1982 and the European Union in 1986.",
+   "type": "Static",
+   "topic": "International Organisations",
+   "verify": false
+  },
+  {
+   "fact": "Swiss referendum results approved restrictions on fireworks and eased arms export rules, while defeating pension VAT increases and joint marriage tax reforms.",
+   "type": "Dynamic",
+   "topic": "International Affairs",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-11-30-l1",
+   "question": "Which of the following determinations is legally sound under the stated principle?",
+   "options": [
+    "The President must invite Party Y because post-election alliances between parties with conflicting doctrines are void.",
+    "The President must call for fresh elections immediately because no single party secured 151 seats independently.",
+    "The President is obligated to invite Marcus because the alliance of Party X and Party Z commands a combined majority of 185 seats.",
+    "The President must appoint an independent caretaker committee to govern until a single party achieves an absolute majority."
+   ],
+   "answer": "C",
+   "explanation": "Applying the principle strictly, the head of state must invite the leader most likely to command the confidence of the majority of the house. Parties lacking a standalone majority are explicitly permitted to form a coalition to establish this majority. Parties X and Z jointly control 185 seats, which comfortably exceeds the 151-seat threshold. Past campaign rivalries or ideological differences are not legal grounds for disqualifying a valid legislative majority under the principle.",
+   "title": "Coalition Governance and Executive Appointment",
+   "area": "Constitutional Law",
+   "principle": "In a parliamentary system, the head of state must invite the political leader who is most likely to command the confidence of the majority in the elected legislative assembly to form the government. A party lacking a clear absolute majority may enter into a coalition or post-poll arrangement to demonstrate such majority support.",
+   "facts": "Following general elections in the Republic of Calida, Party X secured 140 seats, Party Y won 120 seats, and Party Z secured 45 seats in a 300-seat house where 151 constitutes a majority. Party X and Party Z entered into a formal written alliance pledging mutual support to elect Party X's leader, Marcus, as Prime Minister. Party Y challenged this, asking the President to reject the alliance on the grounds that Party X and Party Z had campaigned against each other and held conflicting political doctrines.",
+   "context": "Reflects the post-election governance scenario in Spain, where Alberto Núñez Feijóo's People's Party requires coalition support from Vox to attain the requisite parliamentary majority.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+   }
+  },
+  {
+   "id": "2026-11-30-l2",
+   "question": "Is the organisation liable for creating a public nuisance?",
+   "options": [
+    "No, because an activity continuously practiced for two decades acquires prescriptive immunity from nuisance claims.",
+    "Yes, because the excessive noise unreasonably interfered with the peace, health, and comfort of the neighbourhood, and custom is no defence.",
+    "No, because the disturbance was temporary and lasted for only three consecutive nights during a recognized festival.",
+    "Yes, but only if the hospital authorities prove direct pecuniary loss resulting from the distress caused to patients."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, any unreasonable activity causing substantial inconvenience, annoyance, or harm to the comfort, health, or peace of the neighbourhood constitutes a public nuisance. Furthermore, the principle explicitly clarifies that customary celebratory practice does not serve as a valid legal defence. The organisation's noise caused substantial health and sleep disturbances to the public, satisfying all criteria for liability irrespective of its twenty-year celebration history.",
+   "title": "Actionable Public Nuisance from Excessive Noise",
+   "area": "Law of Torts",
+   "principle": "A public nuisance consists of an unreasonable act or omission that causes substantial inconvenience, annoyance, or harm to the health, peace, or comfort of the public at large within a neighbourhood. Customary celebratory practice does not provide a legal defence against an established claim of public nuisance.",
+   "facts": "To celebrate a traditional annual community event, an organisation detonated high-intensity, explosive fireworks throughout late-night hours for three consecutive days in a crowded urban locality. Residents experienced severe sleep deprivation, and local medical facilities reported severe distress among vulnerable patients. The organisation argued that the display was non-actionable because fireworks had been deployed for the same festival annually for over twenty years without any resident taking formal legal action.",
+   "context": "Connects to the Swiss referendum wherein citizens voted in favour of an environmental initiative restricting fireworks to curb noise pollution and protect public comfort.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Direct Democracy and the Perils of Popular Statecraft",
+  "passage": [
+   "Switzerland’s long-standing tradition of direct democracy has once again captivated observers worldwide, as citizens recently weighed in on contentious national ballot initiatives spanning environmental peace, fiscal welfare, and defense industry rules. While the rejection of pension-funding tax increases and the passage of noise-curbing firework bans reflect immediate civic preferences, it is the popular approval easing restrictions on weapons exports that prompts profound ethical and geopolitical scrutiny. Proponents of direct democracy assert that conferring sovereign decision-making power upon the citizenry ensures unadulterated civic legitimacy, preventing opaque elite consensus from dictating state trajectory. In their view, allowing the electorate to balance industrial vitality against neutrality principles embodies the pinnacle of democratic empowerment.",
+   "However, subjecting complex strategic diplomacy to simple binary plebiscites exposes fundamental shortcomings in civic governance. Foreign policy and national defense regulations are inherently delicate, requiring nuanced appreciation of international humanitarian law, international treaties, and multilateral alliances. When strategic arms trade policies are reduced to campaign rhetoric and settled at the ballot box, systemic considerations of global stability risk being eclipsed by domestic economic arguments or isolationist sentiments. Critics contend that representative bodies, equipped with specialized committees and diplomatic oversight, are inherently better suited to navigate the hazardous waters of international statecraft.",
+   "Moreover, direct ballot votes often engender contradictory geopolitical outcomes. A society can conscientiously vote to curb domestic noise pollution caused by fireworks to protect public serenity, while simultaneously voting to liberalize foreign arms sales destined for unstable foreign theaters. Such incongruities reveal how plebiscitary systems can divorce local moral sentiments from international ramifications. In representative republics, deliberative compromise forces lawmakers to align disparate policy threads into a coherent strategic framework, preventing stark ethical disconnects.",
+   "Ultimately, direct democracy remains a venerable constitutional ideal, yet its wholesale extension into sovereign defense commerce remains contentious. While popular consultations undoubtedly democratize domestic administration, applying unfiltered majority rule to high-stakes defense posture risks compromising global obligations. As nations navigate an increasingly precarious world order, balancing democratic input with sophisticated institutional deliberation will remain an essential constitutional safeguard."
+  ],
+  "central_argument": "Direct democracy provides civic legitimacy but proves poorly suited for complex foreign policy and defense regulation, where plebiscites can yield ethically inconsistent and strategically hazardous outcomes.",
+  "arguments_for": [
+   "Direct democracy guarantees that foreign policy reflects genuine popular will rather than self-interested bureaucratic consensus.",
+   "Empowering voters to decide arms export regulations promotes civic accountability and institutional transparency.",
+   "Plebiscites eliminate the gap between elite diplomatic alignments and domestic voter priorities."
+  ],
+  "counterpoints": [
+   "Average voters frequently lack specialized knowledge of international treaties, humanitarian law, and diplomatic commitments.",
+   "Binary ballot initiatives oversimplify complex geopolitical dilemmas and encourage parochial domestic considerations.",
+   "Plebiscitary decision-making risks producing stark moral contradictions between domestic welfare policies and foreign defense commerce."
+  ],
+  "tone": "Evaluative",
+  "key_terms": [
+   "Plebiscitary - Relating to direct popular votes or referendums on public issues.",
+   "Pinnacle - The highest or most culminated point of development.",
+   "Statecraft - The art of conducting sovereign affairs and international diplomacy.",
+   "Incongruity - A state of being out of harmony, inconsistent, or incompatible."
+  ],
+  "questions": [
+   {
+    "id": "2026-11-30-r1",
+    "question": "Which of the following best expresses the central argument of the passage?",
+    "options": [
+     "Direct democracy is inherently superior to representative republicanism for deciding domestic civic issues.",
+     "Subjecting complex foreign defense policy to direct popular votes risks dangerous geopolitical contradictions.",
+     "Voters inevitably prioritize industrial arms manufacturing over humanitarian values in national plebiscites.",
+     "Representative legislative committees must be completely stripped of authority over international treaties."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that while direct democracy has domestic virtues, applying it to foreign policy and weapons exports creates hazardous ethical and strategic contradictions."
+   },
+   {
+    "id": "2026-11-30-r2",
+    "question": "What primary paradox does the author highlight regarding recent Swiss ballot decisions?",
+    "options": [
+     "Citizens voted to fund national pensions while rejecting joint taxation for married couples.",
+     "Voters supported public peace by curbing fireworks while simultaneously easing foreign arms exports.",
+     "Citizens rejected international alliances while agreeing to expand diplomatic committees.",
+     "Voters chose domestic fiscal austerity while demanding heavy military spending."
+    ],
+    "answer": "B",
+    "explanation": "The third paragraph notes the incongruity of citizens voting to curb local noise from fireworks while simultaneously easing arms sales abroad."
+   },
+   {
+    "id": "2026-11-30-r3",
+    "question": "The author's tone toward the application of direct democracy to sovereign arms policy can best be described as:",
+    "options": [
+     "Unabashedly celebratory and dismissive of representative institutions",
+     "Openly cynical and completely hostile to popular participation",
+     "Critically analytical and cautious regarding plebiscitary foreign policy",
+     "Indifferent and purely descriptive of parliamentary procedure"
+    ],
+    "answer": "C",
+    "explanation": "The author acknowledges the virtues of direct democracy but critically analyzes the risks of applying it to defense and diplomacy, adopting a cautious, analytical tone."
+   },
+   {
+    "id": "2026-11-30-r4",
+    "question": "In the context of the third paragraph, the word 'incongruities' most nearly means:",
+    "options": [
+     "Systematic illegalities",
+     "Striking discrepancies",
+     "Constitutional amendments",
+     "Diplomatic negotiations"
+    ],
+    "answer": "B",
+    "explanation": "'Incongruities' refers to inconsistencies, incompatibilities, or striking discrepancies between two concurrent policy outcomes."
+   },
+   {
+    "id": "2026-11-30-r5",
+    "question": "Which of the following assumptions underlies the author's argument against plebiscites in defense trade?",
+    "options": [
+     "Representative assemblies always succeed in creating faultless foreign policy frameworks.",
+     "Defense policy requires specialized deliberations that simple binary votes cannot adequately capture.",
+     "The public should never be allowed to vote on any domestic environmental initiatives.",
+     "Elite consensus is fundamentally unconcerned with national security or trade vitality."
+    ],
+    "answer": "B",
+    "explanation": "The author assumes that foreign policy and defense regulation require nuanced knowledge and deliberation that cannot be accommodated by simple binary referendum choices."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Incongruity",
+   "meaning": "The quality of being out of place, inappropriate, or inconsistent.",
+   "pos": "noun",
+   "sentence": "Observers noted the incongruity of voters banning domestic fireworks while liberalizing foreign arms exports.",
+   "synonyms": "inconsistency, discrepancy, contradiction, disparity",
+   "antonyms": "consistency, harmony, conformity, congruence"
+  },
+  {
+   "word": "Plebiscite",
+   "meaning": "A direct vote by the entire electorate on a specific public question or constitutional issue.",
+   "pos": "noun",
+   "sentence": "The national plebiscite settled the contested question of weapons export restrictions.",
+   "synonyms": "referendum, ballot initiative, popular vote, poll",
+   "antonyms": "dictate, fiat, decree, executive order"
+  },
+  {
+   "word": "Statecraft",
+   "meaning": "The skillful management of sovereign affairs and international relations.",
+   "pos": "noun",
+   "sentence": "Prudent statecraft requires balancing humanitarian obligations with strategic economic objectives.",
+   "synonyms": "diplomacy, statesmanship, foreign policy, governance",
+   "antonyms": "mismanagement, ineptitude, tactlessness, maladministration"
+  },
+  {
+   "word": "Venerable",
+   "meaning": "Commanding respect because of great age, dignity, or historic character.",
+   "pos": "adjective",
+   "sentence": "Switzerland maintains a venerable system of direct democracy dating back generations.",
+   "synonyms": "revered, esteemed, distinguished, hallowed",
+   "antonyms": "disreputable, dishonorable, ignominious, unrespected"
+  },
+  {
+   "word": "Divorce",
+   "meaning": "To completely separate or sever the connection between two concepts or entities.",
+   "pos": "verb",
+   "sentence": "Critics argue that binary ballot measures divorce ethical principles from strategic foreign consequences.",
+   "synonyms": "separate, detach, sever, decouple",
+   "antonyms": "unite, connect, integrate, combine"
+  },
+  {
+   "word": "Parochial",
+   "meaning": "Having a limited, narrow, or localized outlook or scope.",
+   "pos": "adjective",
+   "sentence": "National referendums can risk prioritizing parochial domestic concerns over international legal obligations.",
+   "synonyms": "provincial, insular, narrow-minded, localized",
+   "antonyms": "cosmopolitan, global, broad-minded, international"
+  },
+  {
+   "word": "Deliberative",
+   "meaning": "Involving careful discussion, deep consideration, and debate before reaching a decision.",
+   "pos": "adjective",
+   "sentence": "Representative democracies rely on deliberative processes within specialized parliamentary bodies.",
+   "synonyms": "thoughtful, reflective, consultative, reasoned",
+   "antonyms": "impulsive, hasty, unconsidered, arbitrary"
+  },
+  {
+   "word": "Unadulterated",
+   "meaning": "Not diluted, mixed, or corrupted by extraneous elements; pure and complete.",
+   "pos": "adjective",
+   "sentence": "Advocates claim that citizen initiatives express the unadulterated will of the populace.",
+   "synonyms": "pure, untainted, unalloyed, pristine",
+   "antonyms": "corrupted, tainted, impure, diluted"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-11-30-q1",
+   "question": "In the 2026 Swiss referendums, which two ballot measures were formally approved by voters according to reports?",
+   "options": [
+    "Increases to VAT for pensions and restrictions on fireworks",
+    "Joint taxation for couples and VAT increases for pensions",
+    "Restrictions on fireworks and easement of weapons export rules",
+    "Easement of arms exports and joint taxation for married couples"
+   ],
+   "answer": "C",
+   "explanation": "Swiss voters accepted the firework initiative and the easement of export restrictions on weapons, while rejecting the VAT increase and joint taxation measures.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-30-q2",
+   "question": "Following preliminary counting in the 2026 Spanish snap general election, which party was projected to require Vox's support to govern?",
+   "options": [
+    "People's Party",
+    "Socialist Workers' Party",
+    "Podemos",
+    "Citizens Party"
+   ],
+   "answer": "A",
+   "explanation": "The conservative People's Party, led by Alberto Núñez Feijóo, required the support of the populist right party Vox to form a governing majority.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-30-q3",
+   "question": "Which specific tax proposal aimed at funding the state pension system was rejected by Swiss voters in the 2026 ballot?",
+   "options": [
+    "Corporate income surcharge",
+    "Value-added tax increase",
+    "National wealth inheritance levy",
+    "Capital gains transaction tax"
+   ],
+   "answer": "B",
+   "explanation": "The proposed increase to the value-added tax (VAT) intended to fund state pensions was rejected by Swiss voters.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-30-q4",
+   "question": "What is the lower house of the Spanish parliamentary legislature known as?",
+   "options": [
+    "Federal Council",
+    "National Assembly",
+    "Chamber of Deputies",
+    "Congress of Deputies"
+   ],
+   "answer": "D",
+   "explanation": "The Spanish Cortes Generales consists of the Congress of Deputies (lower house) and the Senate (upper house).",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-30-q5",
+   "question": "Which of the following best defines a direct democracy mechanism where citizens propose constitutional amendments or laws through petitions?",
+   "options": [
+    "Recall election",
+    "Popular initiative",
+    "Executive referendum",
+    "Legislative veto"
+   ],
+   "answer": "B",
+   "explanation": "A popular initiative (or citizens' initiative) is a democratic device allowing voters to propose legislation or amendments via petition.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-11-30-q6",
+   "question": "Switzerland's unique executive branch consists of a collective body known as what?",
+   "options": [
+    "The Federal Council",
+    "The State Duma",
+    "The Council of States",
+    "The National Council"
+   ],
+   "answer": "A",
+   "explanation": "The Federal Council is the seven-member executive council that serves as the collective head of state and government of Switzerland.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-30-q7",
+   "question": "Legal Principle: A referendum outcome is legally invalid if the subject matter directly violates an existing peremptory norm of international law (jus cogens). Fact: State X voters pass an initiative authorizing military trade with regimes actively committing genocide. Is this measure legally valid under international law?",
+   "options": [
+    "Yes, because the sovereign will of the people in a democracy overrides external conventions.",
+    "No, because the prohibition of facilitating genocide constitutes a non-derogable jus cogens norm.",
+    "Yes, provided that the legislation is enacted through a domestic constitutional amendment.",
+    "No, but only if the United Nations Security Council passes an enforcement resolution."
+   ],
+   "answer": "B",
+   "explanation": "Under the stated principle, ballot measures violating peremptory norms (jus cogens), such as prohibitions connected to genocide, are legally invalid.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-30-q8",
+   "question": "Legal Principle: In a parliamentary system, the head of state must invite the leader who can command the confidence of the lower house to form the government. Fact: Party P wins the most seats but falls short of a majority. Party P and Party V agree on a coalition commanding 52% of seats. Must the head of state call on Party P's leader?",
+   "options": [
+    "No, because Party P did not secure a single-party absolute majority.",
+    "Yes, because the coalition leader commands the confidence of the legislative lower house.",
+    "No, the head of state must order an immediate fresh election to break the deadlock.",
+    "Yes, but only if all independent members of parliament also submit written approval."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle, the leader who commands the confidence of the majority of the house (via coalition) is called to form the government.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-11-30-q9",
+   "question": "In political reporting, what is the meaning of the word 'easement' when applied to export restrictions on weapons?",
+   "options": [
+    "The complete cancellation and outlawing of international trade",
+    "The relaxation or lessening of strict regulatory burdens",
+    "The imposition of punitive embargoes against foreign nations",
+    "The mandatory nationalization of private defense contractors"
+   ],
+   "answer": "B",
+   "explanation": "'Easement' refers to the act of easing, mitigating, relaxing, or lessening legal restrictions or burdens.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-11-30-q10",
+   "question": "Choose the option that represents an antonym of the word 'snap' as used in the phrase 'snap election'.",
+   "options": [
+    "Precipitous",
+    "Impromptu",
+    "Scheduled",
+    "Provisional"
+   ],
+   "answer": "C",
+   "explanation": "A 'snap' election is called suddenly or earlier than expected; its antonym is a 'scheduled' or routine election.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+   "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mineral melee: on Mines and Minerals (Development and Regulation) Amendment Act 2026",
+   "url": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
+   "url": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mandaviya launches film to mark India’s Olympic campaign",
+   "url": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "BJP must be defeated in U.P.: Raja says after meeting Akhilesh",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara college event",
+   "url": "https://www.thehindu.com/news/national/gujarat/comedian-bhuvan-bam-booked-over-obscene-conduct-at-vadodara-college-event/article71758722.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Baramulla man found dead in PoK after ‘bid to meet deported wife, children’",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/baramulla-man-found-dead-in-pok-after-bid-to-meet-deported-wife-children/article71758145.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+   "url": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Bukele threatens Haitian gang members if they do not surrender",
+   "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+   "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+   "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+   "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+   "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Right, far-right parties set to win Spain’s elections",
+   "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+  }
+ ],
+ "source_titles": [
+  "Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election. Amid an historic turnout, preliminary counting indicates that the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, needs the support of Santiago Abascal's populist right Vox in order to govern.",
+  "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected."
+ ]
+}
