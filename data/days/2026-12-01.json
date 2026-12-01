@@ -1,0 +1,704 @@
+{
+ "version": 1,
+ "date": "2026-12-01",
+ "summary": "Today's updates cover key developments across governance, economics, and international law. The Ministry of Health proposed amendments to the Drugs Rules to improve homoeopathic medicine availability. Economic data shows robust GDP growth, industrial expansion, and a major World Bank report noting a sharp decline in India's extreme poverty and Gini inequality index. Internationally, the US FDA authorized a novel multiplex Mpox and syphilis test, the ICC commenced the historic trial of Rodrigo Duterte, and Paris courts upheld convictions in political financing cases. In Europe, Sweden formed its government while Australia witnessed a historic electoral shift in Victoria.",
+ "motivation": "Consistency is your greatest superpower in mastering CLAT; keep pushing forward with unwavering focus! Study Tip: Revise high-frequency indicators like IIP and Gini coefficients alongside static economic terms to tackle data-driven LR passages effortlessly.",
+ "stories": [
+  {
+   "id": "2026-12-01-s1",
+   "headline": "Proposed changes to Drugs Rules to boost homoeopathic drug access",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The Health Ministry has proposed amending Entry No. 31 of Schedule K in the Drugs Rules, 1945.",
+    "The change allows licensed allopathic wholesale drug dealers under Rule 61 to stock and distribute homoeopathic medicines.",
+    "It aims to resolve supply chain constraints and improve medicine availability in retail stores.",
+    "The Drugs Technical Advisory Board (DTAB) agreed to this proposal in its 93rd meeting.",
+    "A draft Gazette notification was issued on November 18, 2026, inviting public feedback."
+   ],
+   "why_it_matters": "Important for CLAT aspirants tracking delegated legislation, public health administration, and statutory rule-making processes in India.",
+   "static_link": "Drugs and Cosmetics Act, 1940 and Drugs Rules, 1945",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Health and Family Welfare",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344093"
+   }
+  },
+  {
+   "id": "2026-12-01-s2",
+   "headline": "World Bank report highlights sharp decline in Indian extreme poverty",
+   "category": "Reports & Indices",
+   "region": "India",
+   "notes": [
+    "The World Bank Poverty & Equity Brief reports India's extreme poverty rate fell from 27.1% in 2011 to 2.6% in 2023.",
+    "Around 30.7 crore people moved out of extreme poverty under the $3.00 per day line.",
+    "The Gini index measuring inequality dropped from 28.8 in 2011 to 23.0 in 2023.",
+    "Rural and urban monthly per capita consumption expenditure (MPCE) saw substantial growth.",
+    "Labour force participation and worker population ratios have also improved significantly."
+   ],
+   "why_it_matters": "Essential data for essay writing and reading comprehension passages on socio-economic development and welfare schemes in CLAT.",
+   "static_link": "Article 47 of the Constitution of India (Duty of the State to raise the level of nutrition and public health)",
+   "verify": false,
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344145"
+   }
+  },
+  {
+   "id": "2026-12-01-s3",
+   "headline": "India's economy shows robust growth with high industrial output",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "India's real GDP grew by 7.9% in the second quarter, backed by strong domestic demand and exports.",
+    "The Index of Industrial Production (IIP) recorded a year-on-year growth of 13.2% in October 2026.",
+    "The services sector output is tracked by a trial Index of Services Production (ISP), covering 22 sub-sectors.",
+    "Manufacturing saw positive growth across all 23 industry groups in October 2026.",
+    "Enhanced infrastructure spending and digital expansion underpin these macroeconomic gains."
+   ],
+   "why_it_matters": "Helps in understanding core economic concepts, national income accounting, and high-frequency indicators tested in current affairs questions.",
+   "static_link": "Office of Economic Adviser, Department for Promotion of Industry and Internal Trade (DPIIT)",
+   "verify": false,
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344076"
+   }
+  },
+  {
+   "id": "2026-12-01-s4",
+   "headline": "US FDA issues emergency use authorization for novel Lesion panel test",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "The US FDA authorized Roche's Lesion panel under an emergency use framework.",
+    "It is the first molecular test authorized by the FDA to detect syphilis.",
+    "The multiplex test also identifies HSV-1, HSV-2, and Mpox in humans.",
+    "This diagnostic tool significantly improves clinical screening capabilities for multiple infections simultaneously.",
+    "The authorization addresses critical public health and environmental health surveillance needs."
+   ],
+   "why_it_matters": "Relevant for science and technology updates, international health regulatory bodies, and emerging medical diagnostics.",
+   "static_link": "World Health Organization (WHO) international health regulations",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"
+   }
+  },
+  {
+   "id": "2026-12-01-s5",
+   "headline": "ICC begins trial of former Philippine leader Rodrigo Duterte",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The International Criminal Court has commenced the trial of former Philippine president Rodrigo Duterte.",
+    "He faces three counts of crimes against humanity linked to his controversial war on drugs.",
+    "Duterte is the first former Asian leader to stand trial before the ICC.",
+    "The charges originate from actions taken during his tenure as Davao City mayor and president.",
+    "The proceedings represent a major milestone in international criminal accountability."
+   ],
+   "why_it_matters": "Crucial for international law, jurisdiction of the International Criminal Court, and global human rights standards tested in legal reasoning.",
+   "static_link": "Rome Statute of the International Criminal Court",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"
+   }
+  },
+  {
+   "id": "2026-12-01-s6",
+   "headline": "Paris court upholds Nicolas Sarkozy conviction in campaign finance case",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Court of Appeal of Paris upheld criminal conspiracy convictions in the Sarkozy-Qaddafi affair.",
+    "Former French president Nicolas Sarkozy received a five-year prison sentence.",
+    "The judgment includes a 100,000 euro fine and a five-year ban from holding public office and voting.",
+    "Sentences for former associates Brice Hortefeux and Claude Guéant were also reviewed and ruled upon.",
+    "The case centers around allegations of illegal foreign financing during the 2007 French presidential election."
+   ],
+   "why_it_matters": "Exemplifies foreign legal systems, anti-corruption laws, and accountability of high-profile political figures.",
+   "static_link": "French Judiciary and Council of State framework",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"
+   }
+  },
+  {
+   "id": "2026-12-01-s7",
+   "headline": "Ulf Kristersson elected for second term as Swedish Prime Minister",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Riksdag elected Ulf Kristersson as Prime Minister for a second consecutive term.",
+    "The government formation followed a split within the Centre Party.",
+    "The Sweden Democrats abstained during the crucial legislative vote.",
+    "Sweden continues to navigate complex coalition politics and parliamentary negotiations.",
+    "The election reflects ongoing political shifts across Scandinavian governance models."
+   ],
+   "why_it_matters": "Important for understanding parliamentary democracies, proportional representation, and cabinet forms of government.",
+   "static_link": "Instrument of Government (one of the four fundamental laws of the Swedish Constitution)",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"
+   }
+  },
+  {
+   "id": "2026-12-01-s8",
+   "headline": "Victorian Greens projected to form opposition in historic Australian shift",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Victorian Greens are projected to form the official opposition in the Victorian Legislative Assembly.",
+    "This marks a historic first for Australian politics at state or federal levels.",
+    "Traditionally, opposition roles have been held solely by the Labor Party or the Liberal-National Coalition.",
+    "The outcome reflects changing voter alignments and regional political dynamics in Australia.",
+    "It signals a potential multi-party evolution in modern Australian legislative politics."
+   ],
+   "why_it_matters": "Useful for comparative constitutional law and understanding diverse electoral systems across Commonwealth nations.",
+   "static_link": "Australian Westminster parliamentary system and preferential voting",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The International Criminal Court (ICC) is permanently seated at The Hague in the Netherlands.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "The Rome Statute establishing the International Criminal Court entered into force on July 1, 2002.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "The Gini coefficient is a statistical measure used to gauge economic inequality in a population's income distribution.",
+   "type": "Static",
+   "topic": "Economics",
+   "verify": false
+  },
+  {
+   "fact": "The Drugs and Cosmetics Act in India was enacted by the Central Legislature in the year 1940.",
+   "type": "Static",
+   "topic": "Statutory Law",
+   "verify": false
+  },
+  {
+   "fact": "The Index of Industrial Production (IIP) in India is compiled and published monthly by the National Statistical Office (NSO).",
+   "type": "Static",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "The US Food and Drug Administration (FDA) operates under the United States Department of Health and Human Services.",
+   "type": "Static",
+   "topic": "Global Health",
+   "verify": false
+  },
+  {
+   "fact": "The Swedish parliament, known as the Riksdag, is a unicameral legislative body consisting of 349 members.",
+   "type": "Static",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "India's real GDP growth recorded a robust 7.9% in the second quarter of FY27.",
+   "type": "Dynamic",
+   "topic": "Indian Economy",
+   "verify": false
+  },
+  {
+   "fact": "According to the World Bank Poverty Brief released in late 2026, India's extreme poverty rate fell to 2.6% in 2023.",
+   "type": "Dynamic",
+   "topic": "Poverty Statistics",
+   "verify": false
+  },
+  {
+   "fact": "The World Bank headquarters is located in Washington, D.C., United States.",
+   "type": "Static",
+   "topic": "International Finance",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-01-l1",
+   "question": "Will the challenge by the consumer rights group succeed based on administrative law principles?",
+   "options": [
+    "Yes, because the executive can never modify subordinate legislation once framed without a full act of parliament.",
+    "No, because delegated legislation allows the executive to frame and amend operational rules within the bounds set by the parent statute.",
+    "Yes, because distribution of homoeopathic medicines is an exclusive legislative subject reserved solely for state assemblies.",
+    "No, because the judiciary has absolute power to draft all administrative rules regarding healthcare."
+   ],
+   "answer": "B",
+   "explanation": "Delegated legislation permits the executive or authorized administrative bodies to make and amend rules (like the Drugs Rules) to implement the objectives of the parent statute (the Drugs and Cosmetics Act, 1940), provided they do not exceed statutory authority.",
+   "title": "Delegated Legislation and Statutory Rule-Making",
+   "area": "Administrative Law",
+   "principle": "The legislature may delegate rule-making power to an executive authority or administrative board, provided the parent statute lays down the essential legislative policy and guidance, and any rules framed must remain within the four corners of the enabling Act.",
+   "facts": "The Union Health Ministry proposed an amendment to the Drugs Rules, 1945, using powers derived from the Drugs and Cosmetics Act, 1940, to allow allopathic wholesale dealers to distribute homoeopathic medicines. A consumer rights group challenges this executive rule modification, arguing that the executive has no inherent power to alter pharmaceutical distribution channels without a fresh parliamentary debate and vote.",
+   "context": "Relates to the Ministry of Health and Family Welfare proposing amendments to the Drugs Rules, 1945 to streamline the homoeopathic medicine supply chain.",
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344145"
+   }
+  },
+  {
+   "id": "2026-12-01-l2",
+   "question": "Is the defense argument regarding absolute sovereign immunity legally sound under international criminal jurisprudence?",
+   "options": [
+    "Yes, because former heads of state retain perpetual immunity from all judicial proceedings worldwide.",
+    "No, because international tribunals like the ICC explicitly disregard official capacity or head-of-state immunity for crimes against humanity.",
+    "Yes, because domestic laws of the home nation always override international treaty obligations.",
+    "No, but only if the United Nations Security Council directly passes a special pardon resolution."
+   ],
+   "answer": "B",
+   "explanation": "Article 27 of the Rome Statute explicitly states that official capacity as a head of state or government shall not exempt a person from criminal responsibility nor bar the court from exercising jurisdiction over them.",
+   "title": "Universal Jurisdiction and Immunities of Former Heads of State",
+   "area": "International Law",
+   "principle": "Under modern international criminal law and treaty frameworks such as the Rome Statute, official capacity as a head of state or government does not bar criminal responsibility or personal accountability for international crimes such as crimes against humanity.",
+   "facts": "A former president of an Asian nation stands trial before the International Criminal Court for alleged crimes against humanity committed during state-backed anti-narcotics campaigns. The defense counsel argues that the court lacks jurisdiction because the accused enjoyed absolute sovereign immunity as a sitting head of state when the policies were enacted.",
+   "context": "Relates to the International Criminal Court beginning the trial of former Philippine president Rodrigo Duterte for crimes against humanity.",
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344076"
+   }
+  },
+  {
+   "id": "2026-12-01-l3",
+   "question": "Does the lack of personal signature on financial documents absolve the political leader of criminal conspiracy?",
+   "options": [
+    "Yes, because physical execution of the crime is a mandatory prerequisite for any conspiracy charge.",
+    "No, because conspiracy focuses on the agreement and concerted intent to achieve an unlawful objective rather than individual execution of every single task.",
+    "Yes, because political leaders enjoy complete immunity from ordinary criminal conspiracy statutes.",
+    "No, but the sentence must be automatically reduced to a simple monetary fine under common law."
+   ],
+   "answer": "B",
+   "explanation": "Criminal conspiracy is established by proving a common design and agreement to achieve an unlawful end. Direct participation in every overt act is not required if the accused was a knowing party to the agreement.",
+   "title": "Criminal Conspiracy and Ministerial Accountability",
+   "area": "Criminal Law",
+   "principle": "A person is guilty of criminal conspiracy when they agree with one or more persons to commit an unlawful act or a lawful act by unlawful means, and individual liability attaches regardless of whether they executed every element of the underlying scheme personally.",
+   "facts": "A former national leader and his close political aides were convicted of criminal conspiracy regarding illicit campaign financing arrangements. The politician appealed the conviction, contending that he never personally signed any illicit financial transfer documents or handled foreign currency envelopes himself.",
+   "context": "Relates to the Paris Court of Appeal upholding criminal conspiracy convictions in the Sarkozy-Qaddafi campaign financing case.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Bridging Divides: Economic Growth and the Inequality Debate in Modern India",
+  "passage": [
+   "India's recent economic trajectory presents a fascinating paradox of triumphant macro-economic acceleration running alongside persistent structural questions about wealth distribution. According to official data and recent global evaluations, the nation has witnessed a monumental decline in extreme poverty, pulling hundreds of millions of citizens out of destitution over the past decade. Indicators such as the Monthly Per Capita Consumption Expenditure and rising labour force participation rates clearly demonstrate that economic vitality is touching wider segments of the population. Furthermore, industrial output metrics and newly introduced high-frequency services trackers reflect a resilient domestic market capable of weathering international headwinds. This broad-based expansion has reinforced India's status as a major engine of global economic dynamism, driven by robust private consumption and targeted public investments in foundational infrastructure.",
+   "Yet, this optimistic narrative often encounters sharp skepticism from critics who argue that aggregate growth numbers obscure deep-seated disparities between different socioeconomic strata. While headline GDP figures and falling poverty lines at ultra-low thresholds look impressive on paper, critics point out that millions remain vulnerable just above these arbitrary boundaries, struggling with underemployment, inflation, and stagnant real wages in specific informal sectors. The core debate, therefore, is not merely about whether the economy is expanding—for that is statistically undeniable—but whether the fruits of this growth are being distributed equitably enough to foster long-term social stability. Critics contend that a singular focus on consumption averages fails to capture the agonizing disparities in wealth concentration, where a disproportionate share of capital accrues to a tiny elite.",
+   "Defenders of current economic policies counter this critique by pointing to significant structural improvements in the Gini index over the same comparative period, suggesting that inequality has actually narrowed rather than widened. They emphasize that financial inclusion initiatives, massive digital public infrastructure expansions, and direct benefit transfers have fundamentally altered the welfare architecture, ensuring that state support reaches the most marginalized directly without administrative leakages. Moreover, the steady rise in female labour force participation indicates a profound social transformation that empowers households from within, fostering self-reliance rather than perpetual dependence on state dole outs.",
+   "Ultimately, navigating this complex socio-economic landscape requires a nuanced policy approach that does not pit growth against redistribution. While celebrating the historic scale of poverty alleviation is essential for national morale, policymakers cannot afford complacency. Ensuring that the ongoing industrial and services boom translates into secure, well-paying formal jobs for India's massive youth demographic remains the ultimate test of sustainable development. Only by continuously bridging the structural divides can India convert its impressive statistical ascent into a universally felt human prosperity."
+  ],
+  "central_argument": "While India has made historic strides in poverty reduction and macroeconomic growth, policymakers must ensure that this expansion translates into equitable wealth distribution and secure formal employment to achieve truly sustainable development.",
+  "arguments_for": [
+   "1. Massive numbers of citizens have been lifted out of extreme poverty according to global banking and equity briefs.",
+   "2. Rising labour force participation rates and worker population ratios reflect deeper economic engagement.",
+   "3. Institutional reforms like digital public infrastructure have drastically reduced welfare delivery leakages."
+  ],
+  "counterpoints": [
+   "1. Aggregate growth numbers often mask deep vulnerabilities and precarious livelihoods just above the poverty line.",
+   "2. Wealth concentration among a tiny elite remains a severe challenge despite improving macroeconomic indicators.",
+   "3. Inflationary pressures and stagnant real wages in informal sectors continue to burden average households."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Gini index - A statistical measure of economic inequality ranging from zero to one hundred.",
+   "Consumption Expenditure - Total money spent by households on goods and services within a specific period.",
+   "Labour Force Participation Rate - The percentage of the working-age population that is either employed or actively looking for work.",
+   "Macroeconomic - Pertaining to the economy as a whole, including broad aggregates like inflation, growth, and employment."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-01-r1",
+    "question": "What is the central argument presented in the passage regarding India's current economic state?",
+    "options": [
+     "India should immediately abandon industrial growth to focus entirely on wealth redistribution.",
+     "While macroeconomic growth and poverty reduction are undeniable, ensuring equitable distribution and formal jobs remains crucial.",
+     "Statistical data regarding poverty decline is entirely fabricated by international financial institutions.",
+     "Economic expansion has completely eliminated all forms of inequality and financial vulnerability across the nation."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that despite historic growth and poverty reduction, structural divides and the need for equitable distribution remain paramount."
+   },
+   {
+    "id": "2026-12-01-r2",
+    "question": "Which of the following can be reasonably inferred about the author's viewpoint on welfare and growth?",
+    "options": [
+     "Growth and equity are mutually exclusive and cannot be pursued simultaneously.",
+     "Direct benefit transfers have failed completely in reaching marginalized populations.",
+     "Celebrating poverty reduction is important, but policymakers must remain vigilant against complacency.",
+     "The services sector is entirely insignificant compared to traditional agricultural output."
+    ],
+    "answer": "C",
+    "explanation": "The author notes that while celebrating progress is essential, policymakers cannot afford complacency and must focus on secure jobs."
+   },
+   {
+    "id": "2026-12-01-r3",
+    "question": "What is the overall tone of the passage?",
+    "options": [
+     "Hysterical and alarmist",
+     "Dismissive and cynical",
+     "Analytical and balanced",
+     "Nostalgic and sentimental"
+    ],
+    "answer": "C",
+    "explanation": "The passage examines both sides of India's economic debate with measured judgment, fitting an analytical tone."
+   },
+   {
+    "id": "2026-12-01-r4",
+    "question": "In the context of the passage, what does the term 'headwinds' most likely refer to?",
+    "options": [
+     "Favorable meteorological conditions affecting agricultural yields",
+     "External economic challenges or obstacles hindering smooth progress",
+     "High-speed digital infrastructure rollouts across urban centres",
+     "Government subsidies provided to manufacturing startups"
+    ],
+    "answer": "B",
+    "explanation": "Headwinds metaphorically represent external economic challenges, pressures, or obstacles that make growth harder to sustain."
+   },
+   {
+    "id": "2026-12-01-r5",
+    "question": "Which of the following underlying assumptions is made by defenders of current economic policies cited in the text?",
+    "options": [
+     "Narrowing Gini index figures and financial inclusion initiatives prove that inequality is actively shrinking.",
+     "Informal sector employment is inherently superior to formal sector manufacturing jobs.",
+     "All economic disparities will automatically vanish without any further state intervention.",
+     "Global banking briefs are solely responsible for driving domestic consumption expenditure."
+    ],
+    "answer": "A",
+    "explanation": "Defenders point to structural improvements in the Gini index and inclusion initiatives to argue that inequality is narrowing."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Paradox",
+   "meaning": "A seemingly absurd or self-contradictory statement or proposition that when investigated may prove to be well-founded or true.",
+   "pos": "Noun",
+   "sentence": "India's economic trajectory presents a fascinating paradox of rapid growth alongside persistent structural questions.",
+   "synonyms": "Contradiction, anomaly, puzzle",
+   "antonyms": "Normality, regularity, certainty"
+  },
+  {
+   "word": "Destitution",
+   "meaning": "Poverty so extreme that one lacks the means to provide for oneself.",
+   "pos": "Noun",
+   "sentence": "Targeted public assistance programs have successfully lifted millions out of extreme destitution.",
+   "synonyms": "Poverty, penury, impoverishment",
+   "antonyms": "Wealth, affluence, prosperity"
+  },
+  {
+   "word": "Resilient",
+   "meaning": "Able to withstand or recover quickly from difficult conditions.",
+   "pos": "Adjective",
+   "sentence": "The domestic market proved resilient despite severe international trade headwinds.",
+   "synonyms": "Robust, hardy, adaptable",
+   "antonyms": "Fragile, vulnerable, weak"
+  },
+  {
+   "word": "Disparity",
+   "meaning": "A great difference, especially one considered unfair.",
+   "pos": "Noun",
+   "sentence": "Critics argue that headline GDP figures obscure deep-seated disparities between different socioeconomic strata.",
+   "synonyms": "Imbalance, inequality, discrepancy",
+   "antonyms": "Equality, parity, uniformity"
+  },
+  {
+   "word": "Accrue",
+   "meaning": "To accumulate or receive payments or benefits over time.",
+   "pos": "Verb",
+   "sentence": "Critics contend that a disproportionate share of capital tends to accrue to a tiny elite.",
+   "synonyms": "Accumulate, collect, gather",
+   "antonyms": "Drip, dissipate, scatter"
+  },
+  {
+   "word": "Complacency",
+   "meaning": "A feeling of smug or uncritical satisfaction with oneself or one's achievements.",
+   "pos": "Noun",
+   "sentence": "While celebrating poverty alleviation is vital, policymakers must avoid dangerous complacency.",
+   "synonyms": "Smugness, self-satisfaction, apathy",
+   "antonyms": "Vigilance, anxiety, concern"
+  },
+  {
+   "word": "Prerequisite",
+   "meaning": "A thing that is required as a prior condition for something else to happen or exist.",
+   "pos": "Noun",
+   "sentence": "Robust financial infrastructure is a prerequisite for inclusive economic participation.",
+   "synonyms": "Requirement, precondition, necessity",
+   "antonyms": "Result, outcome, consequence"
+  },
+  {
+   "word": "Momentum",
+   "meaning": "The impetus gained by a moving object or process.",
+   "pos": "Noun",
+   "sentence": "The manufacturing sector has gathered strong momentum following major infrastructure investments.",
+   "synonyms": "Impulse, drive, thrust",
+   "antonyms": "Stagnation, inertia, hindrance"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-01-q1",
+   "question": "Which ministry proposed the amendment to Entry No. 31 of Schedule K of the Drugs Rules, 1945?",
+   "options": [
+    "Ministry of Commerce and Industry",
+    "Ministry of Health and Family Welfare",
+    "Ministry of Chemicals and Fertilizers",
+    "Ministry of Science and Technology"
+   ],
+   "answer": "B",
+   "explanation": "The Union Health Ministry proposed amendments to strengthen the supply chain of homoeopathic medicines.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-01-q2",
+   "question": "According to the World Bank Poverty Brief released in late 2026, India's extreme poverty rate at $3.00/day fell to what percentage in 2023?",
+   "options": [
+    "16.1%",
+    "27.1%",
+    "2.6%",
+    "12.1%"
+   ],
+   "answer": "C",
+   "explanation": "India's extreme poverty rate at $3.00 per day declined from 27.1% in 2011 to 2.6% in 2023.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-01-q3",
+   "question": "What is the primary function of the Index of Services Production (ISP) introduced by the Indian government in July 2026?",
+   "options": [
+    "Measuring agricultural grain storage volumes",
+    "Tracking short-term changes in formal services sector output",
+    "Monitoring foreign exchange reserves and bullion holdings",
+    "Calculating state-wise corporate tax compliance rates"
+   ],
+   "answer": "B",
+   "explanation": "The ISP is a high-frequency indicator dedicated to measuring short-term output changes in the formal services sector.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-01-q4",
+   "question": "Which former leader of an Asian nation recently stood trial before the International Criminal Court on charges of crimes against humanity?",
+   "options": [
+    "Rodrigo Duterte",
+    "Pervez Musharraf",
+    "Pol Pot",
+    "Mahinda Rajapaksa"
+   ],
+   "answer": "A",
+   "explanation": "Former Philippine president Rodrigo Duterte stood trial before the ICC for crimes related to his war on drugs.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-01-q5",
+   "question": "Which constitutional body or statutory entity advises the Central Government on technical aspects of drugs under the Drugs and Cosmetics Act?",
+   "options": [
+    "Law Commission of India",
+    "Drugs Technical Advisory Board",
+    "Medical Council of India",
+    "National Pharmaceutical Pricing Authority"
+   ],
+   "answer": "B",
+   "explanation": "The Drugs Technical Advisory Board (DTAB) evaluates and advises on technical drug rules and amendments.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-01-q6",
+   "question": "What does the Gini index statistically measure in an economy?",
+   "options": [
+    "The total volume of industrial production",
+    "The extent of income or consumption expenditure inequality",
+    "The rate of inflation in retail food prices",
+    "The total proportion of population above the poverty line"
+   ],
+   "answer": "B",
+   "explanation": "The Gini index measures how income or consumption expenditure distribution deviates from absolute equality.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-01-q7",
+   "question": "Legal Principle: A party cannot be punished twice for the same offense (Double Jeopardy). If a rule creates an exemption for wholesalers, applying it retrospectively to penalize past valid acts is prohibited. Apply to facts: A wholesale drug dealer stocked homoeopathic drugs under an executive circular before formal gazette notification. Can they be prosecuted?",
+   "options": [
+    "Yes, because executive circulars have zero legal standing.",
+    "No, if the draft amendment and statutory exemptions protect bona fide operations.",
+    "Yes, because only retail dealers are permitted under Schedule K.",
+    "No, because criminal law does not apply to administrative agencies."
+   ],
+   "answer": "B",
+   "explanation": "Exemptions notified via gazette and recommended by DTAB protect bona fide dealers acting within policy frameworks.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-01-q8",
+   "question": "Legal Principle: Conspiracy convictions require a meeting of minds and overt acts. If an appellate court upholds a lower court's sentence for criminal conspiracy, co-conspirators cannot appeal on behalf of others unless their own legal rights are directly infringed. Apply to facts: Sarkozy's conviction was upheld by the Paris Court of Appeal. Can an independent third party challenge it?",
+   "options": [
+    "Yes, any global citizen can challenge foreign criminal judgments.",
+    "No, only parties directly subjected to the judgment and penalties have standing.",
+    "Yes, under universal jurisdiction principles.",
+    "No, unless approved by the International Criminal Court."
+   ],
+   "answer": "B",
+   "explanation": "Only parties directly affected by a criminal conviction possess locus standi to appeal or challenge court rulings.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-01-q9",
+   "question": "In the context of economic reports, what is the best synonym for the word 'resilient'?",
+   "options": [
+    "Fragile",
+    "Robust",
+    "Stagnant",
+    "Volatile"
+   ],
+   "answer": "B",
+   "explanation": "Resilient means able to withstand adversity, making robust the closest synonym among the choices.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-01-q10",
+   "question": "Choose the most appropriate antonym for the word 'complacency' as used in socio-economic debates.",
+   "options": [
+    "Smugness",
+    "Apathy",
+    "Vigilance",
+    "Indifference"
+   ],
+   "answer": "C",
+   "explanation": "Complacency implies uncritical satisfaction; vigilance represents watchful attentiveness, making it the antonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Justice on the line: on cyberstalking, technology-driven crimes of revenge",
+   "url": "https://www.thehindu.com/opinion/editorial/justice-on-the-line-on-cyberstalking-technology-driven-crimes-of-revenge/article71761666.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Rightward shift: on Spain’s election results",
+   "url": "https://www.thehindu.com/opinion/editorial/rightward-shift-on-spains-election-results/article71761694.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Saying it as it is: on the Supreme Court’s directions to the FSSAI",
+   "url": "https://www.thehindu.com/opinion/editorial/saying-it-as-it-is-on-the-supreme-courts-directions-to-the-fssai/article71757756.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mineral melee: on Mines and Minerals (Development and Regulation) Amendment Act 2026",
+   "url": "https://www.thehindu.com/opinion/editorial/mineral-melee-on-mines-and-minerals-development-and-regulation-amendment-act-2026/article71757746.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Special Parliament session on delimitation: Amit Shah says Centre will restore J&K's statehood in the right time; thanks leaders for supporting the Bills",
+   "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "No tap, no toilet, no electricity: families with Tamil roots left behind in a Vijayawada slum for 60 years",
+   "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "What are the four delimitation models examined by the Justice Kurian Joseph Committee?",
+   "url": "https://www.thehindu.com/news/national/what-are-the-four-delimitation-models-examined-by-the-justice-kurian-joseph-committee/article71763833.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "An Iran-US deal is still possible",
+   "url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Cosmetics a luxury for Palestinians in Gaza as shortages bite",
+   "url": "https://www.aljazeera.com/news/2026/12/1/cosmetics-a-luxury-for-palestinians-in-gaza-as-shortages-bite?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+   "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "New Zealand-India series drawn as rain washes out second Test",
+   "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘Will die fighting’: Tribals in Indian border state protest Modi’s dam plan",
+   "url": "https://www.aljazeera.com/news/2026/12/1/will-die-fighting-tribals-in-indian-border-state-protest-modis-dam-plan?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "North Korea’s Kim Jong Un in China for first state visit",
+   "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's GDP growth beats forecasts as consumers keep spending",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzRKS0pya2w3TGFwRXViR3dCUHhDaU1wd1UzUGRyNFVqQU5ET0pvamM2ODU5SnlmNDdLV3d2ZHZVdERvRlAzZnpidXlXengxaWc2N1FMd3dOeHozd21iQVBaS0lBYlk0TXFveU5hTnQ0UENOVHpEa0JnbmVjNlQ0d25BZVNMdFRRdVE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pakistan asks Netflix to block Indian content, citing curbs on Pakistani shows in India",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORTFRVkZ0ekhZbGJEMFFhbW5YVjdUbkkwYzBqUVU1eVZBMFNuUG1GRXUxT2tKNHo4Z2oxUEU5Vm4tUVY2bTQzaU5HN2NKcW5tWlEtenVMZnliUndBbVhaV21zVmktdm42RGVRY2VHT1Zzc1RvQ1B4YlQ3dWRpSVVjOGs0U01sOHdaWkxVQnR6NGw3RmtEVDNLajE3SXpKdGxwNHl4dUNGU1ZXNGhIdHVyZVl1Q2gxcWpBQ3pybGNkUHVBdnc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWkw0X0psanlHQTh2R0pDSlloT09FNGtGQ2ZWcDJxaVpfQ3RFRUwtT0tMQVZTd0cxbG9EcHdiZXI0MENBTUlvRXhRUHBuWnpDYlppcFd4UDY3anFNejdBUzhOTUFnemxuM2dWM1Y4emlfS3Y5a2pBSC10aDRkdG9iel9CSVZYLXEzYi1FcERUcmhMZEdQdGFMNk8tajFDZ2pqaXVGVkNVeVJPME1DS3lBZHlCYnlsNzVKSGZvMHYzRU5obFA2?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India seeks to make 'glaring example' of Bisleri in unsafe water case",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPblBobXhXZTlGZEkta3JYbWt3RUdYZm1FZU8wSHd3dzhDal9CTXVpaGZVSldyVzlFR3FkQWhDQ3gxdFE0VWJpejlkQVpselJlV05PNF92Z3hzU0hjSDM3NC1EZlliSWttdTBoNzk3emxwdUtEaTJ5Si1zRzMtVTdIaXNuS0J3cUlEZFVkZEdqVklEN25rQ3p5MUdMVGdhQWVaVmJ5SURBeG1fdw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcURBSmxfZE5BUjhYRWprYlBHUW1RQ3lCdVlsRjdDd2IwR2lkdUptVDdaRGtRYTZnNkdsNjMzd25nX1Brc2NLYkg2SmRZbWoydWwwUGZyVmNHMG1lQk1BZllaa0NrTUhPVWFhMzZkLS1DNDQwTnNMdC1SYmxWY3dPS3JXaWtEQW1XclBOQWl4X0c4TkdDTGV6Y0wwdnJYVEJuVmlyS3RFYVhQZTUwRW40QTgwR2pqaWNtQWRJ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa0ljMThua3Q2SWM1WmNXTjlfSVB3WHFaMmJVSl9sYzd4ajVCSzRGYTFwMjF5VnJSM1RoYWw0S19CSzlRZnNRMnBLUWtRLVlldmRNVTUxNThzcW5lZXo5Vmo3U0xLa0JpaWwtcVpYUzN0RzBSMWdmSE1DckNBOFhKaFNmRUFCcERxdTh5UmNjSm9tOWw3NVg4VGhuRFZqRUNlenc0cDV3TVVMYzdvMWlPUE1NZ3I1THlaNXc?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Government proposes amendment to Drugs Rules, 1945 to strengthen supply chain and availability of homoeopathic medicines",
+  "India’s Progress towards Poverty Reduction and Inclusive Growth",
+  "India’s Economy: Stronger Fundamentals, Faster Growth",
+  "The U.S. Food and Drug Administration issues an emergency use authorization for Roche's Lesion panel, a novel test to detect syphilis, HSV-1 and HSV-2, and Mpox in humans, becoming the first FDA-authorized molecular test for syphilis.",
+  "The International Criminal Court begins the trial of Rodrigo Duterte, the first former leader of an Asian nation to stand trial before the court, on three counts of crimes against humanity stemming from his war on drugs as Davao City mayor and later as president of the Philippines.",
+  "The Court of Appeal of Paris upholds the criminal conspiracy convictions in the Sarkozy–Qaddafi case. Former French president Nicolas Sarkozy is again sentenced to five years in prison, a 100,000 fine, a five-year ban from holding public office, and an additional five-year loss of voting rights. Former interior minister Brice Hortefeux's two-year sentence for electronic tagging is upheld, while former adviser Claude Guéant's prison sentence is reduced to five years.",
+  "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
+  "The Victorian Greens are projected to form the opposition in the Victorian Legislative Assembly, becoming the first political party to form opposition on a state or federal level outside of the Australian Labor Party and Liberal–National Coalition in modern Australian history."
+ ]
+}
