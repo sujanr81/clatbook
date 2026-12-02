@@ -1,0 +1,799 @@
+{
+ "version": 1,
+ "date": "2026-12-02",
+ "summary": "Hello friends! Today's current affairs bring inspiring milestones and vital governance updates. India has proudly entered the high human development category in UNDP's Human Development Report 2026 with an HDI of 0.700. In legislative developments, the Lok Sabha passed key bills relating to women's reservation and the Delimitation (Second) Bill, 2026, expanding seats to 850. In science and technology, Dr Jagannath Nayak took charge as DRDO Chairman, and the IndiaAI Mission launched CATCH 2.0 for AI-driven cancer care. Meanwhile, NITI Aayog released a landmark compendium marking 10 years of the NFSA, and the Ministry of Panchayati Raj prepared for PAI 3.0 rollout. Internationally, tensions simmered in the Strait of Hormuz and diplomatic talks advanced in Beijing. Keep revising your static GK and stay consistent!",
+ "motivation": "Every small step in your daily preparation builds the foundation of your future success. Tip: Connect current affairs reports like UNDP HDI metrics directly with DPSP Articles to sharpen your analytical legal reasoning skills.",
+ "stories": [
+  {
+   "id": "2026-12-02-s1",
+   "headline": "Lok Sabha Passes Historical Women Reservation and Delimitation Related Bills",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi hailed the passage of women reservation related bills in the Lok Sabha as a historic moment.",
+    "The Prime Minister described the move as a victory for the dignity, rights, and aspirations of the nation's women.",
+    "A related legislative measure, the Delimitation (Second) Bill, 2026, was also passed in the Lok Sabha to expand its seats.",
+    "The Lok Sabha chamber is set to be expanded from its current capacity of 550 to 850 seats under the new bill.",
+    "The legislative package now heads to the Rajya Sabha for its review and subsequent approval."
+   ],
+   "why_it_matters": "Questions on constitutional amendments, legislative processes, and gender representation are recurring themes in CLAT UG polity sections.",
+   "static_link": "Article 330 and Article 332 of the Constitution of India regarding reservation of seats for women and marginalized groups.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344585"
+   }
+  },
+  {
+   "id": "2026-12-02-s2",
+   "headline": "Dr Jagannath Nayak Assumes Office as New Chairman of DRDO",
+   "category": "Appointments",
+   "region": "India",
+   "notes": [
+    "Dr Jagannath Nayak officially took over as the new Chairman of the Defence Research and Development Organisation (DRDO).",
+    "He is an alumnus of the Indian Institute of Science (IISc), Bengaluru, with over 35 years of experience in defence R&D.",
+    "He previously served as the Director General (Missiles and Strategic Systems), heading the missile cluster of DRDO.",
+    "He is credited with spearheading the development of indigenous Fibre Optic Gyroscopes used in missiles and tanks.",
+    "Defence Secretary Rajesh Kumar Singh retains the additional charge of Secretary, Department of Defence Research & Development."
+   ],
+   "why_it_matters": "High-profile appointments in premier scientific and national security bodies like DRDO frequently appear in current affairs questions.",
+   "static_link": "DRDO was established in 1958 and functions under the administrative control of the Ministry of Defence, Government of India.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Defence",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344846"
+   }
+  },
+  {
+   "id": "2026-12-02-s3",
+   "headline": "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0 Challenge",
+   "category": "Sci-Tech",
+   "region": "India",
+   "notes": [
+    "The IndiaAI Mission and National Cancer Grid launched the second edition of the Cancer AI & Technology Challenge (CATCH 2.0).",
+    "The launch took place at the National Cancer Grid Annual Meeting 2026 held at Tata Memorial Hospital in Mumbai.",
+    "CATCH 2.0 invites proposals for developing and clinically validating AI-powered solutions across the cancer care continuum.",
+    "Selected teams receive grant support of up to ₹50 lakh, with successful pilots eligible for scale-up grants up to ₹1 crore.",
+    "The initiative aims to overcome healthcare workforce constraints, fragmented data, and uneven access to specialist expertise."
+   ],
+   "why_it_matters": "Emerging technologies, artificial intelligence policies, and health-tech missions are vital for legal reasoning passages and GK questions.",
+   "static_link": "The IndiaAI Mission operates under the aegis of the Ministry of Electronics and Information Technology (MeitY).",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Electronics & IT",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344747"
+   }
+  },
+  {
+   "id": "2026-12-02-s4",
+   "headline": "Ministry of Panchayati Raj to Launch Panchayat Advancement Index 3.0",
+   "category": "Reports & Indices",
+   "region": "India",
+   "notes": [
+    "The Ministry of Panchayati Raj announced the national launch of the Panchayat Advancement Index (PAI) 3.0 for FY 2025-26.",
+    "The launch event in New Delhi follows the PAI framework winning the Gold Award under the National Awards for e-Governance 2026.",
+    "A Metadata Book on the Local Indicators Framework and a revamped PAI 3.0 Portal will be unveiled during the workshop.",
+    "The index measures the progress of Gram Panchayats on the Localisation of Sustainable Development Goals (LSDGs).",
+    "State and UT officials are convening for a two-day workshop focused on data standardisation and grassroots rural governance."
+   ],
+   "why_it_matters": "Local governance, Panchayati Raj institutions, and sustainable development index metrics form core static and dynamic GK segments.",
+   "static_link": "Part IX of the Constitution of India, added by the 73rd Constitutional Amendment Act, deals with Panchayats.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Panchayati Raj",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344928"
+   }
+  },
+  {
+   "id": "2026-12-02-s5",
+   "headline": "PM-YASASVI Scholarship Empowers OBC Students Across India",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The PM-YASASVI scheme continues to provide essential educational assistance to students from economically disadvantaged backgrounds.",
+    "Implemented by the Ministry of Social Justice and Empowerment, the scheme helps students overcome financial constraints.",
+    "Beneficiaries receive financial support to purchase study materials, pay coaching fees, and access educational resources.",
+    "The initiative promotes educational participation and academic excellence among Other Backward Classes and target groups.",
+    "Timely scholarship disbursement aids young aspirants in preparing for competitive examinations and securing professional careers."
+   ],
+   "why_it_matters": "Welfare schemes for marginalized communities and educational rights under welfare governance are important for CLAT aspirants.",
+   "static_link": "Article 46 of the Directive Principles of State Policy directs the State to promote educational interests of weaker sections.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Social Justice & Empowerment",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344907"
+   }
+  },
+  {
+   "id": "2026-12-02-s6",
+   "headline": "VISVAS Scheme Boosts Women Entrepreneurship in Tamil Nadu",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The VISVAS scheme provides vital credit assistance to women entrepreneurs belonging to Scheduled Caste communities.",
+    "Implemented by the Ministry of Social Justice and Empowerment, the scheme helps small business owners expand operations.",
+    "Beneficiaries utilize low-interest institutional loans to upgrade manufacturing infrastructure and boost production capacity.",
+    "Enhanced production enables entrepreneurs to expand customer bases and secure sustainable livelihoods and financial stability.",
+    "The initiative successfully fosters self-reliance, economic independence, and inclusive growth at the grassroots level."
+   ],
+   "why_it_matters": "Socio-economic welfare initiatives targeted at women and marginalized groups frequently feature in governance-based questions.",
+   "static_link": "The National Scheduled Castes Finance and Development Corporation functions under the Ministry of Social Justice and Empowerment.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Social Justice & Empowerment",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344894"
+   }
+  },
+  {
+   "id": "2026-12-02-s7",
+   "headline": "NITI Aayog Releases Compendium on Decade of National Food Security Act",
+   "category": "Reports & Indices",
+   "region": "India",
+   "notes": [
+    "NITI Aayog and the UN World Food Programme released a compendium titled Fighting Hunger and Malnutrition: The India Story.",
+    "The publication marks 10 years of the National Food Security Act (NFSA) 2013, fully rolled out across all states by 2016.",
+    "India's social protection systems reach over 100 crore beneficiaries through TPDS, POSHAN 2.0, and PM POSHAN schemes.",
+    "The report highlights how large-scale food security programs have significantly contributed to poverty reduction and nutrition.",
+    "Experts emphasized countering climate change risks through climate-resilient agriculture and millet crop integration."
+   ],
+   "why_it_matters": "Food security legislation, welfare economics, and reports by NITI Aayog are critical for both current affairs and legal reasoning.",
+   "static_link": "The National Food Security Act (NFSA) was enacted by the Parliament of India in 2013 to provide subsidized food grains.",
+   "verify": false,
+   "source": {
+    "name": "PIB · NITI Aayog",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344823"
+   }
+  },
+  {
+   "id": "2026-12-02-s8",
+   "headline": "India Enters High Human Development Category in UNDP Report 2026",
+   "category": "Reports & Indices",
+   "region": "India",
+   "notes": [
+    "India entered the high human development category for the first time, recording an HDI value of 0.700 in UNDP's report.",
+    "India's HDI value has surged by 60.6% since 1990, outperforming the global average annual growth rate significantly.",
+    "Life expectancy at birth in India rose to 72.5 years in 2025, recovering strongly from previous global health setbacks.",
+    "A child entering school today in India can expect to receive 13 years of schooling according to the latest findings.",
+    "Large-scale national welfare programs in health, education, and social protection drove this significant milestone."
+   ],
+   "why_it_matters": "Global indices, UNDP metrics, and socio-economic progress indicators are high-yield topics for competitive examinations.",
+   "static_link": "The Human Development Index was created by Pakistani economist Mahbub ul Haq and Indian economist Amartya Sen.",
+   "verify": false,
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344817"
+   }
+  },
+  {
+   "id": "2026-12-02-s9",
+   "headline": "Tensions Escalates as Tankers Hit Naval Mines in Strait of Hormuz",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Iran's Islamic Revolutionary Guard Corps reported that three oil tankers struck naval mines in the Strait of Hormuz.",
+    "The incident marks a major escalation in ongoing maritime security concerns amidst the broader Middle Eastern crisis.",
+    "The Strait of Hormuz is a critical global chokepoint for international crude oil transportation and maritime trade.",
+    "International shipping authorities have expressed grave concern over the safety of commercial vessels passing through the gulf.",
+    "Naval forces in the region are monitoring the situation to prevent further disruptions to global energy supplies."
+   ],
+   "why_it_matters": "Geopolitical chokepoints and international maritime law violations are vital study areas for international relations in CLAT.",
+   "static_link": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
+   }
+  },
+  {
+   "id": "2026-12-02-s10",
+   "headline": "UN Investigation Concludes Israel Committed War Crimes in Lebanon",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A United Nations investigation concluded that Israel likely committed war crimes during conflicts in Lebanon.",
+    "The documented violations include targeted murder and the forcible transfer of civilian populations in combat zones.",
+    "International bodies continue to scrutinize military actions in the region for compliance with international humanitarian law.",
+    "The findings add legal and diplomatic pressure on state actors involved in the ongoing Middle Eastern crisis.",
+    "Human rights organizations have called for independent international tribunals to investigate the reported abuses."
+   ],
+   "why_it_matters": "International humanitarian law, war crimes, and UN resolutions provide rich context for legal reasoning and general awareness.",
+   "static_link": "The Geneva Conventions of 1949 and their Additional Protocols form the cornerstone of international humanitarian law.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
+   }
+  },
+  {
+   "id": "2026-12-02-s11",
+   "headline": "North Korean Leader Kim Jong Un Arrives in Beijing for State Visit",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "North Korean leader Kim Jong Un arrived in Beijing via his armored train on his first official state visit to China.",
+    "The high-level diplomatic visit centers primarily on promoting bilateral economic ties and trade cooperation.",
+    "Both nations are discussing regional security dynamics and strategic partnerships amidst shifting global alliances.",
+    "The armored train journey underscores traditional diplomatic protocols maintained by North Korean leadership.",
+    "International observers are closely monitoring bilateral agreements emerging from the Beijing summit talks."
+   ],
+   "why_it_matters": "Geopolitical relations between major East Asian powers are essential for international current affairs preparation.",
+   "static_link": "China and North Korea share a bilateral treaty of friendship, cooperation, and mutual assistance signed in 1961.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
+   }
+  },
+  {
+   "id": "2026-12-02-s12",
+   "headline": "Lok Sabha Passes Delimitation Bill to Expand Chamber Seats",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "The Lok Sabha passed the Delimitation (Second) Bill, 2026, aiming to restructure parliamentary representation.",
+    "The legislation proposes expanding the Lok Sabha chamber capacity from 550 seats to 850 seats.",
+    "The expansion addresses demographic shifts and ensures broader legislative representation across states.",
+    "Following its passage in the Lok Sabha, the bill has been transmitted to the Rajya Sabha for review.",
+    "Constitutional experts are analyzing the long-term federal implications of the proposed seat expansion."
+   ],
+   "why_it_matters": "Parliamentary procedures, constitutional amendments, and federal structures are foundational topics for CLAT legal aptitude.",
+   "static_link": "Article 81 of the Constitution of India defines the composition of the House of the People (Lok Sabha).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_1"
+   }
+  },
+  {
+   "id": "2026-12-02-s13",
+   "headline": "Papua New Guinea Parliament Rejects Bougainville Referendum",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The parliament of Papua New Guinea voted to reject the ratification of the 2019 Bougainville independence referendum.",
+    "Prime Minister James Marape proposed granting Bougainville a 15-year self-government period instead.",
+    "Another parliamentary vote on sovereignty will be scheduled after the proposed self-government transition concludes.",
+    "The 2019 referendum had recorded an overwhelming majority vote in favor of complete political independence.",
+    "Regional leaders are negotiating peaceful political frameworks to balance autonomy aspirations with national integrity."
+   ],
+   "why_it_matters": "Self-determination movements and constitutional referendums are fascinating case studies for international law and politics.",
+   "static_link": "Bougainville is an autonomous region of Papua New Guinea located in the Solomon Islands archipelago.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_2"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "India entered the high human development category for the first time with an HDI value of 0.700 in UNDP's 2026 report.",
+   "type": "Dynamic",
+   "topic": "Human Development Index",
+   "verify": false
+  },
+  {
+   "fact": "Dr Jagannath Nayak assumed office as the Chairman of the Defence Research and Development Organisation (DRDO) in December 2026.",
+   "type": "Dynamic",
+   "topic": "Defence Appointments",
+   "verify": false
+  },
+  {
+   "fact": "The Lok Sabha passed the Delimitation (Second) Bill, 2026, seeking to expand parliamentary seats from 550 to 850.",
+   "type": "Dynamic",
+   "topic": "Indian Parliament",
+   "verify": false
+  },
+  {
+   "fact": "The National Food Security Act (NFSA), marking its 10th anniversary, was fully implemented across all Indian states and UTs in 2016.",
+   "type": "Static",
+   "topic": "Welfare Legislation",
+   "verify": false
+  },
+  {
+   "fact": "The Strait of Hormuz is a vital international chokepoint connecting the Persian Gulf with the Gulf of Oman.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "DRDO was established in the year 1958 and functions under the administrative jurisdiction of the Ministry of Defence.",
+   "type": "Static",
+   "topic": "Defence Institutions",
+   "verify": false
+  },
+  {
+   "fact": "Part IX of the Constitution of India, incorporated via the 73rd Constitutional Amendment Act, governs Panchayati Raj institutions.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "The Human Development Index (HDI) was co-created by economists Mahbub ul Haq and Amartya Sen.",
+   "type": "Static",
+   "topic": "Economics",
+   "verify": false
+  },
+  {
+   "fact": "Article 81 of the Indian Constitution specifies the maximum permissible strength and composition of the Lok Sabha.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "The Geneva Conventions of 1949 establish the international legal standards for humanitarian treatment in war zones.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-02-l1",
+   "question": "Is the notification issued by the ministry valid under administrative law principles?",
+   "options": [
+    "Yes, because conditional legislation and delegated rule-making within the framework of an existing parent act with clear policy guidelines are valid.",
+    "No, because the legislature cannot delegate any rule-making powers whatsoever under constitutional separation of powers.",
+    "Yes, because the executive possesses inherent sovereign powers to legislate on educational matters without parliamentary statutes.",
+    "No, because scholarship distribution violates fundamental rights if handled by bureaucrats rather than elected MPs."
+   ],
+   "answer": "A",
+   "explanation": "Under administrative law, delegated legislation is perfectly valid as long as the parent act provides sufficient guiding principles (excessive delegation test). The ministry is merely executing delegated authority within statutory bounds.",
+   "title": "Delegation of Legislative Power and Executive Rules",
+   "area": "Administrative Law",
+   "principle": "The legislature may delegate rule-making power to an executive authority or ministry, provided the parent statute lays down an intelligible guiding principle and does not abdicate essential legislative functions.",
+   "facts": "The Parliament of India passed an enabling statute allowing the Ministry of Social Justice to frame specific guidelines and operational criteria for disbursing educational scholarships under the PM-YASASVI scheme. A petitioner challenges the notification, arguing that the ministry lacked the authority to set income thresholds without explicit parliamentary debate for every single adjustment.",
+   "context": "Relates to government welfare schemes like PM-YASASVI implemented by ministries through detailed operational rules.",
+   "source": {
+    "name": "PIB · Ministry of Defence",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344846"
+   }
+  },
+  {
+   "id": "2026-12-02-l2",
+   "question": "Does the defense of absolute sovereign immunity shield military commanders from international war crime investigations?",
+   "options": [
+    "Yes, because state sovereignty prevents any international organization from examining military actions.",
+    "No, because individual criminal responsibility for grave breaches of humanitarian law overrides official state immunity.",
+    "Yes, unless the United Nations Security Council passes a unanimous veto-free resolution specifically waiving immunity.",
+    "No, but only domestic courts of State X have jurisdiction to try military commanders for war crimes."
+   ],
+   "answer": "B",
+   "explanation": "International law firmly establishes that official capacity or sovereign immunity does not bar individual criminal responsibility for war crimes and crimes against humanity, as affirmed by Nuremberg principles and international tribunals.",
+   "title": "Sovereign Immunity and War Crimes Jurisdiction",
+   "area": "International Law",
+   "principle": "Under customary international law and universal jurisdiction principles, individuals—including military commanders and state officials—can be investigated and held personally accountable for grave breaches of international humanitarian law amounting to war crimes.",
+   "facts": "Following a prolonged armed conflict in the Middle East, a United Nations investigative panel concludes that military commanders of State X ordered the forced displacement and targeted attacks on civilians in territory Y. State X argues that its military personnel enjoy absolute sovereign immunity from any external investigation or war crime determination by international bodies.",
+   "context": "Relates to recent UN investigations concluding that Israel committed war crimes in Lebanon.",
+   "source": {
+    "name": "PIB · Ministry of Electronics & IT",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344747"
+   }
+  },
+  {
+   "id": "2026-12-02-l3",
+   "question": "Is the objector's legal premise regarding the voting requirement correct under Indian constitutional law?",
+   "options": [
+    "Yes, because ordinary bills and constitutional amendment bills follow identical voting procedures.",
+    "No, because bills affecting parliamentary representation and federal structures require special majority and ratification where applicable.",
+    "Yes, because the Lok Sabha possesses supreme constituent powers independent of the Rajya Sabha.",
+    "No, but a simple majority is sufficient if the Prime Minister certifies the bill as a financial matter."
+   ],
+   "answer": "B",
+   "explanation": "Bills altering parliamentary representation or federal structures typically require special majorities under Article 368 or specific statutory majorities, distinguishing them from ordinary legislative enactments.",
+   "title": "Constitutional Amendment and Parliamentary Majority",
+   "area": "Constitutional Law",
+   "principle": "An amendment to the Constitution of India altering the composition and representation of houses of parliament must be passed in each house by a majority of the total membership of that house and by a majority of not less than two-thirds of the members present and voting.",
+   "facts": "The Lok Sabha successfully passes the Delimitation Bill to expand parliamentary seats from 550 to 850. A member raises a preliminary legal objection in public, claiming that simple majority voting in one house is legally sufficient to alter the structural composition of Parliament permanently without needing special majorities.",
+   "context": "Relates to the introduction and passage of the Delimitation (Second) Bill, 2026, in the Lok Sabha.",
+   "source": {
+    "name": "PIB · Ministry of Panchayati Raj",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2344928"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Expanding Chambers, Deepening Democracy: The Delimitation Dilemma",
+  "passage": [
+   "The recent legislative push to expand the Lok Sabha's seating capacity from its historical bounds to a much larger chamber marks a watershed moment in India's parliamentary democracy. As our population has burgeoned over the decades, the average number of citizens represented by a single Member of Parliament has swelled to unwieldy proportions, diluting the direct link between the electorate and the legislature. Proponents argue that a larger parliament is an absolute imperative to ensure effective representation, foster grassroots accountability, and accommodate future territorial realignments without penalizing states that successfully managed population growth. This legislative measure, paired with parallel advancements in women's reservation frameworks, signals a profound structural transformation aimed at making our apex representative body more inclusive and reflective of the diverse Indian populace. Yet, this ambitious expansion is not without formidable legal and federal anxieties. Critics and regional parties from southern states express deep-seated apprehensions that freezing or altering representation ratios based on outdated or shifting demographic tallies could severely tilt the federal balance of power. They fear that states which diligently pursued family planning initiatives might find their political voice diminished in national decision-making compared to states with higher population growth rates. Balancing the imperatives of proportional representation with the delicate federal compact requires extraordinary statesmanship. Furthermore, constructing and operationalizing a vastly enlarged legislature poses logistical challenges that demand meticulous planning to prevent administrative bottlenecks. Ultimately, while physical expansion of the Lok Sabha addresses the undeniable crisis of representation, it must be executed with constitutional sensitivity. Safeguarding regional equities while enhancing democratic access will determine whether this institutional overhaul strengthens our constitutional republic or fractures its foundational federal consensus. As India steps into higher global development milestones, our legislative organs must evolve not just in size, but in their capacity to deliberate meaningfully on complex contemporary challenges."
+  ],
+  "central_argument": "Expanding the Lok Sabha capacity addresses the crisis of representation but requires careful calibration to protect federal balance and regional equities.",
+  "arguments_for": [
+   "1. Reduces the massive voter-to-MP ratio, ensuring closer connection between citizens and elected representatives. 2. Accommodates future population shifts without disproportionately penalizing progressive states during seat reallocations. 3. Enhances legislative inclusivity by making space for wider demographic and gender-based representation frameworks."
+  ],
+  "counterpoints": [
+   "1. Risks penalizing southern states that successfully implemented population control measures by altering federal voting weights. 2. Amplifies logistical and administrative complexities in managing a much larger parliamentary chamber. 3. May intensify regional polarization if the North-South political representation disparity widens."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Delimitation - The act or process of fixing limits or boundaries of territorial constituencies in a country or province. Federalism - A system of government where sovereignty is constitutionally divided between a central governing authority and constituent political units. Proportional Representation - An electoral system in which parties gain seats in proportion to the total number of votes cast for them. Electorate - All the people in a country or area who are entitled to vote in an election. Legislature - A deliberative body of persons empowered to make, change, or repeal the laws of a country."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-02-r1",
+    "question": "What is the primary justification presented in the passage for expanding the Lok Sabha?",
+    "options": [
+     "To reduce the unwieldy voter-to-MP ratio and improve citizen representation",
+     "To increase the salary and perks of members of parliament",
+     "To relocate the national capital to a more central geographical location",
+     "To dissolve the Rajya Sabha and establish a unicameral legislature"
+    ],
+    "answer": "A",
+    "explanation": "The passage notes that the voter-to-MP ratio has swelled, diluting representation, and that expansion is necessary to ensure effective representation."
+   },
+   {
+    "id": "2026-12-02-r2",
+    "question": "Which of the following can be inferred as a major concern for southern states regarding the expansion?",
+    "options": [
+     "They will lose their traditional cultural languages",
+     "Their political voice and federal weight might diminish due to population dynamics",
+     "They will be forced to fund the entire construction of the new parliament building",
+     "Their economic output will be directly taxed by northern states"
+    ],
+    "answer": "B",
+    "explanation": "The text states that regional parties fear shifting demographic tallies could tilt the federal balance and diminish their political voice."
+   },
+   {
+    "id": "2026-12-02-r3",
+    "question": "What is the overall tone of the passage?",
+    "options": [
+     "Celebratory and uncritical",
+     "Pessimistic and dismissive",
+     "Analytical and balanced",
+     "Sarcastic and humorous"
+    ],
+    "answer": "C",
+    "explanation": "The passage evaluates both the benefits of expansion and the serious federal and logistical counterpoints, maintaining an analytical tone."
+   },
+   {
+    "id": "2026-12-02-r4",
+    "question": "As used in the passage, what does the word 'burgeoned' most nearly mean?",
+    "options": [
+     "Declined rapidly",
+     "Grew or increased rapidly",
+     "Remained completely stagnant",
+     "Became legally restricted"
+    ],
+    "answer": "B",
+    "explanation": "Burgeoned refers to rapid growth or increase, matching the context of population expansion over decades."
+   },
+   {
+    "id": "2026-12-02-r5",
+    "question": "Which of the following underlying assumptions is made by the author of the passage?",
+    "options": [
+     "Physical size of a parliament is the sole determinant of good governance",
+     "Democratic institutions must adapt to demographic changes while preserving constitutional harmony",
+     "Population control policies should be outrightly banned across all Indian states",
+     "Lok Sabha expansion will completely eliminate all regional political disputes"
+    ],
+    "answer": "B",
+    "explanation": "The author assumes that while expansion is necessary for representation, it must be balanced carefully with federal harmony and constitutional safeguards."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Burgeoned",
+   "meaning": "Begun to grow or increase rapidly; flourished.",
+   "pos": "Verb",
+   "sentence": "India's digital economy has burgeoned significantly over the past decade.",
+   "synonyms": "flourished, expanded, multiplied",
+   "antonyms": "dwindled, shrank, contracted"
+  },
+  {
+   "word": "Imperative",
+   "meaning": "Of vital importance; crucial.",
+   "pos": "Adjective",
+   "sentence": "Ensuring robust clinical validation is imperative for deploying AI in healthcare.",
+   "synonyms": "crucial, vital, essential",
+   "antonyms": "optional, trivial, needless"
+  },
+  {
+   "word": "Unwieldy",
+   "meaning": "Difficult to carry or manage because of size, shape, or complexity.",
+   "pos": "Adjective",
+   "sentence": "The old administrative framework became too unwieldy to handle modern governance.",
+   "synonyms": "cumbersome, cumbersome, bulky",
+   "antonyms": "manageable, handy, streamlined"
+  },
+  {
+   "word": "Inclusivity",
+   "meaning": "The practice or policy of providing equal access to opportunities and resources for all people.",
+   "pos": "Noun",
+   "sentence": "The new social welfare schemes are designed to promote greater inclusivity across communities.",
+   "synonyms": "comprehensiveness, openness, integration",
+   "antonyms": "exclusion, discrimination, segregation"
+  },
+  {
+   "word": "Apprehensions",
+   "meaning": "Anxiety or fear that something bad or unpleasant will happen.",
+   "pos": "Noun",
+   "sentence": "Several states expressed apprehensions regarding the proposed changes in federal representation.",
+   "synonyms": "misgivings, anxieties, fears",
+   "antonyms": "confidence, calmness, assurance"
+  },
+  {
+   "word": "Meticulous",
+   "meaning": "Showing great attention to detail; very careful and precise.",
+   "pos": "Adjective",
+   "sentence": "The committee undertook meticulous planning before rolling out the index portal.",
+   "synonyms": "thorough, scrupulous, diligent",
+   "antonyms": "careless, sloppy, negligent"
+  },
+  {
+   "word": "Interoperable",
+   "meaning": "Able to exchange and make use of information across different systems or software.",
+   "pos": "Adjective",
+   "sentence": "CATCH 2.0 aims to deploy interoperable AI solutions across the National Cancer Grid network.",
+   "synonyms": "compatible, integrated, connected",
+   "antonyms": "incompatible, isolated, disconnected"
+  },
+  {
+   "word": "Convergence",
+   "meaning": "The process or state of converging or coming together from different directions.",
+   "pos": "Noun",
+   "sentence": "The workshop emphasized inter-sectoral convergence among various government ministries.",
+   "synonyms": "meeting, union, confluence",
+   "antonyms": "divergence, separation, division"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-02-q1",
+   "question": "Who took over as the Chairman of the Defence Research & Development Organisation (DRDO) in December 2026?",
+   "options": [
+    "Dr Jagannath Nayak",
+    "Shri Rajesh Kumar Singh",
+    "Dr C. S. Pramesh",
+    "Shri Sudeep Shrivastava"
+   ],
+   "answer": "A",
+   "explanation": "Dr Jagannath Nayak took over as the Chairman of DRDO on December 02, 2026, succeeding additional charges.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-02-q2",
+   "question": "Which initiative was launched jointly by the IndiaAI Mission and National Cancer Grid to accelerate AI in cancer care?",
+   "options": [
+    "CATCH 2.0",
+    "PAI 3.0",
+    "PM-YASASVI",
+    "VISVAS Scheme"
+   ],
+   "answer": "A",
+   "explanation": "CATCH 2.0 (Cancer AI & Technology Challenge) was launched by IndiaAI Mission and National Cancer Grid.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-02-q3",
+   "question": "Under UNDP's Human Development Report 2026, what is India's Human Development Index (HDI) value for 2025?",
+   "options": [
+    "0.652",
+    "0.700",
+    "0.799",
+    "0.589"
+   ],
+   "answer": "B",
+   "explanation": "India entered the high human development category for the first time with an HDI value of 0.700 in 2025.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-02-q4",
+   "question": "The Lok Sabha passed a bill to expand its chamber from 550 seats to how many seats?",
+   "options": [
+    "750 seats",
+    "800 seats",
+    "850 seats",
+    "900 seats"
+   ],
+   "answer": "C",
+   "explanation": "The Delimitation (Second) Bill, 2026 passed by Lok Sabha expands its chamber from 550 to 850 seats.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-02-q5",
+   "question": "Which part of the Indian Constitution outlines the composition and structure of Parliament, including the Lok Sabha?",
+   "options": [
+    "Part IX",
+    "Part V",
+    "Part III",
+    "Part XVIII"
+   ],
+   "answer": "B",
+   "explanation": "Part V of the Constitution of India (Articles 79-122) deals with the Union Parliament.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-02-q6",
+   "question": "The National Food Security Act (NFSA), whose completion of 10 years was marked by a NITI Aayog compendium, was enacted in which year?",
+   "options": [
+    "2011",
+    "2013",
+    "2015",
+    "2016"
+   ],
+   "answer": "B",
+   "explanation": "The National Food Security Act was enacted in 2013 and fully implemented across all states/UTs by 2016.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-02-q7",
+   "question": "Legal Principle: A person who causes injury through negligence is liable to pay compensation. Fact: A driver speeds through a red light due to brake failure he knew about, hitting a pedestrian. Is he liable?",
+   "options": [
+    "No, because the brakes failed unexpectedly",
+    "Yes, because he knew about the defect and drove negligently",
+    "No, because traffic lights are advisory",
+    "Yes, because pedestrians always have absolute right of way regardless of signals"
+   ],
+   "answer": "B",
+   "explanation": "Operating a vehicle with known defective brakes constitutes actionable negligence leading to liability.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-02-q8",
+   "question": "Legal Principle: Agreements in restraint of trade are void under Section 27 of the Indian Contract Act. Fact: An employee signs a pact not to join a competitor for 2 years post-employment within a 1km radius.",
+   "options": [
+    "Valid, because post-termination restraints are always legal",
+    "Void entirely without exception under Indian law",
+    "Subject to judicial scrutiny regarding reasonableness of time and space",
+    "Criminal offense under the Penal Code"
+   ],
+   "answer": "C",
+   "explanation": "While total restraint is void, courts examine reasonableness, though Indian law strictly views post-termination restraints.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-02-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'Burgeoned' as used in modern journalistic contexts.",
+   "options": [
+    "Proliferated",
+    "Diminished",
+    "Expanded",
+    "Blossomed"
+   ],
+   "answer": "B",
+   "explanation": "Burgeoned means to grow rapidly; 'diminished' means to shrink or decrease, making it the antonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-02-q10",
+   "question": "In the context of technology policy, what does the term 'Interoperable' best signify?",
+   "options": [
+    "Isolated and proprietary",
+    "Capable of working and communicating with other systems seamlessly",
+    "Requiring manual data entry exclusively",
+    "Prone to frequent hardware failures"
+   ],
+   "answer": "B",
+   "explanation": "Interoperability refers to systems being able to exchange and make use of information across different platforms.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Intended consequences: on States, welfare and the SIR",
+   "url": "https://www.thehindu.com/opinion/editorial/intended-consequences-on-states-welfare-and-the-sir/article71766328.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Behind the wheel: on Satna accident, road safety",
+   "url": "https://www.thehindu.com/opinion/editorial/behind-the-wheel-on-satna-accident-road-safety/article71765771.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bengaluru metro invites bids for DPRs, feasibility studies of four metro corridors spanning 88 km",
+   "url": "https://www.thehindu.com/news/national/karnataka/bengaluru-metro-invites-bids-for-dprs-feasibility-studies-of-four-metro-corridors-spanning-88-km/article71769482.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Ragging prohibition Bill presented in Keralam Assembly",
+   "url": "https://www.thehindu.com/news/national/kerala/ragging-prohibition-bill-presented-in-keralam-assembly/article71769648.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thrikkakara FHC likely to be upgraded to provide inpatient care",
+   "url": "https://www.thehindu.com/news/national/kerala/thrikkakara-fhc-likely-to-be-upgraded-to-provide-inpatient-care/article71768748.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Entry restriction to Raja’s Seat and Mandalpatti in Kodagu",
+   "url": "https://www.thehindu.com/news/national/karnataka/entry-restriction-to-rajas-seat-and-mandalpatti-in-kodagu/article71769593.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Judge urges law students to uphold professional ethics",
+   "url": "https://www.thehindu.com/news/national/karnataka/judge-urges-law-students-to-uphold-professional-ethics/article71764898.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Gram panchayat polls: YSRCP alleges police bias, urges SEC to intervene",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/gram-panchayat-polls-ysrcp-alleges-police-bias-urges-sec-to-intervene/article71769362.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "CAF Awards 2026 live: Winners, reactions and latest news",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "As Spain’s far right eyes power, millions of migrants fear for their future",
+   "url": "https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+   "url": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+   "url": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Displaced families seek shelter from another storm as flooding hits Gaza",
+   "url": "https://www.aljazeera.com/features/2026/12/2/displaced-families-seek-shelter-from-another-storm-as-flooding-hits-gaza?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Why Britain’s stepping up war readiness, and what that means",
+   "url": "https://www.aljazeera.com/news/2026/12/2/why-britains-stepping-up-war-readiness-and-what-that-means?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Jio to form $480 million enterprise AI venture with Accenture",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmY4ZkZiMm5RTEFMbVprekFuWUxvcEFaTklGU1VRWU5WQUlwY3h1RlZCN1Rqa1R3TENmYmhSbUJvR2JWeWZ2YjdtOEZON1BzMWw3RE1VeHpETHpNR2Q2dHczaHJwMjFmcWtTMlB0M1JsUmhENloyRDV1MFRiQjVRNUdDV2hYQ1ZqWUVTOXc3X1VfS3AtbVcyODJqMC1jMzJxejVFV0p0akhIMTBTX0ExMUNzQ1BOUmlEQVE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Pernod takes India to court over bulk Scotch imports amid India-UK standoff",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzBsaFBoTXhGVlhQNktLYlFKUURhTzRUVUlXa2VNQUdLcWJHUGlDdkE1dHVwMUdua0FoY3Q3dmdsQXo3YmttTlFvOFpYMm94eWx6dmJScTBHUHhPbnpWRHctQ2taSXZaLVFwUmxfRzJzUU1QM0xOLUtsUVd3R0xRZjZlYXlXMmY3dXVsbXNMLTlTSjlOWlNOeVlVM0lxVzY5NEJEVUJTcTFFbENFLTRlR0tkdzNXNkhseVppSQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYkRtZlphc1EzVlFXaWNMTXUwRDRSdF95UjI0WGliMTdLX0NDTzdlZzNsd1UwbFRublhaWUxWVWprdzdZVVdsbGZVQzNpTkdBeWF0dFhiQlJKNVZuUnZLZVpudWt6LUwzRi1IMW1FSTQzMi1jVHZkTWxCMHZPN2xCX3JJVlZfSEtRdTZOSllJdmNmQndPWWZKTWJXUnkwQ1hNcEJlWG1rMy1tcnJBR3BoN3QzTzVyTG1kbTZ4RU5GY05IblNoQ0Yw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Inflation pressures see some call for 50 bps rate hike by Indian central bank",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGlvRmZLQk9fZTFIYlpTU3hSOEFxZ1pleEpNVmhDRlZnckNQbDdQX0poU1J0RmE4WGtVTTRGR096Sk13S0kyUjk3cmtSMjNtbkVxOXhsaGxKSW9yT3ZRLS01dWdJYVpOM2JxVnFjcjIwc1EwdHF6NVk0a1F2eE5acUdWaUZKYXRWSFFwZWdQZmJMZ1I2LW9MTGgyR2FRWFVlXzdqUk9HTFVPY3Y1S2lMUDcyUGFNLXZXOXJWdFNn?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmhoV3VwLXR0YThOaEM1UGZBQzJCVi1MdVNUR0xGcTNXb01td1oycHN2a0FrQ1VJR3prT2Q2Uy1pTDRyd2lEYTNQMy1WV3gzWFJIbWZLUXNvNzlHZHJHUGRyLWVKODA5d200ZUYzb0o1QXRUZXNYaEdzSFJfMHQ3OW9fbGp0MTdlWG5mWGhZNVJkekJPVmlFSzEwY081LUZFSmMtcmg1cktsZEV0M1Q2am9SaDdFSnM?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVGxnWEMxZmQ0eGlxbEtDZTcyOTFDT0pBYzdhNnhUNDN6VVdXbWl2TEJuYVpVYjdFMFh3REwzN3U2bzVuYUlsazh4ZlVRaFNwLUpwN01ZQnhNOGZRV1lnd2JITzBPNTU3Vm1mWmxrMi12UzhzNzhzWjdUSW5weEFFMlozc2ExdERNS2pSUS1lSFpUNFlyR0ljeU5RUTRVOWpfRV8tdDJFQzZ4bHhhSG03bjFxZmdSRkVxUUxWOG9XSXMzNWlvbTlBQjVaSXZISDMydEE?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Prime Minister hails passage of women's reservation-related Bills in Lok Sabha as a victory for the dignity, rights, and aspirations of crores of mothers, sisters, and daughters",
+  "Dr Jagannath Nayak takes over as Chairman, DRDO",
+  "IndiaAI Mission and National Cancer Grid Launch CATCH 2.0 to Accelerate AI-Driven Innovation in Cancer Care",
+  "Ministry of Panchayati Raj to launch Panchayat Advancement Index (PAI) 3.0 on 4th December in New Delhi",
+  "Empowering Young Aspirations Through Educational Assistance under PM-YASASVI",
+  "Empowering Women Entrepreneurship Through Financial Assistance under VISVAS",
+  "NITI Aayog Releases Compendium of Essays titled “Fighting Hunger and Malnutrition: The India Story”",
+  "India Enters the High Human Development Category",
+  "Iran's Islamic Revolutionary Guard Corps says that three tankers have hit naval mines in the Strait of Hormuz.",
+  "A United Nations investigation concludes that Israel likely committed war crimes in Lebanon, including murder and forcible transfer of civilians.",
+  "North Korean leader Kim Jong Un arrives in Beijing by his Taeyangho armoured train in his first state visit to China. The visit will reportedly focus on promoting economic and trade ties between both countries.",
+  "The Lok Sabha of India passes a bill to expand its chamber from 550 to 850 seats. The bill now heads to the Rajya Sabha for approval.",
+  "The parliament of Papua New Guinea rejects the ratification of the 2019 independence referendum in Bougainville. Incumbent prime minister James Marape proposes to Bougainville a 15-year self-government period before another parliamentary vote."
+ ]
+}
