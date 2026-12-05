@@ -1,0 +1,642 @@
+{
+ "version": 1,
+ "date": "2026-12-05",
+ "summary": "Today's legal and international round-up highlights key developments across global accountability, security, and geopolitics. In South Korea, the Seoul High Court commuted former President Yoon Suk Yeol's sentence to 23 years for engineering cross-border drone incursions to justify martial law. European security saw Austria expanding mandatory military service to nine months from 2027 amid regional defense concerns. In Southeast Asia, nationalist protests broke out across Myanmar against an adverse ICJ ruling concerning the Rohingya genocide. Meanwhile, former US official John Bolton was sentenced to six months for leaking classified material, and Uzbekistan witnessed a major political restructuring with Saida Mirziyoyeva taking the helm of the newly rebranded governing party.",
+ "motivation": "Consistent effort beats last-minute panic every single day. Master comparative constitutional ideas alongside Indian emergency provisions to stay ahead in your legal aptitude section.",
+ "stories": [
+  {
+   "id": "2026-12-05-s1",
+   "headline": "Seoul High Court Cuts Ex-President Yoon Suk Yeol's Prison Sentence to 23 Years",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "The Seoul High Court reduced the prison sentence of former South Korean President Yoon Suk Yeol from 30 to 23 years.",
+    "Yoon was convicted for orchestrating military drone incursions into North Korean territory.",
+    "The court found the covert incursions were aimed at escalating border tensions to validate his emergency measures.",
+    "The unlawful manoeuvres formed the pretext for his unconstitutional December 2024 martial law declaration.",
+    "The ruling reinforces judicial accountability over executive abuse of emergency powers in democratic nations."
+   ],
+   "why_it_matters": "Demonstrates executive accountability and legal checks on emergency powers, a core theme in comparative constitutional law questions for CLAT.",
+   "static_link": "In India, Article 352 governs the proclamation of National Emergency, which requires written cabinet approval and is subject to judicial review following the Minerva Mills (1980) ruling.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-s2",
+   "headline": "Austria Extends Compulsory Military Service from Six to Nine Months",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "Austria announced plans to expand mandatory military service for male citizens from six to nine months.",
+    "The revised mandatory conscription period will formally take effect in January 2027.",
+    "Austrian authorities cited increasing security threats from Russian military aggression as the primary justification.",
+    "Austria remains a militarily neutral European Union member, preserving defense preparedness via national service.",
+    "The policy change marks a wider trend among European nations reinforcing domestic defense readiness."
+   ],
+   "why_it_matters": "Crucial for understanding global security architecture, European defense posture, and the legal concept of conscription.",
+   "static_link": "Under Article 51A(d) of the Constitution of India, it is a Fundamental Duty of every citizen to defend the country and render national service when called upon.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-s3",
+   "headline": "Myanmar Demonstrators Protest International Court of Justice Ruling",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "Mass demonstrations were held across major Myanmar cities including Yangon and Mandalay.",
+    "The protests were directed against an adverse judgment by the International Court of Justice (ICJ).",
+    "The ICJ proceedings concern accountability under the 1948 Genocide Convention regarding atrocities against the Rohingya.",
+    "The rallies were led by nationalist factions including the Patriotic Myanmar Monks Union.",
+    "The dispute highlights deep civil and political tensions regarding compliance with international judicial bodies."
+   ],
+   "why_it_matters": "Directly impacts international law preparation, covering the jurisdiction, enforcement, and treaty foundations of the International Court of Justice.",
+   "static_link": "The International Court of Justice, based in The Hague, Netherlands, is the principal judicial organ of the UN, established under Chapter XIV of the UN Charter.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-s4",
+   "headline": "Former US National Security Adviser John Bolton Jailed for Classified Leaks",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "Former US National Security Adviser John Bolton was handed a six-month prison sentence.",
+    "Bolton was convicted of unauthorized disclosure and mishandling of classified government information.",
+    "The prosecution focused on secrets divulged from his tenure under Donald Trump's presidential administration.",
+    "The sentence underscores rigid statutory penalties imposed on high-ranking intelligence and policy officials.",
+    "The case spotlights the legal balance between public transparency, official secrets, and national defense."
+   ],
+   "why_it_matters": "Relevant for legal concepts concerning state secrets, official confidentiality, and national security laws.",
+   "static_link": "In India, unauthorized disclosure of sensitive defense and state information is penalized under the Official Secrets Act, 1923.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-s5",
+   "headline": "Uzbekistan Ruling Party Renames Itself and Elects Saida Mirziyoyeva as Leader",
+   "category": "Polity",
+   "region": "International",
+   "notes": [
+    "Uzbekistan's governing Liberal Democratic Party unanimously elected Saida Mirziyoyeva as its supreme leader.",
+    "Mirziyoyeva serves as presidential chief of staff and is the eldest daughter of President Shavkat Mirziyoyev.",
+    "Alongside the leadership change, the party formally rebranded itself as the New Uzbekistan Party.",
+    "The transition signals significant consolidation within the ruling political apparatus of the Central Asian state.",
+    "Uzbekistan has been pursuing administrative reforms since President Mirziyoyev took office in 2016."
+   ],
+   "why_it_matters": "Adds to static and contemporary knowledge on Central Asian governance, strategic regional partners, and political leadership structures.",
+   "static_link": "Tashkent is the capital of landlocked Uzbekistan, which declared independence from the Soviet Union in 1991 and is an active member of the SCO.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-s6",
+   "headline": "Lhuan-dre Pretorius Becomes Youngest Male Batter with All-Format Tons",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "South African cricketer Lhuan-dre Pretorius created history by scoring centuries across all three international formats.",
+    "He achieved this milestone at the age of 20 years and 252 days, becoming the youngest male cricketer to do so.",
+    "The record was sealed with an innings of 124 runs during a One Day International against Bangladesh.",
+    "His achievement covers centuries scored in Test cricket, One Day Internationals, and Twenty20 Internationals.",
+    "He broke the previous record held for the fastest multi-format century completion by an emerging cricketer."
+   ],
+   "why_it_matters": "Key dynamic sports record relevant for competitive general knowledge sections of law entrance examinations.",
+   "static_link": "The International Cricket Council (ICC), the global governing body of cricket, is headquartered in Dubai, UAE, and was established in 1909.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The International Court of Justice comprises 15 judges elected for nine-year terms by the UN General Assembly and Security Council.",
+   "type": "Static",
+   "topic": "International Bodies",
+   "verify": false
+  },
+  {
+   "fact": "The Peace Palace in The Hague, Netherlands, serves as the seat for both the ICJ and the Permanent Court of Arbitration.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "South Korea's constitution grants its National Assembly the power to end presidential martial law through a simple majority vote.",
+   "type": "Static",
+   "topic": "Comparative Polity",
+   "verify": false
+  },
+  {
+   "fact": "Article 352 of the Indian Constitution requires an internal disturbance to amount to armed rebellion to justify a National Emergency.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "Austria adopted permanent military neutrality via a constitutional federal constitutional law enacted in 1955.",
+   "type": "Static",
+   "topic": "World History",
+   "verify": false
+  },
+  {
+   "fact": "The Convention on the Prevention and Punishment of the Crime of Genocide was unanimously adopted by the UN General Assembly in 1948.",
+   "type": "Static",
+   "topic": "Human Rights Law",
+   "verify": false
+  },
+  {
+   "fact": "John Bolton was sentenced to six months imprisonment in the United States for leaking classified government records.",
+   "type": "Dynamic",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Uzbekistan is one of only two doubly landlocked countries in the world, the other being Liechtenstein.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Lhuan-dre Pretorius reached the all-format international centuries milestone at 20 years and 252 days against Bangladesh.",
+   "type": "Dynamic",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "The Official Secrets Act of 1923 remains India's principal legislation addressing espionage, state secrets, and official confidentiality.",
+   "type": "Static",
+   "topic": "Indian Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-05-l1",
+   "question": "Is President K's proclamation of national emergency legally sustainable?",
+   "options": [
+    "Yes, because the executive head retains unreviewable discretion during times of actual armed conflict.",
+    "No, because fabricating a foreign crisis for personal political survival constitutes an ultra vires abuse of power.",
+    "Yes, because neighboring forces returned fire, creating an objective armed emergency regardless of the origin.",
+    "No, because only the military supreme command possesses the authority to recommend an emergency declaration."
+   ],
+   "answer": "B",
+   "explanation": "Applying the stated principle directly, President K manufactured an external crisis specifically to prevent his impeachment and declare emergency rule. Fabricating a crisis for personal objectives constitutes an ultra vires act and a culpable abuse of public office, rendering the proclamation legally unsustainable.",
+   "title": "Abuse of Constitutional Emergency Powers",
+   "area": "Constitutional Law",
+   "principle": "An executive head of state who manufactures or fabricates an external security crisis for the sole personal purpose of justifying emergency rule acts ultra vires the constitution and commits an abuse of public office.",
+   "facts": "President K of Republic Valen secretly commands a division of border scouts to fire artillery into neighboring territory to provoke cross-border clashes. When the neighbor returns fire, K invokes national emergency provisions to dissolve the legislature and stall his own ongoing corruption impeachment. An independent judicial review finds undisputed evidence that K orchestrated the conflict strictly to escape impeachment.",
+   "context": "Relates to item 0, where South Korean courts sentenced former President Yoon Suk Yeol for engineering cross-border military crises to substantiate a martial law declaration.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  },
+  {
+   "id": "2026-12-05-l2",
+   "question": "Can Anita be convicted under the stated principle?",
+   "options": [
+    "No, because criminal liability requires clear proof of actual tangible harm inflicted upon national defense.",
+    "No, because as a retired official, she has an absolute free speech right to document her personal career experiences.",
+    "Yes, because she communicated classified national security information to unauthorized persons without lawful sanction.",
+    "Yes, but only if the prosecution establishes that foreign states purchased copies of her memoir."
+   ],
+   "answer": "C",
+   "explanation": "The principle explicitly establishes that communicating classified national security documents to unauthorized recipients without lawful authorization constitutes an offense regardless of whether any tangible harm actually occurred. Anita published classified protocols without clearance, fulfilling every element of the offense.",
+   "title": "Breach of Official State Secrecy",
+   "area": "Criminal Law",
+   "principle": "Whoever, having lawful access to official state documents classified as vital to national security, communicates such information to any unauthorized person without lawful sanction is guilty of unlawful disclosure, irrespective of whether the disclosure resulted in tangible harm.",
+   "facts": "Anita, a retired national defense advisor, writes a memoir detailing her diplomatic career. Without seeking prior declassification approval from the security board, she incorporates highly confidential intelligence protocols concerning ongoing covert border surveillance. When prosecuted, Anita argues that her book exposed outdated procedures and caused no discernible injury to state operations.",
+   "context": "Relates to item 3, where former US National Security Adviser John Bolton received a prison term for leaking classified information in violation of federal regulations.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Resurgence of Conscription: Security Imperative or Civic Encroachment?",
+  "passage": [
+   "Austria's recent decision to expand compulsory military service for its male citizens from six to nine months marks a significant inflection point in contemporary European defense policy. Driven by mounting anxieties surrounding foreign military aggression, this shift reflects a broader continental re-evaluation of national defense architectures. For decades following the Cold War, European nations progressively dismantled draft systems in favour of leaner, highly professionalised volunteer armed forces, embracing the optimistic dividends of sustained geopolitical peace. However, deteriorating security realities have abruptly halted that trajectory, compelling historically neutral democracies to re-examine the legal and moral dimensions of civic obligation in state defense.",
+   "Proponents of universal or expanded conscription argue that a professional military alone is insufficient to meet modern territorial threats. A broad reservoir of trained civilian reservists acts as a potent strategic deterrent, signalling national resilience and deterrence to potential aggressors. Furthermore, advocates contend that compulsory civic service democratises national defense. When military duty is shared across socioeconomic lines, national defense ceases to be an outsourced endeavor fought exclusively by marginal economic classes, fostering social cohesion and cultivating a shared sense of constitutional responsibility.",
+   "Conversely, compulsory military service imposes profound ethical and constitutional burdens upon individual liberty. Compelling citizens into state-mandated military training directly curtails personal autonomy, disrupts higher education, and delays workforce participation. Economically, removing thousands of young individuals from productive civilian enterprise imposes hidden opportunity costs on domestic economies already grappling with demographic decline. Moreover, critics contend that modern warfare increasingly pivots on specialised technological mastery, cyber capabilities, and advanced unmanned aerial systems—realms where brief, nine-month stints of basic infantry training yield diminishing tactical returns.",
+   "Ultimately, democratic states face a delicate constitutional tightrope. While sovereign survival is undeniably an essential prerequisite for safeguarding fundamental human rights, expanding state coercion over the life trajectories of citizens risks undermining the very liberal values a nation seeks to defend. As geopolitical instability deepens, governments must carefully calibrate defense imperatives, ensuring that the burden of national security does not permanently eclipse the paramount principles of individual liberty."
+  ],
+  "central_argument": "While escalating geopolitical threats compel nations to enhance defense readiness through conscription, democratic states must carefully balance sovereign survival with constitutional protections of personal liberty and economic vitality.",
+  "arguments_for": [
+   "A broad pool of trained reservists acts as an indispensable deterrent against large-scale territorial aggression.",
+   "Universal conscription distributes the civic duty of defense equitably across socioeconomic strata, preventing the outsourcing of warfare.",
+   "Civic service fosters national cohesion, resilience, and constitutional responsibility among the youth."
+  ],
+  "counterpoints": [
+   "Compulsory military service infringes upon fundamental personal autonomy, delaying civilian education and career development.",
+   "Temporarily withdrawing youths from the labour market inflicts significant economic costs during an era of demographic decline.",
+   "Modern technological warfare demands specialised expertise rather than mass drafts undergoing short-term basic military training."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Conscription - The statutory or mandatory enlistment of citizens into a nation's armed forces.",
+   "Strategic deterrence - The threat of military retaliation or resistance designed to prevent adversaries from initiating aggression.",
+   "Civic obligation - A duty or responsibility legally or morally expected of citizens within a sovereign democratic polity.",
+   "Opportunity cost - The lost economic or individual benefits resulting from choosing one course of action over an alternative.",
+   "Autonomy - The fundamental constitutional and moral right of an individual to self-determination and personal freedom."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-05-r1",
+    "question": "Which of the following best expresses the primary objective of the author in the passage?",
+    "options": [
+     "To fiercely condemn Austria's military policy as an authoritarian violation of international human rights.",
+     "To critically examine the competing strategic virtues and constitutional dilemmas surrounding mandatory military service.",
+     "To advocate for the immediate abolition of all professional armed forces in favour of citizen-led reservist armies.",
+     "To demonstrate that technological advancements in modern warfare have rendered state armies entirely redundant."
+    ],
+    "answer": "B",
+    "explanation": "The passage provides a balanced examination of both the strategic necessity (deterrence, social cohesion) and the constitutional/economic costs of conscription."
+   },
+   {
+    "id": "2026-12-05-r2",
+    "question": "Based on the passage, why might critics question the military efficacy of short-term conscription in contemporary combat?",
+    "options": [
+     "Modern conflicts rely extensively on advanced technological domains rather than basic infantry skills.",
+     "Conscripts invariably demonstrate inferior psychological discipline compared to civilian professionals.",
+     "Conscription violates international humanitarian treaties governing maritime and airspace security.",
+     "Territorial borders have become obsolete due to comprehensive diplomatic trade agreements."
+    ],
+    "answer": "A",
+    "explanation": "Paragraph 3 notes that modern warfare pivots on specialised technological mastery, cyber capabilities, and unmanned systems, where short stints yield diminishing tactical returns."
+   },
+   {
+    "id": "2026-12-05-r3",
+    "question": "The author's perspective regarding the relationship between national security and personal liberty can best be characterised as:",
+    "options": [
+     "Dismissive of sovereign security needs when weighed against personal autonomy.",
+     "Resolute that individual rights must be entirely subordinated to defense needs.",
+     "Cautious, emphasising the need to balance defense demands with constitutional freedoms.",
+     "Skeptical about the capacity of democratic institutions to withstand external conflict."
+    ],
+    "answer": "C",
+    "explanation": "The concluding paragraph warns that democratic states must walk a delicate tightrope to ensure defense imperatives do not eclipse fundamental liberties."
+   },
+   {
+    "id": "2026-12-05-r4",
+    "question": "What meaning does the word 'inflection' convey in the opening sentence of the passage?",
+    "options": [
+     "A gradual decay of institutional stability.",
+     "A pivotal point where a significant change in direction occurs.",
+     "A subtle grammatical variation in diplomatic treaty language.",
+     "A complete renunciation of long-standing constitutional obligations."
+    ],
+    "answer": "B",
+    "explanation": "An 'inflection point' denotes an event or moment resulting in a decisive and notable shift in direction or policy."
+   },
+   {
+    "id": "2026-12-05-r5",
+    "question": "Which of the following is an underlying assumption made by proponents of conscription as described in the passage?",
+    "options": [
+     "Volunteer armed forces inevitably lead to despotic military takeovers of democratic institutions.",
+     "A broad reserve of trained citizens presents a meaningful obstacle to potential adversaries.",
+     "Young citizens prefer military training over private sector employment and formal education.",
+     "Foreign aggression can be deterred solely through socioeconomic equality within civil society."
+    ],
+    "answer": "B",
+    "explanation": "Proponents argue that trained civilian reservists serve as a potent strategic deterrent, assuming adversaries will be dissuaded by a large reservist force."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Conscription",
+   "meaning": "Compulsory enlistment for state service, typically into the armed forces.",
+   "pos": "Noun",
+   "sentence": "Several European countries are reconsidering conscription to fortify their defense postures against external aggression.",
+   "synonyms": "Draft, enlistment, call-up, levy",
+   "antonyms": "Volunteerism, exemption, demobilisation"
+  },
+  {
+   "word": "Incursion",
+   "meaning": "An invasion or attack, especially a sudden or brief one into foreign territory.",
+   "pos": "Noun",
+   "sentence": "The former president was convicted for directing an unauthorised drone incursion across the border.",
+   "synonyms": "Intrusion, foray, raid, infringement",
+   "antonyms": "Retreat, evacuation, withdrawal"
+  },
+  {
+   "word": "Deterrence",
+   "meaning": "The action of discouraging an action or event through instilling doubt or fear of the consequences.",
+   "pos": "Noun",
+   "sentence": "Maintaining a well-equipped civilian reserve is regarded as a cornerstone of strategic deterrence.",
+   "synonyms": "Dissuasion, disincentive, check, curb",
+   "antonyms": "Encouragement, incentive, instigation"
+  },
+  {
+   "word": "Curtail",
+   "meaning": "To reduce in extent or quantity; to impose a restriction on something.",
+   "pos": "Verb",
+   "sentence": "Legal scholars argue that mandatory national service can curtail an individual's constitutional autonomy.",
+   "synonyms": "Abridge, diminish, truncate, restrict",
+   "antonyms": "Expand, extend, augment, lengthen"
+  },
+  {
+   "word": "Autonomous",
+   "meaning": "Acting independently or having the freedom to do so.",
+   "pos": "Adjective",
+   "sentence": "Democratic societies guarantee individuals the right to lead autonomous civilian lives.",
+   "synonyms": "Self-governing, independent, sovereign, free",
+   "antonyms": "Subjugated, dependent, coerced"
+  },
+  {
+   "word": "Diminishing",
+   "meaning": "Becoming or causing to become gradually less or smaller.",
+   "pos": "Adjective",
+   "sentence": "Analysts cautioned that brief infantry training yields diminishing returns in cyber-centric conflicts.",
+   "synonyms": "Decreasing, waning, dwindling, declining",
+   "antonyms": "Increasing, compounding, escalating"
+  },
+  {
+   "word": "Sovereignty",
+   "meaning": "Supreme power or authority of a state to govern itself.",
+   "pos": "Noun",
+   "sentence": "A nation's territorial sovereignty remains a fundamental principle under international law.",
+   "synonyms": "Jurisdiction, supremacy, dominion, autonomy",
+   "antonyms": "Subordination, vassalage, dependency"
+  },
+  {
+   "word": "Dynastic",
+   "meaning": "Relating to a succession of people from the same family who play a prominent role in politics or business.",
+   "pos": "Adjective",
+   "sentence": "The promotion of the president's daughter sparked debate over dynastic influence in the party.",
+   "synonyms": "Hereditary, ancestral, genealogical, familial",
+   "antonyms": "Egalitarian, meritocratic, democratic"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-05-q1",
+   "question": "Which country announced in December 2026 that it will extend compulsory military service for its male citizens from six to nine months starting from January 2027?",
+   "options": [
+    "Austria",
+    "Switzerland",
+    "Finland",
+    "Sweden"
+   ],
+   "answer": "A",
+   "explanation": "Austria announced the expansion of compulsory military service for male citizens from six to nine months starting January 2027, citing Russian military aggression.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-05-q2",
+   "question": "The Seoul High Court recently commuted the prison sentence of former South Korean President Yoon Suk Yeol from 30 years to how many years?",
+   "options": [
+    "28 years",
+    "23 years",
+    "18 years",
+    "20 years"
+   ],
+   "answer": "B",
+   "explanation": "The Seoul High Court reduced Yoon Suk Yeol's sentence to 23 years for orchestrating drone incursions into North Korea to justify declaring martial law.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-05-q3",
+   "question": "In December 2026, which country witnessed mass demonstrations against an International Court of Justice ruling regarding the Rohingya genocide?",
+   "options": [
+    "Bangladesh",
+    "Malaysia",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "answer": "C",
+   "explanation": "Hundreds marched through Yangon and Mandalay in Myanmar protesting the International Court of Justice's ruling concerning the Rohingya genocide.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-05-q4",
+   "question": "Who became the youngest male cricketer to score centuries in all three international cricket formats at the age of 20 years and 252 days?",
+   "options": [
+    "Ibrahim Zadran",
+    "Dewald Brevis",
+    "Yashasvi Jaiswal",
+    "Lhuan-dre Pretorius"
+   ],
+   "answer": "D",
+   "explanation": "South African batsman Lhuan-dre Pretorius achieved this historic record by scoring 124 runs against Bangladesh in a One Day International.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-05-q5",
+   "question": "Where is the principal seat of the International Court of Justice (ICJ), the principal judicial organ of the United Nations, located?",
+   "options": [
+    "The Hague, Netherlands",
+    "Geneva, Switzerland",
+    "New York, United States",
+    "Brussels, Belgium"
+   ],
+   "answer": "A",
+   "explanation": "The ICJ sits at the Peace Palace in The Hague, Netherlands. It is the only principal organ of the UN not located in New York.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-05-q6",
+   "question": "Under the Indian Constitution, which Article empowers the President to proclaim a National Emergency on grounds of war, external aggression, or armed rebellion?",
+   "options": [
+    "Article 360",
+    "Article 352",
+    "Article 356",
+    "Article 358"
+   ],
+   "answer": "B",
+   "explanation": "Article 352 governs the proclamation of a National Emergency. Article 356 relates to President's Rule, while Article 360 relates to Financial Emergency.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-05-q7",
+   "question": "Principle: A state official cannot invoke official duty to justify acts that deliberately violate the law to fabricate grounds for an emergency.\nFacts: Official P secretly stages a fake border skirmish to invoke emergency powers. Is P liable?",
+   "options": [
+    "No, because national security decisions are entirely exempt from judicial scrutiny.",
+    "No, provided the emergency is subsequently ratified by the federal legislature.",
+    "Yes, as intentionally manufacturing a crisis to invoke emergency powers violates the law.",
+    "Yes, but only if casualties occur directly during the manufactured border incident."
+   ],
+   "answer": "C",
+   "explanation": "Per the principle, invoking official duty cannot justify deliberate illegality aimed at manufacturing pretextual emergency powers, rendering P liable.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-05-q8",
+   "question": "Principle: The disclosure of classified state information by an official entrusted with its secrecy is an offense, irrespective of the official's motive.\nFacts: B discloses secret security files to publish a book exposing state waste. Is B guilty?",
+   "options": [
+    "No, because exposing administrative waste serves legitimate democratic interests.",
+    "No, as personal authorship and expression are absolute fundamental rights.",
+    "Yes, because unauthorized disclosure of classified information is unlawful regardless of intent.",
+    "Yes, but only if the publication directly caused immediate military harm to the state."
+   ],
+   "answer": "C",
+   "explanation": "The principle strictly penalises disclosure regardless of motive. Hence, B's motive of exposing administrative waste does not absolve liability.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-05-q9",
+   "question": "Identify the word most SIMILAR in meaning to 'INCURSION' as used in international legal reporting:",
+   "options": [
+    "Concession",
+    "Infiltration",
+    "Restitution",
+    "Arbitration"
+   ],
+   "answer": "B",
+   "explanation": "'Incursion' refers to an aggressive or unauthorized intrusion or foray into foreign territory, making 'infiltration' the closest synonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-05-q10",
+   "question": "Select the word that is most nearly OPPOSITE in meaning to the word 'COHESION':",
+   "options": [
+    "Solidarity",
+    "Congruence",
+    "Adherence",
+    "Fragmentation"
+   ],
+   "answer": "D",
+   "explanation": "'Cohesion' refers to unity, sticking together, or integration. Its direct antonym is 'fragmentation' (breaking into parts).",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
+   "url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Formidable summer: on India and El Niño impact",
+   "url": "https://www.thehindu.com/opinion/editorial/formidable-summer-on-india-and-el-nino-impact/article71777963.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Long transition: On India’s cricket tour of New Zealand",
+   "url": "https://www.thehindu.com/opinion/editorial/long-transition-on-indias-cricket-tour-of-new-zealand/article71773395.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Unequal progress: On India and the UNDP 2026 Human Development Report",
+   "url": "https://www.thehindu.com/opinion/editorial/unequal-progress-on-india-and-the-undp-2026-human-development-report/article71773377.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
+   "url": "https://www.thehindu.com/news/national/rajasthan/nhrc-issues-notice-to-rajasthan-govt-over-lack-of-accessible-toilets-ramps-in-schools-seeks-report/article71777279.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-highways-to-get-traffic-aid-posts-at-50-km-gaps-3d-mapping-of-accident-spots/article71778365.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Rains, snowfall end prolonged dry spell in Kashmir",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Co-ordination between police, prosecution key to ensure justice for poor: Panchkula CP",
+   "url": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+   "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Daughter of Uzbekistan’s president elected governing party leader",
+   "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
+   "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+   "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Colombia arrests three linked to bombing attacks on media outlets",
+   "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
+   "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India finds expired flavouring at Reliance bottler of ex-cricketer Muralitharan",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUzR2SXZWbC1LU2d4bnphZnVuVWg2Q2pqU3dsQ3JlSFRTNHhKeDdzTWRoZzRqS21LOHotNjZaQmg2NktGV0QtbUhjWDRyNWoxLTgyay1iVFpWTUVnUU55NGFOSURDZG5naDZTOGRlNnlIYUNtTEp1MkUyRW1UUkt0Sm9DSnRDUW9ROXpZR1dLandaZUNCZng1QUt2Nk1aNTFBR1pKRG1ud1AzQWd1UzY3LWx4M01fa0JUaVM3alp3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India surprises with outsized hike, stays hawkish as inflation risks grow",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's SpiceJet to halt scheduled flights for six days amid cash crunch",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNck9YWlRrazFDWURFMThhZklwTzR5bDdpVE5XQkdwalRYY2NKMTZOYklpbnRFUzhxYmF4aFdDakpXMHVhbWFERHRPUTlSSnRtNjFocG4tU0wxcWpLMGhGUmxaSTZCdjR6RkhTZ2xpelRnc0kwOERrV2lBYlhFTjJ1cVIxNzdOMjdhQjhrb1JzbFhXU01HcWtib0tiVU1mN2ZXNDF2bWJiUzltRzkxcFJVZno5ME5lQl9tUnBUTjZmNA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's JSW launches own-brand car leveraging Chinese technology",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Adani's bid to revamp one of Asia's largest slums clears top court hurdle",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU2V0WEdHY0R1QnhhcWJ5WUg1bGJNUEw0ZGlHdGUzOENWanpSQ1JzU2N2T0FhbHB3VEFscXFWei1JRUNZU3dJdTZxbE83R1lNdTNiY29sN0pmTEFSZGl4RDlVdGJXZEljYmFrMk5iQ2RIVW1YXzdkcGFFMHRIdmRXN1NLTnBxakt4RjRaZG5kWmowc0lsVEZoWkhIVzNFblc4TExET2F2UDdBa0JMOFd2VU1ndjl2RkRta2ZJ?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Seoul High Court reduces former South Korean president Yoon Suk Yeol's prison sentence from 30 to 23 years for ordering drone incursions into North Korea to provoke tensions and justify his December 2024 declaration of martial law.",
+  "Austria announces that it will expand compulsory military service for its male citizens from six months to nine months starting from January 2027, citing the growing threat posed by Russian military aggression as the reason for the extension.",
+  "Hundreds of demonstrators march through Yangon and Mandalay, Myanmar, in protest of the International Court of Justice's ruling in the Rohingya genocide case. The march was organized by the Patriotic Myanmar Monks Union and the Nationalist Brothers and Sisters group.",
+  "John Bolton, former national security adviser to United States president Donald Trump, is sentenced to six months imprisonment for leaking classified information.",
+  "Uzbekistan's ruling Liberal Democratic Party unanimously elects Saida Mirziyoyeva, the eldest daughter and chief of staff of President Shavkat Mirziyoyev, as its leader and renames itself the New Uzbekistan Party.",
+  "In cricket, South African batsman Lhuan-dre Pretorius becomes the youngest male cricketer to record centuries in all three international formats at 20 years and 252 days, scoring 124 runs in a One Day International against Bangladesh."
+ ]
+}
