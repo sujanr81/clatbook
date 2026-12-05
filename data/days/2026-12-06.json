@@ -1,0 +1,600 @@
+{
+ "version": 1,
+ "date": "2026-12-06",
+ "summary": "Today's international developments cover critical security, public health, governance, and sporting events. In South Asia, a militant assault by the Balochistan Liberation Front targeted the strategic Reko Diq copper-gold project in Pakistan, causing eight deaths and underscoring severe geopolitical risks facing regional extractive infrastructure. In the Pacific, Nauru responded to an ongoing public health emergency in Fiji by establishing mandatory HIV screening protocols for inbound travelers. In West Africa, The Gambia held its presidential election as voters weighed economic hardship, testing the democratic foundation established after decades of autocratic rule. In motorsport, Red Bull driver Isack Hadjar achieved his maiden Formula One career pole position at the Abu Dhabi Grand Prix.",
+ "motivation": "Consistent daily practice turns complex global events into effortless marks on exam day. Review international bodies and sovereign border rights today to strengthen your analytical foundation.",
+ "stories": [
+  {
+   "id": "2026-12-06-s1",
+   "headline": "Militant Attack on Reko Diq Mining Project in Balochistan",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Balochistan Liberation Front insurgents attacked the prominent Reko Diq mining site in Pakistan.",
+    "The assault resulted in eight fatalities, including three foreign personnel, and left 14 others injured.",
+    "Security forces neutralized all attackers during the subsequent firefight and hostage rescue attempt.",
+    "Reko Diq is one of the world's largest untapped copper and gold deposits, located in Chagai district.",
+    "The incident highlights ongoing regional instability affecting critical foreign investments and infrastructure."
+   ],
+   "why_it_matters": "Regional security in South Asia directly influences foreign direct investment and major cross-border corridors like CPEC, which are key topics for CLAT international relations.",
+   "static_link": "Reko Diq sits in Balochistan's Chagai district, near the borders of Iran and Afghanistan; international investment disputes over it were previously adjudicated at ICSID.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  },
+  {
+   "id": "2026-12-06-s2",
+   "headline": "Nauru Imposes Mandatory HIV Screening for Inbound Fiji Travellers",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The island nation of Nauru has introduced mandatory HIV testing protocols for all arrivals originating from Fiji.",
+    "The decision follows Fiji's declaration of a national public health emergency due to an escalation in HIV cases.",
+    "Under the mandate, incoming travellers must present a certified negative test result issued within the preceding three months.",
+    "Passengers lacking pre-travel certification are legally required to undergo medical screening within 48 hours of landing.",
+    "Public health measures reflect border control rights exercised by small Pacific island nations to prevent disease transmission."
+   ],
+   "why_it_matters": "Understanding state sovereign power to restrict entry for public health reasons connects directly to international health regulations and constitutional limitations on movement.",
+   "static_link": "Under international law and the WHO International Health Regulations (2005), sovereign states possess limited rights to mandate health screenings to avert pandemics.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  },
+  {
+   "id": "2026-12-06-s3",
+   "headline": "Gambia Conducts Presidential Polls Amid Severe Economic Pressures",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Voters in The Gambia cast ballots to elect their next president amidst soaring inflation and unemployment rates.",
+    "Incumbent President Adama Barrow of the National People's Party is contesting for a renewed mandate.",
+    "Barrow faced prominent political challenges from United Democratic Party leader Ousainou Darboe.",
+    "Talib Ahmed Bensouda, leader of the UNITE party, also mounted a significant campaign in the multi-candidate race.",
+    "The election represents a major democratic milestone in West Africa following the 2016 departure of long-ruling Yahya Jammeh."
+   ],
+   "why_it_matters": "Electoral transitions in the ECOWAS bloc are frequently tested in CLAT to examine comparative constitutional mechanisms and African democratic stability.",
+   "static_link": "The Gambia is a member of the Economic Community of West African States (ECOWAS) and the African Union; its capital is Banjul, home to the African Commission on Human and Peoples' Rights.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  },
+  {
+   "id": "2026-12-06-s4",
+   "headline": "Isack Hadjar Secures Maiden Career F1 Pole Position at Abu Dhabi",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "Red Bull Racing driver Isack Hadjar clinched pole position during qualifying at the 2026 Abu Dhabi Grand Prix.",
+    "This achievement marks the first Formula One career pole position for the young French-Algerian racer.",
+    "The qualifying session took place at the Yas Marina Circuit, the customary host of the season finale.",
+    "Hadjar's performance underlines the evolving generational transition occurring within top-tier international motorsport.",
+    "Pole position grants the driver the frontmost starting slot for the Grand Prix main race."
+   ],
+   "why_it_matters": "Major global sports milestones and prestigious motorsport tournaments regularly appear under the dynamic sports general knowledge segment of competitive law entrance exams.",
+   "static_link": "Formula One is governed globally by the Fédération Internationale de l'Automobile (FIA), founded in 1904 with its headquarters in Paris, France.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Reko Diq mine in Pakistan holds one of the largest undeveloped copper-gold porphyry deposits globally.",
+   "type": "Static",
+   "topic": "Geography & Mining",
+   "verify": false
+  },
+  {
+   "fact": "Nauru is the world's smallest independent republic and third-smallest state by area after Vatican City and Monaco.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Fiji declared a public health emergency over a surge in human immunodeficiency virus (HIV) cases in 2026.",
+   "type": "Dynamic",
+   "topic": "Global Health",
+   "verify": false
+  },
+  {
+   "fact": "The African Commission on Human and Peoples' Rights is permanently headquartered in Banjul, The Gambia.",
+   "type": "Static",
+   "topic": "International Bodies",
+   "verify": false
+  },
+  {
+   "fact": "Adama Barrow first assumed the presidency of The Gambia in January 2017 after defeating Yahya Jammeh.",
+   "type": "Static",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "The International Centre for Settlement of Investment Disputes (ICSID) is an organ of the World Bank Group established in 1966.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Red Bull driver Isack Hadjar claimed his maiden Formula One career pole position at the Abu Dhabi Grand Prix.",
+   "type": "Dynamic",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "The Yas Marina Circuit in Abu Dhabi, United Arab Emirates, has hosted Formula One races continuously since 2009.",
+   "type": "Static",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "Article 21 of the Indian Constitution encompasses the right to health and medical care as recognized by the Supreme Court.",
+   "type": "Static",
+   "topic": "Indian Constitution",
+   "verify": false
+  },
+  {
+   "fact": "ECOWAS was established via the Treaty of Lagos signed on 28 May 1975 to promote economic integration across West Africa.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-06-l1",
+   "question": "Was the action of the border authorities in denying David entry legally justifiable under the stated principle?",
+   "options": [
+    "No, because international travelers possess an absolute right to cross borders regardless of municipal health orders.",
+    "Yes, because Country N exercised its lawful authority under valid statutory regulation to protect public health by screening non-citizens.",
+    "No, because targeting travellers specifically arriving from Country F violates procedural fairness and creates arbitrary discrimination.",
+    "Yes, but only if Country N can show that David was personally carrying active pathogens at the border terminal."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle, Country N possesses inherent sovereign authority to place reasonable restrictions on non-citizens for public health reasons, provided it is authorized by law and not arbitrary. David is a non-citizen arriving without the mandated test who refused screening under a statutory regulation designed to curb an overseas outbreak, so the authorities acted within their legal powers.",
+   "title": "State Sovereignty and Public Health Restrictions",
+   "area": "Constitutional & Administrative Law",
+   "principle": "A sovereign state has the inherent legal authority to impose reasonable restrictions on the entry of non-citizens into its territory to safeguard public health, provided that such restrictions are authorized by a valid domestic law and are not applied arbitrarily.",
+   "facts": "In response to an overseas disease outbreak, the government of Country N enacts a statutory regulation requiring foreign visitors from Country F to show a recent negative pathogen test or undergo immediate medical screening upon arrival. David, a tourist from Country F, arrives without a test and refuses screening, arguing that the restriction violates his absolute international freedom of movement and discriminates against citizens of Country F. The border authorities deny him entry.",
+   "context": "Reflects Nauru's border health measures requiring compulsory HIV screening for travellers arriving from Fiji due to an active health emergency.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  },
+  {
+   "id": "2026-12-06-l2",
+   "question": "Is Mining Corp liable in tort to Liam for the injuries sustained during the militant assault?",
+   "options": [
+    "Yes, because commercial mining corporations bear strict and absolute liability for any harm occurring within their concessions.",
+    "Yes, because operating in an unstable area inherently requires preventing all possible violent breaches by armed groups.",
+    "No, because an occupier is not liable for sudden criminal assaults by third parties absent specific prior warning of an imminent attack.",
+    "No, because employees and contractors assume all risks of armed conflict whenever they work abroad."
+   ],
+   "answer": "C",
+   "explanation": "The principle specifies that an occupier is not liable for injuries caused solely by sudden, violent criminal acts of independent third parties unless there was prior specific warning of an imminent assault that was ignored. Mining Corp took standard reasonable precautions and had no specific warning of the sudden armed militia assault, precluding liability.",
+   "title": "Occupier's Duty of Care and Third-Party Criminal Acts",
+   "area": "Law of Torts",
+   "principle": "An occupier of commercial premises owes a duty of care to take reasonable precautions against foreseeable risks of harm to lawful entrants. However, an occupier is not liable for injuries caused solely by the sudden, violent criminal acts of independent third parties unless the occupier had prior specific warning of an imminent assault and failed to act.",
+   "facts": "Mining Corp operates an extraction facility located in an unstable region. It maintains licensed armed guards and perimeter fencing in line with regional regulatory norms. Suddenly, an insurgent militia launched an unprecedented, heavily armed attack on the compound without warning, taking hostages and injuring an engineer, Liam. Liam sues Mining Corp in tort for negligence, claiming the company breached its duty to ensure an absolutely secure environment.",
+   "context": "Inspired by the militant attack on the Reko Diq mine in Balochistan, Pakistan, raising questions of employer and occupier security obligations in hostile regions.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_5"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Public Health Sovereignty Versus Bodily Autonomy",
+  "passage": [
+   "The Republic of Nauru's recent decision to impose mandatory HIV screening on all travellers arriving from Fiji has reignited an enduring dilemma at the intersection of international human rights and epidemiological governance. Triggered by Fiji's declaration of a public health emergency over a spike in infections, Nauru now demands that inbound passengers furnish certified test results or submit to mandatory testing within forty-eight hours of entry. While the move is defended as an indispensable safeguard for a remote island nation possessing limited medical infrastructure, it fundamentally collides with decades of global health jurisprudence that discourages punitive border controls for non-airborne pathogens.",
+   "From a state-centric viewpoint, smaller sovereign entities face acute vulnerabilities during disease outbreaks. Microstates often lack the tertiary healthcare capacities, specialised pharmaceuticals, and fiscal resilience required to manage sustained epidemics. In such precarious environments, strict prophylactic border containment appears to be a legitimate exercise of state sovereignty aimed at insulating local populations from external burdens. Proponents argue that state responsibility under international law prioritises the collective right to health of its citizenry, justifying precautionary measures even when they inconvenience international commuters.",
+   "However, this policy undermines established international medical consensus. Public health agencies, including UNAIDS and the World Health Organization, have consistently established that compulsory HIV travel restrictions lack scientific justification. Unlike airborne respiratory pathogens that present immediate contagion risks, HIV transmission necessitates specific, intimate modes of contact that are entirely preventable through public awareness, prophylaxis, and harm-reduction strategies. Imposing mandatory screening resurrects retrograde stigmas, driving vulnerable populations underground and actively discouraging voluntary diagnosis.",
+   "From a legal standpoint, mandatory medical procedures imposed arbitrarily upon specific nationalities raise profound questions regarding proportionality, non-discrimination, and the fundamental right to bodily integrity. International covenants obligate states to adopt the least restrictive alternatives available when curtailing civil liberties for health emergencies. Rather than erecting discriminatory medical checkpoints that erode privacy, nations should invest in bilateral cooperative care frameworks and community education, ensuring that border security does not eclipse fundamental human dignity."
+  ],
+  "central_argument": "Mandatory HIV border screening by small island states is counterproductive, legally disproportionate, and undermines human dignity despite sovereign health concerns.",
+  "arguments_for": [
+   "Microstates have fragile medical infrastructure and must take strict prophylactic actions to prevent overburdening local healthcare systems.",
+   "State sovereignty gives governments the duty to protect the collective health of their resident populations above foreign travel convenience.",
+   "Precautionary screening allows immediate monitoring and containment before an epidemic can take root in vulnerable isolated communities."
+  ],
+  "counterpoints": [
+   "HIV is not transmitted casually or via the air, making travel-based quarantine and screening scientifically redundant and medically unsound.",
+   "Mandatory border testing perpetuates social stigma, discourages voluntary testing, and violates bodily autonomy and privacy.",
+   "International human rights conventions mandate that public health interventions adhere strictly to proportionality and non-discrimination."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Epidemiological governance - The regulation and control of populations based on disease patterns and public health monitoring.",
+   "Prophylactic - Intended to prevent disease or health complications before they occur.",
+   "Bodily integrity - The inviolability of the physical body, emphasising personal autonomy and freedom from non-consensual medical intrusion.",
+   "Harm-reduction - Public health policies designed to lessen negative social and physical consequences without necessarily eliminating the underlying behaviour.",
+   "Proportionality - A legal principle requiring that restrictive government actions be suitable, necessary, and balanced against rights infringements."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-06-r1",
+    "question": "Which of the following best captures the central thesis of the author?",
+    "options": [
+     "Microstates must be granted unconditional exemptions from international health conventions during national emergencies.",
+     "Mandatory HIV travel screenings are medically unjustifiable and disproportionately infringe upon fundamental rights.",
+     "Fiji's domestic health policy is directly responsible for the diplomatic crisis emerging across the Pacific.",
+     "Border containment is the single most effective epidemiological instrument against non-airborne pathogens."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that mandatory HIV screening violates international medical consensus, human rights, and proportionality despite sovereignty concerns."
+   },
+   {
+    "id": "2026-12-06-r2",
+    "question": "Based on the passage, why do global health agencies oppose compulsory travel restrictions for HIV?",
+    "options": [
+     "HIV spreads exclusively via contaminated water supplies that cannot be monitored at international border crossings.",
+     "Global health bodies consider border testing far too expensive for low-income nations to maintain sustainably.",
+     "HIV is not an airborne infection and cannot be casually transmitted, rendering border restrictions medically illogical.",
+     "Travel restrictions have already proved completely ineffective in stopping respiratory virus transmissions."
+    ],
+    "answer": "C",
+    "explanation": "The third paragraph notes that unlike airborne pathogens, HIV transmission requires specific intimate contact and is not spread through casual contact during travel."
+   },
+   {
+    "id": "2026-12-06-r3",
+    "question": "What primary rationale is offered to justify Nauru's border screening policy?",
+    "options": [
+     "The complete absence of diagnostic laboratories within Fiji's healthcare system.",
+     "The acute structural vulnerability and constrained healthcare architecture of a remote island nation.",
+     "A bilateral treaty explicitly mandating reciprocal quarantine protocols between Pacific states.",
+     "The economic mandate to collect administrative fees from foreign travellers entering the territory."
+    ],
+    "answer": "B",
+    "explanation": "The second paragraph explains that microstates possess limited tertiary healthcare capacity and fiscal resilience, prompting strict prophylactic border containment."
+   },
+   {
+    "id": "2026-12-06-r4",
+    "question": "As used in the text, what does the word 'retrograde' most nearly mean?",
+    "options": [
+     "Scientifically advanced and forward-thinking",
+     "Reverting to an earlier, less enlightened state",
+     "Completely neutral and devoid of bias",
+     "Financially crippling and difficult to manage"
+    ],
+    "answer": "B",
+    "explanation": "'Retrograde' refers to moving backward or reviving obsolete, regressive prejudices and stigmas from earlier times."
+   },
+   {
+    "id": "2026-12-06-r5",
+    "question": "Which underlying assumption is necessary for the author's critique of Nauru's policy to hold true?",
+    "options": [
+     "State sovereignty is entirely subordinate to economic trade interests during pandemics.",
+     "Public health measures must be scientifically substantiated and minimally restrictive of fundamental rights.",
+     "Fiji's declared public health emergency was exaggerated and lacked statistical validity.",
+     "All international travel restrictions are illegitimate regardless of the type of disease."
+    ],
+    "answer": "B",
+    "explanation": "The author's argument relies on the principle that state measures must be scientifically sound, proportional, and respectful of human rights."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Prophylactic",
+   "meaning": "Intended to prevent disease or protect against an anticipated risk.",
+   "pos": "Adjective",
+   "sentence": "Authorities defended the border testing as a prophylactic measure against a wider outbreak.",
+   "synonyms": "Preventative, precautionary, protective",
+   "antonyms": "Therapeutic, curative, harmful"
+  },
+  {
+   "word": "Epidemiological",
+   "meaning": "Relating to the branch of medicine dealing with the incidence, distribution, and control of diseases.",
+   "pos": "Adjective",
+   "sentence": "The epidemiological data revealed a sharp rise in regional infections over the previous quarter.",
+   "synonyms": "Public-health, disease-tracking, pathological",
+   "antonyms": "Non-medical, unscientific"
+  },
+  {
+   "word": "Retrograde",
+   "meaning": "Moving backward; reverting to an inferior, outdated, or less developed condition.",
+   "pos": "Adjective",
+   "sentence": "Human rights advocates criticised the mandatory testing as a retrograde step reviving past stigmas.",
+   "synonyms": "Regressive, backward, degenerate",
+   "antonyms": "Progressive, enlightened, forward-looking"
+  },
+  {
+   "word": "Insulate",
+   "meaning": "To protect or isolate something from unpleasant influences or risks.",
+   "pos": "Verb",
+   "sentence": "The microstate sought to insulate its vulnerable community from external health burdens.",
+   "synonyms": "Shield, isolate, sequester",
+   "antonyms": "Expose, uncover, imperil"
+  },
+  {
+   "word": "Proportionality",
+   "meaning": "The quality of being appropriate in size or degree relative to something else; a legal balance test.",
+   "pos": "Noun",
+   "sentence": "The court examined whether the travel restrictions satisfied the constitutional doctrine of proportionality.",
+   "synonyms": "Commensurateness, balance, symmetry",
+   "antonyms": "Disproportion, asymmetry, excessiveness"
+  },
+  {
+   "word": "Inviolability",
+   "meaning": "The state of being secure from violation, assault, or infringement.",
+   "pos": "Noun",
+   "sentence": "The constitutional doctrine guarantees the inviolability of human bodily integrity.",
+   "synonyms": "Sanctity, sacredness, immunity",
+   "antonyms": "Vulnerability, fragility, profanity"
+  },
+  {
+   "word": "Curtail",
+   "meaning": "To reduce in extent or quantity; impose a restriction on.",
+   "pos": "Verb",
+   "sentence": "States may not casually curtail personal movement without presenting compelling empirical evidence.",
+   "synonyms": "Restrict, truncate, abridge",
+   "antonyms": "Expand, extend, augment"
+  },
+  {
+   "word": "Precarious",
+   "meaning": "Not securely held or in position; dangerously likely to fall, collapse, or fail.",
+   "pos": "Adjective",
+   "sentence": "Remote clinics operate in a precarious financial state with minimal emergency medication.",
+   "synonyms": "Insecure, uncertain, perilous",
+   "antonyms": "Stable, secure, robust"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-06-q1",
+   "question": "Which Pacific island nation recently mandated compulsory HIV screening for travellers originating from Fiji?",
+   "options": [
+    "Vanuatu",
+    "Nauru",
+    "Tuvalu",
+    "Samoa"
+   ],
+   "answer": "B",
+   "explanation": "Nauru introduced mandatory HIV testing for travellers arriving from Fiji following Fiji's declared public health emergency.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-06-q2",
+   "question": "The Reko Diq copper-gold mining project, which witnessed an insurgent attack recently, is located in which province?",
+   "options": [
+    "Khyber Pakhtunkhwa",
+    "Sindh",
+    "Punjab",
+    "Balochistan"
+   ],
+   "answer": "D",
+   "explanation": "The Reko Diq mine is situated in the Chagai district of Balochistan, Pakistan, an area frequently hit by insurgent attacks.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-06-q3",
+   "question": "In the 2026 Gambian presidential election, who was the incumbent leader defending his presidency?",
+   "options": [
+    "Adama Barrow",
+    "Ousainou Darboe",
+    "Talib Ahmed Bensouda",
+    "Yahya Jammeh"
+   ],
+   "answer": "A",
+   "explanation": "Adama Barrow, leader of the National People's Party, contested the 2026 Gambian presidential election as the incumbent.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-06-q4",
+   "question": "Driver Isack Hadjar secured his maiden career Formula One pole position at which Grand Prix in 2026?",
+   "options": [
+    "Bahrain Grand Prix",
+    "Monaco Grand Prix",
+    "Abu Dhabi Grand Prix",
+    "Singapore Grand Prix"
+   ],
+   "answer": "C",
+   "explanation": "Red Bull Racing's Isack Hadjar captured his first career Formula One pole position at the 2026 Abu Dhabi Grand Prix.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-06-q5",
+   "question": "Under the Indian Constitution, which Article explicitly guarantees the Right to Life and Personal Liberty?",
+   "options": [
+    "Article 21",
+    "Article 14",
+    "Article 19",
+    "Article 25"
+   ],
+   "answer": "A",
+   "explanation": "Article 21 guarantees that no person shall be deprived of their life or personal liberty except by procedure established by law.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-06-q6",
+   "question": "What is the capital city of the West African nation of The Gambia?",
+   "options": [
+    "Dakar",
+    "Freetown",
+    "Banjul",
+    "Monrovia"
+   ],
+   "answer": "C",
+   "explanation": "Banjul is the capital city of The Gambia, surrounded by Senegal on all its landward borders.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-06-q7",
+   "question": "Legal Principle: State actions curbing fundamental freedoms must satisfy the proportionality test: having a legitimate aim, rational nexus, necessity, and balancing.",
+   "options": [
+    "Valid, because national security automatically suspends proportionality tests.",
+    "Invalid, as it uses an excessively intrusive means when less restrictive tests exist.",
+    "Valid, as long as travellers are given free meals during confinement.",
+    "Invalid, only if the state treasury incurs a measurable financial loss."
+   ],
+   "answer": "B",
+   "explanation": "Mandatory physical confinement for a non-airborne disease fails the necessity and least-intrusive alternative requirements of proportionality.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-06-q8",
+   "question": "Legal Principle: Volenti non fit injuria dictates that no actionable wrong is committed against someone who willingly consents to an exposed hazard.",
+   "options": [
+    "Worker recovers damages because industrial mines carry inherent risk.",
+    "Mine operator is strictly liable because mining employs heavy machines.",
+    "Worker cannot claim damages because employment forms waive all civil laws.",
+    "Mine operator is liable as working in a mine does not imply consent to armed attacks."
+   ],
+   "answer": "D",
+   "explanation": "Consenting to mining employment hazards does not constitute voluntary assumption of risk regarding unlawful insurgent gun violence.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-06-q9",
+   "question": "Select the option most nearly opposite in meaning to the word 'PROPHYLACTIC'.",
+   "options": [
+    "Harmful",
+    "Preventative",
+    "Anticipatory",
+    "Cautionary"
+   ],
+   "answer": "A",
+   "explanation": "'Prophylactic' implies protective and disease-preventing measures; 'harmful' or 'destructive' represents an antonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-06-q10",
+   "question": "Choose the most accurate synonym for the word 'PRECIOUS' as opposed to 'PRECARIOUS' which appeared in discourse.",
+   "options": [
+    "Uncertain",
+    "Cherished",
+    "Hazardous",
+    "Unstable"
+   ],
+   "answer": "B",
+   "explanation": "'Precious' means of great value or highly cherished, whereas 'precarious' means dangerously insecure or unstable.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Overcome the bitterness: on the Delimitation Bill, the Congress and allies",
+   "url": "https://www.thehindu.com/opinion/editorial/overcome-the-bitterness-on-the-delimitation-bill-the-congress-and-allies/article71777336.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Formidable summer: on India and El Niño impact",
+   "url": "https://www.thehindu.com/opinion/editorial/formidable-summer-on-india-and-el-nino-impact/article71777963.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "64 rescued from bonded labour like condition in Bengal over past six months",
+   "url": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Activists urge CM to opt for mechanical elephants in temples",
+   "url": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Chennai Mayor launches projects for children",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+   "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+   "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "World Bank aims to match record $100 billion funding round for poorest nations",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's finance minister confident of meeting FY27 fiscal deficit target",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQkJMakpZR3JFZ19QeFhuYzZRUlAtcFlGMVVLZTB3X25VUk5jREFDemxZRElYVS1NclhTYmVUUEgxMktCYkRqTnFwN0k1YXRDTFk5M01aUjhJdFBvTk5TdlhXa3NjUXNqM0s1dTJzc08zMTZQeDNyWG9Ud3N3d3hpQjdZY3FqQ1Rtb3dQVUhHMzhYWGpmanFnLUtVTEtGVHM1dVNZekR5RGdlZVBlNVVlTFpvZTkxRkk?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Incumbent Barrow seeks third term as Gambia votes for president",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWUdKTWQ2T2oydG5HS3d2TmRuU0RDcGZ3Ri1YZS1SZ2swU0oyR0xaWnQ2YXBhREdnZXEyZUlwYk5zRmJ5bjI0Q3pqcWNzd1ZudGZScXB5dFg4UHUwakp5QlFlS1AyemlMYjlpU2Y1SkZkOWNLZ0tHeEozTHhtVTA2eXFVWllmNGFsdE9FLTVTVjNtTTBFZlFpVnJ2Z19ocEx0MGIwWHR4aHo?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Balochistan Liberation Front gunmen open fire and take hostages at the Rikodiq Mine in Balochistan, Pakistan, killing eight people, including three foreigners, and wounding 14 more. All attackers are killed in the ensuing shootout with the army.",
+  "Nauru introduces compulsory HIV screening for travellers from Fiji following Fiji's declaration of a public health emergency over rising HIV infections. Travellers must provide test results no older than three months or undergo testing within 48 hours of arrival.",
+  "Gambians vote to elect a president amid high unemployment and a cost-of-living crisis. Incumbent president and National People's Party leader Adama Barrow faces challenges from both United Democratic Party leader Ousainou Darboe and UNITE leader Talib Ahmed Bensouda.",
+  "In Formula One racing, Red Bull Racing driver Isack Hadjar wins pole position at the 2026 Abu Dhabi Grand Prix, the first of his career."
+ ]
+}
