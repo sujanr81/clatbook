@@ -1,0 +1,638 @@
+{
+ "version": 1,
+ "date": "2026-12-08",
+ "summary": "Today's updates span crucial global events. Regional tensions escalated as Pakistan launched airstrikes in Afghanistan's Nimruz Province. In public health, Nigeria was declared Ebola-free following successful patient evacuation. In legal news, the federal death penalty trial for the 2022 Buffalo shooting commenced. Politically, Northern Cyprus held parliamentary elections where the Republican Turkish Party won 25 of 50 seats. In science, NASA unveiled the first images from the Nancy Grace Roman Space Telescope, advancing our quest to study dark energy.",
+ "motivation": "Believe in your preparation every single day. Study tip: Connect international disputes directly to United Nations Charter principles and sovereign rights.",
+ "stories": [
+  {
+   "id": "2026-12-08-s1",
+   "headline": "Pakistan Launches Airstrikes in Afghanistan",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Pakistan carried out airstrikes targeting a security outpost situated in Afghanistan's Nimruz Province.",
+    "The military action resulted in the death of at least three security personnel.",
+    "Four other individuals sustained injuries during the cross-border engagement.",
+    "This incident marks an escalation in ongoing bilateral tensions between the two neighbouring states.",
+    "Border clashes have increased frequency in recent years along the Durand Line."
+   ],
+   "why_it_matters": "Understanding regional geopolitics and cross-border conflicts is crucial for international relations questions in CLAT.",
+   "static_link": "The Durand Line serves as the international border between Pakistan and Afghanistan, established in 1893.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-s2",
+   "headline": "Nigeria Declared Free of Ebola",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Nigerian government officially declared the nation free from the Ebola virus.",
+    "The declaration followed the medical evacuation of the country's sole confirmed patient to Switzerland.",
+    "The evacuation took place in October, clearing the path for successful containment.",
+    "Public health authorities maintained rigorous surveillance to prevent local transmission.",
+    "Nigeria has previously demonstrated effective containment protocols during historical outbreaks."
+   ],
+   "why_it_matters": "Global health emergencies and international health regulations frequently feature in current affairs reading comprehensions.",
+   "static_link": "Ebola virus disease is a severe, often fatal illness in humans, first identified near the Ebola River in DRC.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-s3",
+   "headline": "Federal Death Penalty Trial for Buffalo Shooter",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Opening statements commenced in the high-profile federal death penalty trial.",
+    "The defendant, Payton Gendron, is facing prosecution for the 2022 Buffalo shooting incident.",
+    "The trial addresses serious federal hate crimes and murder charges.",
+    "Legal proceedings will examine the severity of punishment and constitutional safeguards.",
+    "The case has reignited intense debates surrounding gun control and racial violence in the US."
+   ],
+   "why_it_matters": "Comparative criminal law concepts, hate crime legislation, and capital punishment debates help sharpen legal reasoning skills.",
+   "static_link": "Capital punishment in the United States involves federal and state laws regarding the death penalty.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-s4",
+   "headline": "Northern Cypriot Parliamentary Election Results",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Election results from Northern Cyprus showed the Republican Turkish Party securing 25 seats.",
+    "The total assembly consists of 50 seats, leaving the winner short of an absolute majority by one seat.",
+    "The National Unity Party secured 18 seats and transitioned into the political opposition.",
+    "Voter turnout and coalition possibilities dominate the political discourse in the region.",
+    "Northern Cyprus remains a politically sensitive unrecognized state with unique governance structures."
+   ],
+   "why_it_matters": "Electoral systems and international recognition of disputed territories form important parts of global political awareness.",
+   "static_link": "Cyprus has been partitioned since 1974, with the northern part recognized only by Turkey.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-s5",
+   "headline": "NASA Releases Nancy Grace Roman Space Telescope Images",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "NASA publicly released the inaugural batch of science images captured by the telescope.",
+    "The Nancy Grace Roman Space Telescope is designed to study dark energy and exoplanets.",
+    "The observatory aims to solve mysteries regarding the expansion and acceleration of the universe.",
+    "Advanced wide-field infrared imaging capabilities enable comprehensive astronomical surveys.",
+    "The telescope honors Nancy Grace Roman, NASA's first Chief Astronomer known as the Mother of Hubble."
+   ],
+   "why_it_matters": "Major scientific milestones and space exploration achievements are frequent highlights in general knowledge tests.",
+   "static_link": "NASA was established in 1958 under the National Aeronautics and Space Act.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Durand Line demarcates the border between Afghanistan and Pakistan.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Pakistan recently launched airstrikes against an outpost in Nimruz Province, Afghanistan.",
+   "type": "Dynamic",
+   "topic": "International Relations",
+   "verify": false
+  },
+  {
+   "fact": "Nigeria declared itself Ebola-free after medical evacuation of its patient to Switzerland.",
+   "type": "Dynamic",
+   "topic": "Public Health",
+   "verify": false
+  },
+  {
+   "fact": "The Ebola virus is named after a river in the Democratic Republic of Congo.",
+   "type": "Static",
+   "topic": "Science",
+   "verify": false
+  },
+  {
+   "fact": "Federal death penalty trial for the 2022 Buffalo shooting began with opening statements for Payton Gendron.",
+   "type": "Dynamic",
+   "topic": "Law",
+   "verify": false
+  },
+  {
+   "fact": "Capital punishment in India is restricted to the rarest of rare cases as per Supreme Court precedent.",
+   "type": "Static",
+   "topic": "Indian Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "The Republican Turkish Party won 25 out of 50 seats in the Northern Cypriot parliamentary election.",
+   "type": "Dynamic",
+   "topic": "Politics",
+   "verify": false
+  },
+  {
+   "fact": "Cyprus is an island nation located in the Eastern Mediterranean Sea.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "NASA released the first science images captured by the Nancy Grace Roman Space Telescope.",
+   "type": "Dynamic",
+   "topic": "Sci-Tech",
+   "verify": false
+  },
+  {
+   "fact": "Nancy Grace Roman is widely known as the Mother of the Hubble Space Telescope.",
+   "type": "Static",
+   "topic": "Space Science",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-08-l1",
+   "question": "Is Country X's military action legally justifiable under standard international principles of sovereignty?",
+   "options": [
+    "Yes, because border outposts are always legitimate targets during peacetime.",
+    "No, because attacking sovereign territory without valid self-defense or UN sanction constitutes an unlawful use of force.",
+    "Yes, provided Country X issues a formal apology within twenty-four hours.",
+    "No, only if Country Y retaliates with equal missile strikes."
+   ],
+   "answer": "B",
+   "explanation": "State sovereignty prohibits entering another nation's territory with military force unless acting in lawful self-defense under Article 51 of the UN Charter or with Security Council authorization.",
+   "title": "Cross-Border Aggression and State Responsibility",
+   "area": "International Law",
+   "principle": "Under international law, a state launching military strikes within the sovereign territory of another state without authorization or self-defense justification commits an act of aggression, rendering it internationally responsible for wrongful acts.",
+   "facts": "Country X launches unsanctioned aerial bombing raids targeting a border outpost inside sovereign Country Y, resulting in casualties among Country Y's security forces. Country Y claims no prior provocation or active invasion from that outpost.",
+   "context": "Relates to Pakistan's airstrikes against a security outpost in Nimruz Province, Afghanistan.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-l2",
+   "question": "Can the presence of proven racial bias elevate a standard murder charge to a federal hate crime carrying severe penal consequences?",
+   "options": [
+    "No, motive is legally irrelevant in all criminal trials.",
+    "Yes, because statutory laws penalize crimes driven by racial hatred with enhanced federal charges.",
+    "No, unless the victims forgive the offender prior to the trial.",
+    "Yes, but only if the crime occurs outside city limits."
+   ],
+   "answer": "B",
+   "explanation": "While motive is generally not an absolute ingredient to prove the actus reus, special statutes specifically penalize offenses driven by discriminatory animus to deter bias-motivated violence.",
+   "title": "Criminal Intent and Hate Crime Prosecution",
+   "area": "Criminal Law",
+   "principle": "A person who commits a violent crime motivated by racial hatred or bias against a protected group can be prosecuted under specialized federal hate crime statutes, which carry enhanced penalties including capital punishment where applicable.",
+   "facts": "A gunman intentionally plans and executes a mass shooting targeting minority patrons at a grocery store, leaving written manifests detailing white supremacist motivations. He faces federal trial for hate-motivated mass murder.",
+   "context": "Relates to the federal death penalty trial in the 2022 Buffalo shooting case involving Payton Gendron.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  },
+  {
+   "id": "2026-12-08-l3",
+   "question": "Does Party A possess an absolute majority to form a government on its own based on the election results?",
+   "options": [
+    "Yes, because winning the highest number of seats automatically grants absolute majority powers.",
+    "No, because 25 out of 50 seats falls short of the strict majority threshold required for independent rule.",
+    "Yes, provided they dissolve the opposition party immediately.",
+    "No, unless they seize control of the electoral commission."
+   ],
+   "answer": "B",
+   "explanation": "An absolute majority in a 50-seat house requires at least 26 seats. Securing 25 seats means the party has a plurality but not a majority, necessitating alliances.",
+   "title": "Electoral Thresholds and Majority Governance",
+   "area": "Constitutional Governance",
+   "principle": "In parliamentary systems, a political party must secure an absolute majority of total seats in the legislature to form a single-party government independently; falling short requires coalition building.",
+   "facts": "In an election for a 50-seat legislative assembly, Party A wins 25 seats, missing the absolute majority mark by a single seat, while Party B secures 18 seats and sits in opposition.",
+   "context": "Relates to the Northern Cypriot parliamentary election where the Republican Turkish Party won 25 out of 50 seats.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Fragile Calculus of Cross-Border Strikes and Regional Stability",
+  "passage": [
+   "The recent military escalation between regional neighbors, as seen in the reported airstrikes in Nimruz Province, highlights the precarious nature of modern interstate borders and security cooperation. When sovereign states resort to kinetic actions across international boundaries under the pretext of counter-terrorism or border protection, they open a dangerous Pandora's box of retaliatory spirals. Modern international law, deeply rooted in the United Nations Charter, strictly prohibits the use of force against the territorial integrity of any state, except under specific circumstances like self-defense against an armed attack or explicit authorization by the Security Council. Yet, porous frontiers and non-state actors operating from safe havens often tempt governments to bypass multilateral diplomacy in favor of unilateral cross-border raids, creating profound legal and humanitarian crises.",
+   "From a strict realist perspective, national security often demands pre-emptive or punitive measures against hostile elements lurking just across an unpoliced border. Proponents of such hardline approaches argue that when a neighboring government proves either unwilling or unable to dismantle militant outposts, the aggrieved state acquires an inherent right to protect its own citizens through targeted strikes. In this view, traditional doctrines of territorial sovereignty must bend when confronted with transnational security threats that exploit the Westphalian map to evade justice. Waiting for diplomatic consensus while armed groups stage attacks is seen by defense strategists as an unacceptable dereliction of duty.",
+   "However, this pragmatic defense of cross-border operations fundamentally undermines the institutional framework designed to maintain global order. Critics and international legal scholars point out that unilateral military interventions invariably breach state sovereignty, aggravate civilian casualties, and radicalize local populations, thereby worsening the very security dilemma they seek to resolve. Furthermore, allowing states to unilaterally determine when the threshold of self-defense has been crossed creates a chaotic legal vacuum where might makes right. Diplomacy, intelligence sharing, and bilateral institutional mechanisms, however frustratingly slow, remain the only durable pathways to lasting peace in volatile regions.",
+   "Ultimately, the temptation of quick military fixes over painstaking diplomatic engagement is a siren song that policy makers must resist. Lasting security cannot be built upon the ashes of violated borders and regional instability. As historical precedents demonstrate, cross-border skirmishes frequently escalate into wider, uncontrollable conflagrations that devastate economies and cost countless innocent lives. Regional stability requires a renewed commitment to multilateral norms, mutual accountability, and respect for international boundaries, proving that true strength lies in restraint rather than retaliation."
+  ],
+  "central_argument": "Unilateral cross-border military strikes violate international law and exacerbate regional instability, making rigorous diplomatic engagement essential.",
+  "arguments_for": [
+   "1. National security necessitates pre-emptive strikes against hostile elements operating from safe havens across porous borders.",
+   "2. Aggrieved states possess an inherent right to self-defense when neighbors are unable or unwilling to curb militants.",
+   "3. Traditional territorial sovereignty must adapt to counter transnational non-state actors who exploit international borders."
+  ],
+  "counterpoints": [
+   "1. Unilateral cross-border military interventions breach foundational international laws regarding state sovereignty.",
+   "2. Such actions frequently cause civilian casualties and radicalize local populations, worsening the security dilemma.",
+   "3. Allowing unilateral determinations of self-defense creates a chaotic legal vacuum where might makes right."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Sovereignty - supreme authority of a state over its own territory and domestic affairs. Multilateralism - alliance of multiple countries pursuing common goals. Pretext - a purported reason given for an action that conceals the true purpose. Unilateral - action performed by one person or nation without agreement from others. Westphalian map - the modern system of sovereign nation-states established by the Peace of Westphalia."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-08-r1",
+    "question": "What is the central argument presented by the author regarding cross-border strikes?",
+    "options": [
+     "They are the most effective method to eliminate cross-border terrorism.",
+     "They violate international law and worsen instability, requiring diplomacy instead.",
+     "They should be formally authorized by the United Nations Security Council immediately.",
+     "They are legally justified under the traditional doctrine of preemptive self-defense."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that unilateral cross-border strikes breach sovereignty and worsen instability, advocating for diplomacy."
+   },
+   {
+    "id": "2026-12-08-r2",
+    "question": "Which of the following can be inferred from the passage about the realist perspective on security?",
+    "options": [
+     "Realists believe international law is always sufficient to stop cross-border threats.",
+     "Realists prioritize immediate national defense over rigid adherence to territorial sovereignty.",
+     "Realists reject any form of military intervention outside national borders.",
+     "Realists argue that economic sanctions are superior to military airstrikes."
+    ],
+    "answer": "B",
+    "explanation": "The text notes that realists argue sovereignty must bend when confronted with transnational threats."
+   },
+   {
+    "id": "2026-12-08-r3",
+    "question": "What is the primary tone of the passage?",
+    "options": [
+     "Jubilant and optimistic",
+     "Indifferent and objective",
+     "Critical and cautionary",
+     "Sarcastic and humorous"
+    ],
+    "answer": "C",
+    "explanation": "The author warns against the dangers of military escalation, adopting a critical and cautionary tone."
+   },
+   {
+    "id": "2026-12-08-r4",
+    "question": "As used in the passage, what does the word 'pretext' most nearly mean?",
+    "options": [
+     "A verified legal document",
+     "A false or feigned excuse",
+     "An official treaty",
+     "A defensive fortification"
+    ],
+    "answer": "B",
+    "explanation": "Pretext refers to an ostensible reason or excuse used to conceal true intentions or actions."
+   },
+   {
+    "id": "2026-12-08-r5",
+    "question": "Which assumption underlies the author's critique of unilateral military interventions?",
+    "options": [
+     "Bilateral institutional mechanisms are inherently flawless.",
+     "Military force never achieves any short-term tactical objectives.",
+     "Unchecked military actions by states lead to uncontrollable escalations.",
+     "Non-state actors have no capacity to launch attacks from safe havens."
+    ],
+    "answer": "C",
+    "explanation": "The author assumes that cross-border skirmishes frequently escalate into wider conflagrations."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Precarious",
+   "meaning": "Not securely held or in position; dangerously likely to collapse.",
+   "pos": "Adjective",
+   "sentence": "The security situation along the border remains precarious following recent airstrikes.",
+   "synonyms": "uncertain, insecure, perilous",
+   "antonyms": "secure, stable, safe"
+  },
+  {
+   "word": "Kinetic",
+   "meaning": "Relating to or resulting from motion; often used to describe active military force.",
+   "pos": "Adjective",
+   "sentence": "The government authorized kinetic military actions after diplomatic talks failed.",
+   "synonyms": "active, operational, forceful",
+   "antonyms": "passive, static, dormant"
+  },
+  {
+   "word": "Porous",
+   "meaning": "Having spaces or holes through which liquid or air may pass; easily penetrated.",
+   "pos": "Adjective",
+   "sentence": "Militants often exploit the porous frontiers between neighboring nations.",
+   "synonyms": "permeable, penetrable, leaky",
+   "antonyms": "impermeable, sealed, solid"
+  },
+  {
+   "word": "Dereliction",
+   "meaning": "The shameful failure to fulfill one's obligations.",
+   "pos": "Noun",
+   "sentence": "Ignoring cross-border threats would be viewed by defense strategists as a dereliction of duty.",
+   "synonyms": "abandonment, negligence, default",
+   "antonyms": "fulfillment, attention, duty"
+  },
+  {
+   "word": "Conflagration",
+   "meaning": "An extensive fire which destroys a great deal of land or property; a large conflict.",
+   "pos": "Noun",
+   "sentence": "Unchecked military skirmishes risk plunging the entire region into a devastating conflagration.",
+   "synonyms": "inferno, blaze, war",
+   "antonyms": "peace, harmony, tranquility"
+  },
+  {
+   "word": "Sovereignty",
+   "meaning": "The authority of a state to govern itself or another state.",
+   "pos": "Noun",
+   "sentence": "Cross-border airstrikes are often condemned as a direct violation of state sovereignty.",
+   "synonyms": "autonomy, supremacy, independence",
+   "antonyms": "subjugation, dependence, subordination"
+  },
+  {
+   "word": "Multilateral",
+   "meaning": "Agreed upon or participated in by three or more parties, especially governments.",
+   "pos": "Adjective",
+   "sentence": "Global stability relies on strengthening multilateral frameworks rather than unilateral raids.",
+   "synonyms": "collaborative, collective, joint",
+   "antonyms": "unilateral, bilateral, solo"
+  },
+  {
+   "word": "Retaliatory",
+   "meaning": "Characterized by a desire for revenge or counter-attack.",
+   "pos": "Adjective",
+   "sentence": "The exchange of retaliatory strikes threatens to destabilize the entire sub-continent.",
+   "synonyms": "vengeful, reprisal, counter-punching",
+   "antonyms": "forgiving, reconciliatory, peaceful"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-08-q1",
+   "question": "Which country's government recently declared the nation Ebola-free after its sole confirmed patient was evacuated?",
+   "options": [
+    "Ghana",
+    "Nigeria",
+    "Kenya",
+    "Uganda"
+   ],
+   "answer": "B",
+   "explanation": "Nigeria declared itself Ebola-free after its only confirmed patient was medically evacuated to Switzerland.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-08-q2",
+   "question": "The Nancy Grace Roman Space Telescope, which recently released its first science images, was launched by which agency?",
+   "options": [
+    "ISRO",
+    "ESA",
+    "NASA",
+    "JAXA"
+   ],
+   "answer": "C",
+   "explanation": "NASA released the first science images captured by the Nancy Grace Roman Space Telescope.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-08-q3",
+   "question": "In the 2026 Northern Cypriot parliamentary election, which party won the highest number of seats (25 out of 50)?",
+   "options": [
+    "National Unity Party",
+    "Republican Turkish Party",
+    "Democratic Party",
+    "Freedom and Reform Party"
+   ],
+   "answer": "B",
+   "explanation": "The Republican Turkish Party won 25 out of 50 seats in the Northern Cypriot parliamentary election.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-08-q4",
+   "question": "Pakistan launched airstrikes against a security outpost in which province of Afghanistan, leading to casualties?",
+   "options": [
+    "Kandahar Province",
+    "Nimruz Province",
+    "Helmand Province",
+    "Herat Province"
+   ],
+   "answer": "B",
+   "explanation": "Pakistan launched airstrikes against a security outpost in Nimruz Province, Afghanistan.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-08-q5",
+   "question": "Under the Indian Constitution, which Article guarantees the protection of life and personal liberty?",
+   "options": [
+    "Article 14",
+    "Article 19",
+    "Article 21",
+    "Article 32"
+   ],
+   "answer": "C",
+   "explanation": "Article 21 of the Constitution of India guarantees protection of life and personal liberty.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-08-q6",
+   "question": "What does the Latin legal maxim 'Audi alteram partem' mean?",
+   "options": [
+    "Let the buyer beware",
+    "No person shall be judged unheard",
+    "To the same effect",
+    "An error of the court shall do no harm"
+   ],
+   "answer": "B",
+   "explanation": "Audi alteram partem translates to 'hear the other side', ensuring the right to a fair hearing.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-08-q7",
+   "question": "Principle: A person is not liable for damage caused by an unavoidable accident where no negligence exists. Fact: X drives carefully, but a child suddenly runs into his car.",
+   "options": [
+    "X is liable because he caused physical injury.",
+    "X is not liable as it was an unavoidable accident without negligence.",
+    "X is liable because driving cars is inherently dangerous.",
+    "X is liable unless he pays immediate compensation."
+   ],
+   "answer": "B",
+   "explanation": "Since X drove carefully and the accident was unavoidable without negligence, X incurs no liability.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-08-q8",
+   "question": "Principle: State interference with fundamental rights must be proportional and pursue a legitimate aim. Fact: A city bans all public assemblies indefinitely to stop minor traffic jams.",
+   "options": [
+    "The ban is valid because traffic management is a legitimate state aim.",
+    "The ban is invalid as total prohibition for traffic jams lacks proportionality.",
+    "The ban is valid since city authorities have absolute administrative powers.",
+    "The ban is invalid only if approved by the Supreme Court."
+   ],
+   "answer": "B",
+   "explanation": "A complete ban on assemblies for minor traffic issues fails the test of proportionality.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-08-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to the word 'Porous' as used in international contexts.",
+   "options": [
+    "Permeable",
+    "Sealed",
+    "Fragile",
+    "Leaky"
+   ],
+   "answer": "B",
+   "explanation": "Porous means easily penetrated or permeable; sealed is its exact opposite.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-08-q10",
+   "question": "Identify the meaning of the word 'Dereliction' in standard legal and political vocabulary.",
+   "options": [
+    "Diligent execution of official duties",
+    "Shameful failure to fulfill obligations",
+    "Rapid economic transformation",
+    "Formal diplomatic recognition"
+   ],
+   "answer": "B",
+   "explanation": "Dereliction refers to the shameful or negligent failure to fulfill one's duties or obligations.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "New openings: on the Ladakh vote",
+   "url": "https://www.thehindu.com/opinion/editorial/new-openings-on-the-ladakh-vote/article71787491.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Avoidable tragedy: on Odisha’s hooch tragedy",
+   "url": "https://www.thehindu.com/opinion/editorial/avoidable-tragedy-on-odishas-hooch-tragedy/article71787420.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty",
+   "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Triple threat: On growth and a trifecta of challenges",
+   "url": "https://www.thehindu.com/opinion/editorial/triple-threat-on-growth-and-a-trifecta-of-challenges/article71783810.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Speculation of NCP(SP) joining Maharashtra government gains momentum",
+   "url": "https://www.thehindu.com/news/national/maharashtra/speculation-of-ncp-sp-joining-maharashtra-government-gain-momentum/article71788592.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "India-Canada trade deal uncertain days ahead of Modi visit, but signing ‘99%’ likely",
+   "url": "https://www.thehindu.com/news/national/india-canada-trade-deal-uncertain-days-ahead-of-modi-visit-but-signing-99-likely/article71790063.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Most of Karnataka Assembly session gets washed out amid furore over alleged sexual harassment case involving BJP MLA",
+   "url": "https://www.thehindu.com/news/national/karnataka/morning-session-of-karnataka-assembly-washed-out-amid-furore-over-alleged-sexual-harassment-case-involving-bjp-mla/article71786783.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "56-year-old man killed in wild elephant attack at Valparai along Keralam-Tamil Nadu border",
+   "url": "https://www.thehindu.com/news/national/kerala/56-year-old-man-killed-in-wild-elephant-attack-at-valparai-along-keralam-tamil-nadu-border/article71790101.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+   "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+   "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Brazilian scientists discover world’s largest tropical marine forest",
+   "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UK to enforce under-16 social media ban from May 2027",
+   "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Australian police arrest citizen accused of spying for China",
+   "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "The Nigerian girls filming their way back to school",
+   "url": "https://www.aljazeera.com/news/2026/12/8/the-nigerian-girls-filming-their-way-back-to-school?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Centum Electronics forms defence JV with Israel's Rafael",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3l0YXBwc3pHY28xTllDLTFKYlF1UmxETjcydWxud1l0MEh4UU9ac1p4eURxalFUMXBvTmxPTnZVSm92S1I3cTVEdjJOVl9pVlhCaVQ4clpYbjZ1cEUwLTUzcmd0SjR3WFdaZUpQOWNkeXplRnd6UGF4OVd4ZVQ2OVhLa2RiajRRV242OFJRUV94TXhjT0hGOExFSXFBUUFNLWlPS2l5OWE0TklydU9Z?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India PM Modi to visit Czech Republic, Canada, US, Belgium from December 10-17",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYzl5Y3hjeFNZcTNTeUNlMUlxM0JQQi03YVl2bDFTblB2VmxieFB4cHZjUVFvZHNKekNyTDhkdHdUQzliaWZpRXlBRDM1VDdXUzFTSHYyN3hIRE9lZUFfVkhwd1F0U2xyUTVTMEM4bll3anVhdHcwNHBRQm1fU1VxcmtEakpsZXNVVzRLdmlkM1Y1MUZKbm9BYzlwZ2Y0TzZyanlJT2Z0aVh5Z3ExSE0tb3ZGSkV6dw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Tata Sons IPO may include stake sales by group firms, Bloomberg News reports",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGVpd083VlUzTFFqRW4yVF9FSlc1ekVzZS1MSWc2WlJEOGtiWUpwQlFLR01fZEZBUEpxSnNSb3Bzb2tvMjkzbTZEc0FDNldOd2dLa1ItQksyRXFha196MjQwY0pEWXdXdFBSeHNRWUdQYXV3V2s5YlVHRGRVSGp5SnV5bHc1SUVIXzR3UlFSMkRIdjA2R2lfSUR4aHNrQml3Ym8xcGEzWmVNQnQydlZVcGFDcDVJMDM4WGFMZEg2T3M?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's SpiceJet auditor quits, citing persistent lack of information",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNek9WOVA2bDg4SXVsLTNJYi16bGU1R3BRN0oydnlhaTVJZTJ0VFcxclRyQk8xazFCSHl0VjhUMmthak9rcG1FeVJMTmRLeUtqVzBSbGhEWmw3MVdxZTh5OXhrc0FldGhreXpqeTBjUUx6TXdUMnBQUlJLd1dSSk5GV3dmMFhrc2lDb0tCeDFlX3d4VVlCMkRyTWNOUHJWZW1nVjdzcmdfSDJTUVhaa3c?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Air India names Balagopal Kunduvara next group CFO, memo shows",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRC1WY05QUXk4Q3NFQ0tBbEdpSW9UQUQyLVcwUHBlR2k5YTNnUTE4LW5sWld2Rm9yZVh2cnBkN0tXMkxHTVp3VjhENl9rYjFJenN5alFMbmRMV2VPR3lsZlhhSVE1bnU2dWV5bUZzdFdkYmRSMzloNC1UN2c2d20ycG5QbHNmdWlwLWVzSjB6cFdzLUFCWno5blhkMjhSNk5tWTREUHlfYlpDUDdZMHc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Consortium including Bharat Forge to develop India's fifth-generation fighter jets, government source says",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGwwUGxfVWlzeDExVTVQUThJR0N4emR5QnZVMWs1V2tlNlZEY3RDVzhuWkEwQUgtd2FyRW9hVDRSY2NPQTQ3MmhOaUlLX0lVbTBFWUhxV0hrNmVLTU1PVjdWSnVmb1NQeGhUOHRUN2ZpbWRjdDM4cG85NGdNNjliSGVDVDVGQTQ4VGptV1BPSWs4ZDM3VzdNQm5xdGhvQ1h3NFN0cG5IdGRYcVdmUTVhelJpLTVtbGRkSURHb3ZVak1QYVhY?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Pakistan launches airstrikes against a security outpost in Nimruz Province, Afghanistan, killing at least three security personnel and injuring four others.",
+  "The Nigerian government declares the country Ebola-free after its only confirmed patient was medically evacuated to Switzerland in October.",
+  "Opening statements begin in the federal death penalty trial of Payton Gendron.",
+  "Results from yesterday's election in Northern Cyprus indicate that the Republican Turkish Party won 25 out of 50 seats, falling one seat short of a majority. The National Unity Party goes into opposition with 18 seats.",
+  "NASA releases the first science images taken by the Nancy Grace Roman Space Telescope."
+ ]
+}
