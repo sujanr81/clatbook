@@ -1,0 +1,620 @@
+{
+ "version": 1,
+ "date": "2026-12-09",
+ "summary": "Today's global developments span intense geopolitical shifts, climatic extremes, and digital vulnerabilities. In Germany, the election of Ulrich Siegmund in Saxony-Anhalt marked the first far-right state leadership since World War II, signaling shifting European political currents. Meanwhile, Bangladesh witnessed sharp unrest in Jamalpur amid escalating clashes between political party cadres and police forces. In Iran, university students staged anti-government protests during a senior official's campus visit. On the environmental front, Tokyo logged its highest annual rainfall since 1875 under the influence of an emerging El Nino cycle. Lastly, Australia Post suffered a colossal cybersecurity failure exposing data of over five million individuals, underscoring critical data protection imperatives.",
+ "motivation": "Consistency transforms ordinary effort into extraordinary legal reasoning mastery. Dedicate 20 focused minutes today to revise landmark fundamental rights judgments and privacy jurisprudence.",
+ "stories": [
+  {
+   "id": "2026-12-09-s1",
+   "headline": "Fresh Political Clashes Erupt in Bangladesh's Jamalpur District",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Violent confrontations erupted in Jamalpur, Bangladesh, following tensions between major political factions.",
+    "Clashes reportedly began after Awami League members broadcast robbery warnings over loudspeakers to assemble crowds.",
+    "Law enforcement officials and Bangladesh Nationalist Party (BNP) supporters confronted protesting groups.",
+    "Police utilized tear gas, rubber bullets, and stun grenades to disperse crowds and restore order.",
+    "Political instability continues across Bangladesh following the dramatic fall of the Sheikh Hasina administration."
+   ],
+   "why_it_matters": "Understanding political instability in neighboring countries is critical for CLAT international relations, especially India-Bangladesh bilateral ties and regional security.",
+   "static_link": "India shares its longest international land border with Bangladesh, extending over 4,096 kilometers along five Indian states.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  },
+  {
+   "id": "2026-12-09-s2",
+   "headline": "Tokyo Records Historic Annual Rainfall Amid Ongoing El Nino Phenomenon",
+   "category": "Environment",
+   "region": "International",
+   "notes": [
+    "The Japan Meteorological Agency reported that central Tokyo has broken its all-time annual rainfall record.",
+    "This marks the highest annual precipitation for central Tokyo since official record-keeping commenced in 1875.",
+    "The new rainfall record surpassed the previous highest annual milestone set 88 years prior in 1938.",
+    "Meteorologists associate these extreme precipitation shifts with the broader 2026–2027 El Nino atmospheric pattern.",
+    "El Nino is characterized by abnormal sea surface warming in the central and east-central equatorial Pacific Ocean."
+   ],
+   "why_it_matters": "Climate patterns such as El Nino and La Nina frequently feature in CLAT geography, environmental law, and international climate pact discussions.",
+   "static_link": "El Nino Southern Oscillation (ENSO) significantly influences the Indian Summer Monsoon, typically suppressing precipitation across the subcontinent.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  },
+  {
+   "id": "2026-12-09-s3",
+   "headline": "Australia Post Hit by Massive Data Breach Affecting Over Five Million Users",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "Australia Post announced a major cybersecurity incident compromising personal records on a mass scale.",
+    "The cyberattack resulted in the unauthorized exposure of personal information belonging to five million customers.",
+    "Additionally, personal data of approximately 335,000 employees was compromised during the security breach.",
+    "The breach highlights escalating global concerns regarding vulnerabilities in critical national postal and logistical infrastructure.",
+    "Regulators and cybersecurity authorities have initiated audits into the entity's data privacy compliance and defensive safeguards."
+   ],
+   "why_it_matters": "Data protection frameworks, cyber jurisprudence, and digital privacy rights are central themes tested in CLAT's legal and GK sections.",
+   "static_link": "In India, personal data protection is governed by the Digital Personal Data Protection Act, 2023, under the purview of the Ministry of Electronics and Information Technology.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  },
+  {
+   "id": "2026-12-09-s4",
+   "headline": "Anti-Government Student Protests Break Out at Tehran's Amirkabir University",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Students staged an anti-government demonstration at the prestigious Amirkabir University of Technology in Tehran.",
+    "The protest erupted during a scheduled campus visit by Iranian government spokesperson Fatemeh Mohajerani.",
+    "The demonstration forms part of a wider, sustained wave of political agitation across academic institutions in Iran.",
+    "University campuses in Iran have historically served as epicenters for civic dissent and reformist student mobilizations.",
+    "State authorities have responded to campus demonstrations with strict disciplinary procedures and security deployments."
+   ],
+   "why_it_matters": "Questions on Middle Eastern geopolitics, human rights movements, and constitutional civil liberties regularly appear in CLAT current affairs.",
+   "static_link": "Iran has been an official full member of both the Shanghai Cooperation Organisation (SCO) and the BRICS grouping.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  },
+  {
+   "id": "2026-12-09-s5",
+   "headline": "Far-Right AfD Secures Historic State Leadership in Germany's Saxony-Anhalt",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Ulrich Siegmund of the Alternative for Germany (AfD) was elected as the Minister-President of Saxony-Anhalt.",
+    "Saxony-Anhalt is a federal state located in eastern Germany with its capital at Magdeburg.",
+    "This election marks the first time a far-right politician has taken leadership of a German federal state since 1945.",
+    "The development represents a major shift in German politics, breaking long-standing post-war political conventions.",
+    "Mainstream European political parties have expressed concern regarding the shifting electoral landscape in the European Union."
+   ],
+   "why_it_matters": "Comparative constitutional law and global political trends, particularly parliamentary systems and European politics, are crucial topics for CLAT aspirants.",
+   "static_link": "The Basic Law for the Federal Republic of Germany (Grundgesetz) established Germany as a democratic federal parliamentary republic in 1949.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The El Nino phenomenon is caused by the warming of surface waters in the eastern and central Pacific Ocean.",
+   "type": "Static",
+   "topic": "Environment",
+   "verify": false
+  },
+  {
+   "fact": "Tokyo recorded its highest annual rainfall in 2026 since modern meteorological record-keeping began in 1875.",
+   "type": "Dynamic",
+   "topic": "Environment",
+   "verify": false
+  },
+  {
+   "fact": "In K.S. Puttaswamy v. Union of India (2017), a nine-judge Supreme Court bench held that the Right to Privacy is a fundamental right under Article 21.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Australia Post experienced a major cyberattack compromising data of 5 million customers and 335,000 employees.",
+   "type": "Dynamic",
+   "topic": "Sci-Tech",
+   "verify": false
+  },
+  {
+   "fact": "India's landmark Digital Personal Data Protection Act was enacted by Parliament in the year 2023.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Ulrich Siegmund became the first far-right leader of a German state since the end of World War II in 1945.",
+   "type": "Dynamic",
+   "topic": "International",
+   "verify": false
+  },
+  {
+   "fact": "The German Federal Parliament is known as the Bundestag, while the state representation body is known as the Bundesrat.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Amirkabir University of Technology, situated in Tehran, was historically established as the Tehran Polytechnic.",
+   "type": "Static",
+   "topic": "International",
+   "verify": false
+  },
+  {
+   "fact": "Clashes between political groups occurred in Jamalpur, located in the Mymensingh Division of Bangladesh.",
+   "type": "Dynamic",
+   "topic": "International",
+   "verify": false
+  },
+  {
+   "fact": "Article 19(1)(b) of the Indian Constitution guarantees citizens the fundamental right to assemble peaceably and without arms.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-09-l1",
+   "question": "Is Zenith Parcels liable to the affected customers for negligence?",
+   "options": [
+    "No, because the unauthorized breach was executed by criminal third-party hackers, breaking the chain of causation.",
+    "Yes, because Zenith breached its duty of care by ignoring internal security advice and failing to maintain reasonable security safeguards.",
+    "No, because logistics firms cannot be held responsible for unexpected digital security vulnerabilities.",
+    "Yes, but only if the customers prove that they suffered direct financial theft from their bank accounts."
+   ],
+   "answer": "B",
+   "explanation": "Applying the stated principle, Zenith Parcels as a data fiduciary owed a duty of care to maintain reasonable security safeguards. By deliberately disabling multi-factor authentication contrary to cybersecurity advice, it failed to exercise reasonable care, directly enabling the leak. Hence, it is liable in negligence for distress and breach of privacy without requiring proof of direct financial fraud.",
+   "title": "Duty of Care and Data Fiduciary Liability",
+   "area": "Torts",
+   "principle": "A data fiduciary that collects and stores sensitive personal data of consumers owes a strict legal duty of care to implement reasonable security safeguards. If the fiduciary fails to take industry-standard measures to secure that data and an unauthorized leak occurs, it is liable in negligence for the resulting invasion of privacy and foreseeable distress.",
+   "facts": "Zenith Parcels, a major logistics provider, collected personal addresses, phone numbers, and banking details of four million customers. To cut expenses, Zenith disabled multi-factor authentication on its central servers against internal cybersecurity advisories. Hackers breached the database and dumped customer records online. A group of affected customers sued Zenith Parcels for negligence.",
+   "context": "Reflects the data breach incident involving Australia Post compromising millions of customer records.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  },
+  {
+   "id": "2026-12-09-l2",
+   "question": "Can Tariq be held liable for criminal incitement under the given principle?",
+   "options": [
+    "No, because citizens have a general right to alert neighbors using public announcement systems during perceived emergencies.",
+    "No, because Tariq did not physically participate in the vandalization of the rival political office.",
+    "Yes, because he intentionally broadcast a fabricated danger warning to provoke an angry crowd into committing violent acts.",
+    "Yes, but only if the individuals who actually carried out the vandalization are acquitted."
+   ],
+   "answer": "C",
+   "explanation": "The principle strictly criminalizes intentionally disseminating a fabricated alarm of danger with the intent to provoke an assembly into violence. Tariq knowingly spread a false claim about armed bandits to induce a mob to vandalize the office. Therefore, his actions squarely satisfy all elements of criminal incitement.",
+   "title": "Incitement to Violence and Unlawful Assembly",
+   "area": "Criminal Law",
+   "principle": "Whoever intentionally disseminates a false alarm or fabricated warning of imminent physical danger with the intent to provoke an angry assembly of people to commit violent acts is guilty of criminal incitement. An assembly formed as a direct result of such deliberate fabrication loses any legal protection of peaceful gathering.",
+   "facts": "During a contentious municipal dispute, Tariq used neighborhood public loudspeakers to falsely announce that an armed gang of bandits was attacking houses down the street. Knowing the announcement was untrue, Tariq intended to provoke local residents to take up sticks and attack a rival political office. An agitated mob gathered and vandalized the rival office.",
+   "context": "Inspired by events in Jamalpur, Bangladesh, where alerts broadcast over loudspeakers triggered political clashes.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_8"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Sovereign Shield Must Fall: Enforcing Strict Liability for Public Sector Cyber Breaches",
+  "passage": [
+   "According to recent reports, Australia Post announced that a severe cyberattack compromised the personal records of five million customers and over three hundred thousand employees. This catastrophic breach underscores a deeply troubling reality of the digital age: statutory corporations and public postal utilities, historically trusted as neutral custodians of physical correspondence, have become massive repositories of vulnerable digital metadata without commensurate security infrastructure. For years, state-backed entities have claimed that their essential public service mandate excuses them from the stringent, punitive data privacy obligations imposed on private multinational corporations. Such arguments must now be decisively rejected.",
+   "Proponents of administrative leniency frequently argue that public utilities operate under severe budget constraints, universal service obligations, and sprawling legacy IT systems. Unlike agile technology conglomerates, public delivery networks cannot simply terminate service to unprofitable or technically complex jurisdictions to streamline their security architecture. Subjecting these institutions to crippling statutory fines and class-action damages, advocates claim, ultimately harms the public exchequer and diverts taxpayer funds away from crucial infrastructure upgrades. From this perspective, state postal services should be nurtured through subsidized digital modernisation rather than penalized as negligent commercial actors.",
+   "However, this leniency creates an intolerable moral hazard. When a national postal service handles everything from identity verification and passport deliveries to banking logistics, it ceases to be merely a parcel carrier; it acts as a critical node in national security and citizen welfare. Everyday citizens and employees do not choose to entrust their sensitive identification records to such entities out of consumer preference; they do so out of civic necessity. To grant state utilities an operational pass when their cyber defenses fail is to treat citizen privacy as an expendable afterthought. If sovereign entities demand the digital submission of citizen data, they must bear strict liability when their custody is breached.",
+   "Furthermore, shielding public bodies from liability disincentivizes genuine technological reform. Systemic vulnerability persists precisely because executive boards at statutory bodies know that sovereign backing will absorb their reputational and financial fallout. Applying absolute liability and substantial per-record penalties is the only regulatory mechanism capable of forcing state monopolies to adopt end-to-end encryption, zero-trust network architectures, and rigorous third-party auditing. As public services inevitably transition into the digital realm, public trust cannot survive on goodwill alone; it demands statutory accountability, verifiable security protocols, and uncompromising legal remedies for victims of institutional negligence."
+  ],
+  "central_argument": "Public utilities handling mandatory citizen data must be subjected to strict data protection liability and punitive damages rather than shielded by sovereign immunity.",
+  "arguments_for": [
+   "1. Citizens provide sensitive data to public utilities out of civic compulsion, creating an imperative legal duty of care.",
+   "2. Shielding public bodies from punitive fines creates a moral hazard that perpetuates obsolete cybersecurity defenses.",
+   "3. Enforcing absolute liability is the only effective regulatory mechanism to compel institutional investment in zero-trust architectures."
+  ],
+  "counterpoints": [
+   "1. Public utilities operate under universal service mandates that make rapid technical overhaul across all regions financially onerous.",
+   "2. Imposing severe monetary penalties depletes public funds that would otherwise directly finance essential community infrastructure.",
+   "3. Punitive litigation against public utilities treats non-profit statutory entities as if they were commercial data brokers."
+  ],
+  "tone": "Assertive",
+  "key_terms": [
+   "Strict Liability - A legal doctrine holding an entity responsible for harm or damage regardless of fault or negligence.",
+   "Moral Hazard - A situation where insulation from risk encourages lack of care or reckless operational behavior.",
+   "Zero-Trust Architecture - A cybersecurity framework requiring continuous validation of every digital user and transaction.",
+   "Statutory Corporation - An autonomous public body established by a specific legislative act rather than private incorporation."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-09-r1",
+    "question": "Which of the following best captures the central argument of the passage?",
+    "options": [
+     "Public postal utilities should be privatized immediately to eliminate system vulnerabilities.",
+     "Statutory public bodies must be held strictly accountable for cybersecurity failures rather than shielded by state status.",
+     "Civil damages against state authorities are counterproductive because they deplete taxpayer resources.",
+     "Modern cyber warfare has made it impossible for public delivery networks to safeguard citizen data."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that public entities should not be excused by sovereign immunity and must face strict liability when they fail to secure citizen records."
+   },
+   {
+    "id": "2026-12-09-r2",
+    "question": "Based on the passage, why do citizens hold a distinct relationship with public postal utilities compared to commercial firms?",
+    "options": [
+     "Citizens freely choose state utilities over private logistics providers based on price advantages.",
+     "Citizens are compelled by civic necessity rather than consumer choice to provide their sensitive information.",
+     "Citizens enter into individual non-disclosure contracts with state-backed logistics networks.",
+     "Citizens pay dedicated cybersecurity premiums to guarantee the preservation of their metadata."
+    ],
+    "answer": "B",
+    "explanation": "The third paragraph states that citizens and employees entrust records to state entities out of civic necessity rather than consumer choice."
+   },
+   {
+    "id": "2026-12-09-r3",
+    "question": "Which of the following best characterizes the author's tone throughout the passage?",
+    "options": [
+     "Conciliatory and resigned",
+     "Indifferent and evasive",
+     "Assertive and critical",
+     "Satirical and detached"
+    ],
+    "answer": "C",
+    "explanation": "The author forcefully critiques the culture of administrative leniency toward public utilities and asserts the necessity of uncompromising legal remedies."
+   },
+   {
+    "id": "2026-12-09-r4",
+    "question": "In the context of the passage, what does the author mean by describing citizen privacy as an 'expendable' afterthought?",
+    "options": [
+     "Something preserved with extensive public expenditure",
+     "Something considered secondary and easily sacrificed",
+     "Something that requires immediate constitutional expansion",
+     "Something excessively burdensome to administrative budgets"
+    ],
+    "answer": "B",
+    "explanation": "'Expendable' refers to something considered non-essential or dispensable when operational compromises occur."
+   },
+   {
+    "id": "2026-12-09-r5",
+    "question": "The author's conclusion that financial liability will force public utilities to reform rests on which assumption?",
+    "options": [
+     "Public utility directors are primarily motivated to modernize when faced with statutory and financial consequences.",
+     "Private tech conglomerates are inherently immune from sophisticated cyberattacks and data leaks.",
+     "Taxpayer subsidies are universally ineffective at funding digital infrastructure improvements.",
+     "Universal service obligations are obsolete in a modern digital economy and should be repealed."
+    ],
+    "answer": "A",
+    "explanation": "The author's assertion that penalties will drive reform assumes that financial and legal liability creates the necessary institutional impetus for change."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Custodian",
+   "meaning": "A person or institution with responsibility for protecting or taking care of something.",
+   "pos": "Noun",
+   "sentence": "Public utilities serve as the custodians of millions of citizens' sensitive demographic and financial records.",
+   "synonyms": "guardian, caretaker, keeper, protector",
+   "antonyms": "destroyer, vandal, neglecter"
+  },
+  {
+   "word": "Commensurate",
+   "meaning": "Corresponding in size, degree, or proportion.",
+   "pos": "Adjective",
+   "sentence": "Cybersecurity investments must be commensurate with the immense volume of sensitive consumer data stored.",
+   "synonyms": "proportionate, equivalent, corresponding, equal",
+   "antonyms": "disproportionate, inadequate, incommensurate"
+  },
+  {
+   "word": "Leniency",
+   "meaning": "The fact or quality of being more merciful or tolerant than expected.",
+   "pos": "Noun",
+   "sentence": "Regulators showed excessive leniency toward statutory monopolies despite persistent infrastructure vulnerabilities.",
+   "synonyms": "clemency, indulgence, forbearance, tolerance",
+   "antonyms": "severity, strictness, harshness, rigidity"
+  },
+  {
+   "word": "Sprawling",
+   "meaning": "Spreading out over a large area in an untidy or irregular way.",
+   "pos": "Adjective",
+   "sentence": "Sprawling legacy networks across rural jurisdictions complicate administrative efforts to deploy unified security tools.",
+   "synonyms": "rambling, extensive, sprawling, widespread",
+   "antonyms": "compact, concentrated, localized, condensed"
+  },
+  {
+   "word": "Moral hazard",
+   "meaning": "Lack of incentive to guard against risk where one is protected from its consequences.",
+   "pos": "Noun",
+   "sentence": "Shielding government entities from data breach fines produces a moral hazard that discourages system upgrades.",
+   "synonyms": "perverse incentive, irresponsibility, systemic complacency",
+   "antonyms": "accountability, prudence, risk aversion"
+  },
+  {
+   "word": "Expendable",
+   "meaning": "Of relatively little significance and therefore able to be abandoned or destroyed.",
+   "pos": "Adjective",
+   "sentence": "In their race to digitize public benefits, authorities treated end-user privacy as entirely expendable.",
+   "synonyms": "dispensable, replaceable, non-essential, superfluous",
+   "antonyms": "indispensable, essential, vital, irreplaceable"
+  },
+  {
+   "word": "Disincentivize",
+   "meaning": "To discourage someone from doing something by creating negative consequences or removing rewards.",
+   "pos": "Verb",
+   "sentence": "Sovereign indemnity protections disincentivize public utility leadership from investing in modern defenses.",
+   "synonyms": "deter, discourage, dissuade, inhibit",
+   "antonyms": "incentivize, encourage, motivate, stimulate"
+  },
+  {
+   "word": "Uncompromising",
+   "meaning": "Showing an unwillingness to make concessions or compromise.",
+   "pos": "Adjective",
+   "sentence": "The data privacy ombudsman adopted an uncompromising stance against recurring technological oversights.",
+   "synonyms": "inflexible, resolute, unyielding, steadfast",
+   "antonyms": "flexible, compliant, yielding, accommodating"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-09-q1",
+   "question": "In December 2026, which AfD politician became the first far-right figure to lead a German state since 1945 by being elected Minister-President of Saxony-Anhalt?",
+   "options": [
+    "Ulrich Siegmund",
+    "Alice Weidel",
+    "Tino Chrupalla",
+    "Björn Höcke"
+   ],
+   "answer": "A",
+   "explanation": "Ulrich Siegmund of the Alternative for Germany party was elected Minister-President of Saxony-Anhalt, marking a historic political shift in post-war Germany.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-09-q2",
+   "question": "Which public postal provider announced in December 2026 that a major cyberattack compromised the data of five million customers and 335,000 employees?",
+   "options": [
+    "Royal Mail",
+    "Australia Post",
+    "Deutsche Post",
+    "Canada Post"
+   ],
+   "answer": "B",
+   "explanation": "Australia Post publicly confirmed a massive security breach that exposed personal details of five million customers and over 335,000 employees.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-09-q3",
+   "question": "Which meteorological body reported that Tokyo observed its highest annual precipitation in 2026 since records began in 1875, breaking the 1938 record?",
+   "options": [
+    "World Meteorological Organization",
+    "Bureau of Meteorology",
+    "Japan Meteorological Agency",
+    "Korean Meteorological Administration"
+   ],
+   "answer": "C",
+   "explanation": "The Japan Meteorological Agency reported that central Tokyo reached historic annual rainfall in 2026 under the influence of an El Niño event.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-09-q4",
+   "question": "Clashes broke out in Jamalpur, Bangladesh, in December 2026 after robbery alerts were broadcast over loudspeakers by supporters of which political party?",
+   "options": [
+    "Bangladesh Nationalist Party",
+    "Jatiya Party",
+    "Jamaat-e-Islami",
+    "Awami League"
+   ],
+   "answer": "D",
+   "explanation": "Violent clashes broke out in Jamalpur after Awami League members used loudspeakers to broadcast robbery alerts, provoking confrontations with police and rivals.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-09-q5",
+   "question": "The climatic event known as El Niño is defined by the periodic abnormal warming of sea surface temperatures in which major ocean basin?",
+   "options": [
+    "Central and eastern Pacific Ocean",
+    "North Atlantic Ocean",
+    "Equatorial Indian Ocean",
+    "Southern Ocean"
+   ],
+   "answer": "A",
+   "explanation": "El Niño refers to anomalous ocean warming in the central and east-central equatorial Pacific, causing severe global weather anomalies.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-09-q6",
+   "question": "In which landmark 2017 ruling did a nine-judge bench of the Supreme Court of India declare the Right to Privacy an intrinsic fundamental right under Article 21?",
+   "options": [
+    "Maneka Gandhi v. Union of India",
+    "Justice K.S. Puttaswamy v. Union of India",
+    "A.K. Gopalan v. State of Madras",
+    "Navtej Singh Johar v. Union of India"
+   ],
+   "answer": "B",
+   "explanation": "In Justice K.S. Puttaswamy (2017), the Supreme Court held unanimously that the right to privacy is protected as a fundamental right under Article 21.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-09-q7",
+   "question": "Principle: A data custodian is strictly liable for unauthorized data disclosure unless caused by natural catastrophe. Facts: Hackers breach a server via unpatched flaws. Is it liable?",
+   "options": [
+    "No, because criminal intrusions by external hackers constitute unforeseeable third-party acts.",
+    "No, because public service entities enjoy immunity against computer crimes.",
+    "Yes, because exploitation of software vulnerabilities is not an act of natural catastrophe.",
+    "Yes, but only if victims establish malicious collusion by corporate directors."
+   ],
+   "answer": "C",
+   "explanation": "Strict liability applies unless the narrow exception of a natural catastrophe is established. Software vulnerabilities are technical, not natural catastrophes.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-09-q8",
+   "question": "Principle: Police dispersal of a peaceful assembly requires prior audible warning before employing weapons. Facts: Stun grenades are fired into a rally without warning. Is this lawful?",
+   "options": [
+    "Yes, because the executive holds absolute authority over public assemblies.",
+    "Yes, because stun grenades are classed as non-deadly crowd control measures.",
+    "No, because state forces are prohibited from entering academic universities.",
+    "No, because omission of an audible dispersal warning violates the legal requirement."
+   ],
+   "answer": "D",
+   "explanation": "Under the given rule, prior audible warning is a mandatory prerequisite; deploying weapons without it makes the police action unlawful.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-09-q9",
+   "question": "In the context of the cybersecurity passage, what is the most appropriate synonym for the word 'commensurate'?",
+   "options": [
+    "Proportionate",
+    "Extravagant",
+    "Redundant",
+    "Arbitrary"
+   ],
+   "answer": "A",
+   "explanation": "'Commensurate' means corresponding in size or degree; the passage argues defenses must be proportionate to the volume of data held.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-09-q10",
+   "question": "What is the most accurate synonym for the word 'incite' when parties broadcast inflammatory messages to crowds during protests?",
+   "options": [
+    "Placate",
+    "Instigate",
+    "Suppress",
+    "Reconcile"
+   ],
+   "answer": "B",
+   "explanation": "To 'incite' means to provoke, urge, or stir up violent or unlawful actions, making 'instigate' the closest equivalent.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Tantalising hunt: on the Vandalur tiger T37",
+   "url": "https://www.thehindu.com/opinion/editorial/tantalising-hunt-on-the-vandalur-tiger-t37/article71791724.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Seizing the opportunity: on India’s trade deals",
+   "url": "https://www.thehindu.com/opinion/editorial/seizing-the-opportunity-on-indias-trade-deals/article71791594.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "New openings: on the Ladakh vote",
+   "url": "https://www.thehindu.com/opinion/editorial/new-openings-on-the-ladakh-vote/article71787491.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Avoidable tragedy: on Odisha’s hooch tragedy",
+   "url": "https://www.thehindu.com/opinion/editorial/avoidable-tragedy-on-odishas-hooch-tragedy/article71787420.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Telangana Nipah virus alert: What are the symptoms, who is at high risk and all you need to know",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-nipah-virus-symptoms-prevention-high-risk-all-you-need-to-know/article71789940.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "All cost and no living in Telangana",
+   "url": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Muslim faith leaders condemn government for proposed Shahi Masjid-Assembly land exchange, Aloor waqf alienation",
+   "url": "https://www.thehindu.com/news/national/telangana/muslim-faith-leaders-condemn-government-for-proposed-shahi-masjid-assembly-land-exchange-aloor-waqf-alienation/article71792546.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "When a black panther was shot dead by police in Chennai",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
+   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Manchester United survive Leipzig onslaught to earn Champions League point",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+   "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Two die of Nipah in southern India, 2 more deaths likely linked",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2NPcDFWaWh1eEdIWjB2eDE1SFZhQ2RUbTd5LW5KSklFcmVXNGx0NklLOGRhM0Z4QUhEdVBKRHNpa1FoTW5ZaTl6ZTBUckhEMVRlbVJTMHlMWUVmcmZSZGRMVTNKbFF1OU00b3dURlgzbEs2X0ZQRkRybkRlby1OWmFkOEVyaUZLLW5rdWxKVTRfa3RuY0N5elVtNXFvUjVVbElxMUpQWDNqR3J0QndGVUNqSm9QTFZaUjJkT0VGWWFodw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Chess-Spanish commentator apologises for racist remarks",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdjlIOWpONGljN25EcjYxLWVYS0dGcTJWb1U0SmI1bzVLdGZSTFoyc3J5dE04NVh1XzBKZG02MDVMcWhiUGJxQUhFQkE5clhRTUl6LWUtOGpIeWE1eUlUTGFhZFYyZmhYbU1KeTNlOWFxcGx0cURhQjFEaFdYbHRjbUFIaGN3OEFISjgtcGVUaVVFMHVCVXdHX0JjU3BFbWoteHctN1g2alBYdUY0WUlhNWc5V3p3YVNxeTZKTmpXUW0?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's silver economy grows, but senior care is out of reach for most people",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2MzTGlfR3puVlRrbWdHR0ZkUDhCR2VOdmdpRG1lMER1YTMwbktRMFlCRV9yanltUF9QckZEM1ZpS25oRmpzWGh6VHYyOEctRUZfWm53Z09tazJJMC1xa3BteUN6OWJBRlNLQW5qcW5oZlZLSFBna0JHbWN0cWJSdVZtYXdXeWZZX20yY0Z5T1RJdzVPd2R0S2tFYjU3bDhLdmlLQnlVVDhZSDdhNVptVjRR?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "AfD to lead Germany's first far-right state government since World War Two",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India weighs tax breaks for corporate debt to draw foreign investors, sources say",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWxqT2c3V1BjUzAydnB3cXc0alp2Vmx3bDZEMGRIWGxub0RpMVN6UnpjVWNvY3Nha1BRVElaRGx0U2tQdGFSTWd1SVhXcUJfMkhlNWs2NTFqYXhCWHlySUx4R1NtbDMzVWdGQml1aXoxVzZPak8yeHBtc0tqaHlUUG5Td3g5NVB2TkxKSkd3QUQ0UXVpV2cyTi12OV9xbDdyNWxJMHBsNnQwX0U2cHh3RW9QNDNTemgxMGMybnF3?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Clashes break out in Jamalpur, Bangladesh, after Awami League members broadcast robbery alerts over loudspeakers to incite crowds, leading police to team up with Bangladesh Nationalist Party supporters and fire tear gas, rubber bullets, and stun grenades at protesters.",
+  "The Japan Meteorological Agency reports central Tokyo's highest annual rainfall since measurements began in 1875, reaching in 2026 and exceeding the previous record set in 1938.",
+  "Australia Post announces five million customers' and 335,000 employees' details have been leaked in a cyberattack.",
+  "Students at Amirkabir University of Technology in Tehran, Iran, stage an anti-government demonstration during government spokesperson Fatemeh Mohajerani's visit.",
+  "Ulrich Siegmund of the Alternative for Germany party is elected Minister-President of the German state of Saxony-Anhalt, becoming the first far-right politician to lead a German state since 1945."
+ ]
+}
