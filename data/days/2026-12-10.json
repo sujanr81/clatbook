@@ -1,0 +1,768 @@
+{
+ "version": 1,
+ "date": "2026-12-10",
+ "summary": "Today's developments feature significant constitutional, geopolitical, and technological updates. In India, tributes were paid to the Assam Movement martyrs on Swahid Diwas, reinforcing the constitutional legacy of the Assam Accord, while a bust of C. Rajagopalachari was unveiled at Rashtrapati Bhavan. The Prime Minister departed on an extensive diplomatic visit covering the Czech Republic, Canada, the G20 Summit in the US, and Belgium. On the socio-economic front, Union Minister Pralhad Joshi highlighted that expanding renewable energy helped reduce poverty from 57.7% to 16.1%. Internationally, Swiss lawmakers elected Ignazio Cassis as Confederation President, Samsung closed a historic $14.5 billion cooling tech acquisition, and the US Department of Education rescinded the American Bar Association's accreditation authority.",
+ "motivation": "Consistency outshines brilliance every single day. Master your administrative and constitutional principles today—focus on the strict wording of rules when solving legal passages without letting assumptions cloud your judgment.",
+ "stories": [
+  {
+   "id": "2026-12-10-s1",
+   "headline": "Prime Minister Pays Homage to Assam Movement Martyrs on Swahid Diwas",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "Swahid Diwas is observed annually on December 10 in Assam to commemorate the martyrs of the historic Assam Movement.",
+    "The day marks the martyrdom of Khargeswar Talukdar in 1979, recognized as the movement's first martyr.",
+    "The six-year agitation was spearheaded by the All Assam Students' Union (AASU) demanding the detection and deportation of illegal immigrants.",
+    "The movement culminated in the signing of the historic Assam Accord on August 15, 1985, between student leaders and the Union Government.",
+    "The PM affirmed the nation's resolve to safeguard the distinct culture, heritage, and prosperity of the people of Assam."
+   ],
+   "why_it_matters": "The legal and political legacy of the Assam Accord directly shapes citizenship jurisprudence, including Section 6A of the Citizenship Act, 1955, recently upheld by the Supreme Court.",
+   "static_link": "Section 6A of the Citizenship Act, 1955 incorporates the March 25, 1971 cut-off date mandated under the 1985 Assam Accord.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347803"
+   }
+  },
+  {
+   "id": "2026-12-10-s2",
+   "headline": "Tributes Paid to C. Rajagopalachari; Bust Installed at Rashtrapati Bhavan",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "The Prime Minister paid tribute to freedom fighter and statesman Chakravarti Rajagopalachari (Rajaji) on his birth anniversary.",
+    "A bust of Rajaji was earlier unveiled at the Grand Open Staircase near Ashok Mandap in Rashtrapati Bhavan.",
+    "The installation replaces the bust of British architect Edwin Lutyens, symbolizing the shedding of colonial vestiges.",
+    "Rajaji served as the first and only Indian Governor-General of independent India from June 1948 until January 1950.",
+    "He was also among the initial recipients of the Bharat Ratna in 1954 and later founded the classical liberal Swatantra Party in 1959."
+   ],
+   "why_it_matters": "Understanding modern constitutional history and key national figures like Rajaji is a regular feature of the GK and Constitution sections in law entrance tests.",
+   "static_link": "The office of Governor-General ceased to exist on January 26, 1950, when the Constitution came into effect and the President of India became Head of State.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347802"
+   }
+  },
+  {
+   "id": "2026-12-10-s3",
+   "headline": "PM Highlights Ancient Adage Emphasizing Righteousness and Selfless Duty",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "Prime Minister Modi shared a classical Sanskrit Subhashitam underlining duty, detached action, and adherence to righteousness.",
+    "The verse quotes the profound philosophical maxim 'Yato Dharmastato Jayah' ('Where there is Dharma, there is victory').",
+    "The phrase originates from the Mahabharata, representing victory rooted in moral rectitude rather than arrogant ambition.",
+    "The adage serves as an essential tenet of India's civilizational jurisprudence and civic obligations.",
+    "It encourages tackling adversity without ego, greed, or attachment to narrow personal outcomes."
+   ],
+   "why_it_matters": "'Yato Dharmastato Jayah' is the official Sanskrit motto of the Supreme Court of India, making its origin and meaning an essential static legal GK fact.",
+   "static_link": "Adopted in 1950, the motto of the Supreme Court of India is inscribed on the Court's emblem beneath the Dharma Chakra.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347801"
+   }
+  },
+  {
+   "id": "2026-12-10-s4",
+   "headline": "Prime Minister Embarks on Four-Nation Tour to Europe and North America",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "The Prime Minister commenced an official four-nation tour covering the Czech Republic, Canada, the United States, and Belgium.",
+    "The first stop in Prague includes bilateral strategic discussions with Czech President Petr Pavel and PM Andrej Babis.",
+    "In Canada, bilateral talks with PM Mark Carney will focus on energy, critical minerals, and diaspora ties in Ottawa and Toronto.",
+    "In the United States, the PM will participate in the 21st G20 Leaders' Summit hosted by US President Donald Trump in Miami.",
+    "The tour will conclude in Brussels with bilateral engagements involving European Union leadership and Belgian King Philippe."
+   ],
+   "why_it_matters": "India's multilateral diplomacy at summits like the G20 and bilateral relationships across the Western bloc are high-yield areas for international affairs questions.",
+   "static_link": "The G20 was expanded into the G21 under India's 2023 New Delhi presidency with the permanent induction of the 55-member African Union.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347800"
+   }
+  },
+  {
+   "id": "2026-12-10-s5",
+   "headline": "India and Kenya Collaborate on Livestock Disease Surveillance Analytics",
+   "category": "Sci-Tech",
+   "region": "India",
+   "notes": [
+    "A high-level Kenyan veterinary delegation visited ICAR-NIVEDI in Bengaluru to examine India's disease informatics systems.",
+    "The visit was supported by DARE-ICAR alongside global multilateral partners including the World Bank and the Gates Foundation.",
+    "The delegation studied the National Animal Disease Referral Expert System (NADRES v2.0) built by ICAR-NIVEDI.",
+    "NADRES v2.0 utilizes artificial intelligence, geospatial data, and epidemiological modeling to forecast livestock epidemics.",
+    "The technical bilateral exchange seeks to develop similar predictive veterinary disease surveillance infrastructure in Kenya."
+   ],
+   "why_it_matters": "Veterinary epidemiology and India's South-South technological cooperation are relevant for science, environment, and international institutional partnerships.",
+   "static_link": "ICAR (Indian Council of Agricultural Research), established in 1929, is an autonomous body under the Ministry of Agriculture and Farmers Welfare.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347805"
+   }
+  },
+  {
+   "id": "2026-12-10-s6",
+   "headline": "Renewable Energy Drives Sharp Poverty Decline, Notes Union Minister",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "Union Minister Pralhad Joshi announced that around 50 crore Indians moved out of poverty over the last 12 years.",
+    "Citing the World Bank's Poverty and Equity Brief, poverty levels fell from 57.7% to 16.1%, projected to touch 12.1% by 2028.",
+    "Average rural electricity supply expanded significantly from 12.5 hours in 2014 to around 22.6 hours per day.",
+    "The renewable energy sector created approximately 16.5 lakh jobs by FY 2026, up fivefold from 3 lakh in 2014.",
+    "Schemes like PM Surya Ghar and PM-KUSUM have powered off-grid agriculture and eliminated electric bills for millions of households."
+   ],
+   "why_it_matters": "Socio-economic indicators, multidimensional poverty eradication metrics, and flagship green energy transitions frequently appear in CLAT comprehension passages.",
+   "static_link": "NITI Aayog publishes the National Multidimensional Poverty Index (MPI) based on health, education, and standard of living indicators.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of New and Renewable Energy",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347804"
+   }
+  },
+  {
+   "id": "2026-12-10-s7",
+   "headline": "Houthi Missile Strike Damages Kingdom Centre Skyscraper in Riyadh",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Yemen's Houthi movement carried out a missile strike targeting the iconic Kingdom Centre skyscraper located in Riyadh, Saudi Arabia.",
+    "The high-profile missile strike inflicted structural damage on the building and left 13 civilians injured.",
+    "The incident represents an escalation in the protracted Yemeni civil war and wider regional conflicts across the Arabian Peninsula.",
+    "The Kingdom Centre is among the tallest and most recognizable commercial towers in Saudi Arabia's capital city.",
+    "Cross-border attacks between Yemen-based insurgents and neighboring Gulf coalitions have strained West Asian security frameworks."
+   ],
+   "why_it_matters": "Geopolitical friction and rebel conflicts in West Asia affect international maritime trade, energy markets, and international humanitarian law.",
+   "static_link": "The Houthis, officially called Ansar Allah, are a Zaydi Shia political and military movement originating from northern Yemen.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  },
+  {
+   "id": "2026-12-10-s8",
+   "headline": "Colombian President Unharmed Following Targeted Drone Strike on Aircraft",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "An attempted drone strike targeted the helicopter transporting Colombian President Abelardo de la Espriella.",
+    "The assassination attempt took place in Pasto, located in the southwestern Nariño Department near the Ecuador border.",
+    "The President emerged uninjured from the incident, while one person was killed and another sustained injuries.",
+    "Nariño remains an active corridor for armed clashes involving insurgent factions, dissident guerrillas, and drug syndicates.",
+    "Security agencies have initiated sweeping counter-terror probes into the origin and operators of the unmanned aerial vehicle."
+   ],
+   "why_it_matters": "Emerging drone warfare and security vulnerabilities targeting heads of state highlight evolving threats in asymmetric armed conflicts.",
+   "static_link": "Colombia signed a landmark peace agreement with the FARC rebel group in 2016, though peripheral factions continue armed insurgencies.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  },
+  {
+   "id": "2026-12-10-s9",
+   "headline": "Samsung Secures $14.5 Billion Takeover of US AI Cooling Firm Modexus",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "Samsung Electronics announced an agreement to purchase American firm Modexus Solutions for $14.5 billion (19.1 trillion won).",
+    "Modexus Solutions specializes in thermal cooling architectures necessary for massive data centers running artificial intelligence.",
+    "The mega-deal marks the single largest outbound foreign acquisition ever executed by a South Korean corporate entity.",
+    "Massive power consumption and intense heat generation in advanced AI processing chips have sparked demand for cooling infrastructure.",
+    "The takeover allows the semiconductor giant to expand vertically across the global generative AI supply chain."
+   ],
+   "why_it_matters": "Major cross-border mergers, foreign direct investments, and corporate antitrust scrutiny form core components of commercial law and economic awareness.",
+   "static_link": "Cross-border mergers involving Indian or global players often undergo regulatory review by antitrust bodies like the Competition Commission of India (CCI).",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  },
+  {
+   "id": "2026-12-10-s10",
+   "headline": "Philippine Court Issues Arrest Warrants for Top Lawmakers over Solar Scam",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "The Sandiganbayan, the special anti-graft appellate court of the Philippines, issued arrest warrants against prominent political figures.",
+    "Those ordered arrested include Senator Loren Legarda, Representative Leandro Leviste, and former Energy Secretary Alfonso Cusi.",
+    "The accused face plunder and corruption charges relating to state-issued solar energy contracts valued at 35.8 billion pesos ($557 million).",
+    "The prosecution alleges systematic kickbacks, irregularities, and preferential treatment in awarding national clean energy concessions.",
+    "Under Philippine criminal jurisprudence, plunder constitutes an aggravated non-bailable offense when misappropriation crosses statutory thresholds."
+   ],
+   "why_it_matters": "International anti-corruption mechanisms, specialized constitutional courts, and public procurement integrity are vital comparative law subjects.",
+   "static_link": "The Sandiganbayan is a specialized court established under Article XI of the 1987 Constitution of the Philippines to try public officials accused of corruption.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  },
+  {
+   "id": "2026-12-10-s11",
+   "headline": "US Education Department Strips American Bar Association of Credentialing Role",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "The United States Department of Education has withdrawn the American Bar Association's (ABA) federal recognition as a law school accreditor.",
+    "The decision abruptly strips the century-old professional legal body of its exclusive authority over federal student-aid-eligible law programs.",
+    "Federal accreditation determines whether enrolled students at law schools can access billions in federal educational loan programs.",
+    "The move follows disputes concerning diversity requirements, testing standards, and administrative oversight imposed by the association.",
+    "American legal educational institutions must now navigate alternative regulatory certification pathways or adjust programmatic rules."
+   ],
+   "why_it_matters": "Regulatory oversight of the legal profession provides a comparative study benchmark against the statutory role of the Bar Council of India.",
+   "static_link": "In India, the legal profession and legal education standards are exclusively regulated by the Bar Council of India under the Advocates Act, 1961.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  },
+  {
+   "id": "2026-12-10-s12",
+   "headline": "Ignazio Cassis Elected President of the Swiss Confederation for 2026",
+   "category": "Appointments",
+   "region": "International",
+   "notes": [
+    "The Federal Assembly of Switzerland elected Vice President Ignazio Cassis as President of the Swiss Confederation.",
+    "Cassis succeeds outgoing President Guy Parmelin under the country's unique rotating executive leadership tradition.",
+    "The Swiss Presidency is not held by a single executive head but rotates annually among members of the seven-member Federal Council.",
+    "The President acts as primus inter pares ('first among equals') without possessing executive veto or overriding power over colleagues.",
+    "The Swiss executive system is recognized globally for its collegiate, consensus-driven governance and direct democracy model."
+   ],
+   "why_it_matters": "Comparative constitutional arrangements—such as Switzerland's collegiate executive—are frequently referenced in jurisprudence questions regarding separation of powers.",
+   "static_link": "The Swiss Federal Council consists of seven federal councillors elected by the Federal Assembly, functioning collectively as the head of state and government.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The historic Assam Accord was formally signed on August 15, 1985, setting March 25, 1971, as the cut-off date to identify illegal immigrants.",
+   "type": "Static",
+   "topic": "Constitutional History",
+   "verify": false
+  },
+  {
+   "fact": "C. Rajagopalachari became the only Indian citizen to hold the post of Governor-General of independent India, serving from 1948 to 1950.",
+   "type": "Static",
+   "topic": "Indian History",
+   "verify": false
+  },
+  {
+   "fact": "The official motto of the Supreme Court of India, 'Yato Dharmastato Jayah', is a Sanskrit phrase taken from the ancient epic Mahabharata.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "The 21st G20 Leaders' Summit scheduled for December 2026 is hosted in Miami under the presidency of the United States.",
+   "type": "Dynamic",
+   "topic": "International Summits",
+   "verify": false
+  },
+  {
+   "fact": "The Indian Council of Agricultural Research's National Institute of Veterinary Epidemiology and Disease Informatics (ICAR-NIVEDI) is located in Bengaluru.",
+   "type": "Static",
+   "topic": "Institutions in India",
+   "verify": false
+  },
+  {
+   "fact": "India's PM-KUSUM scheme was launched by the Union Government to provide clean energy solutions and solar water pumps to agricultural farmers.",
+   "type": "Static",
+   "topic": "Government Schemes",
+   "verify": false
+  },
+  {
+   "fact": "The Bar Council of India, created under Section 4 of the Advocates Act 1961, sets minimum standards for professional legal education in India.",
+   "type": "Static",
+   "topic": "Legal Framework",
+   "verify": false
+  },
+  {
+   "fact": "Switzerland does not have a single permanent head of state; its presidency rotates annually among the members of the seven-seat Federal Council.",
+   "type": "Static",
+   "topic": "Comparative Politics",
+   "verify": false
+  },
+  {
+   "fact": "The Sandiganbayan is the specialized constitutional appellate anti-graft court established under the Philippine judicial system.",
+   "type": "Static",
+   "topic": "International Courts",
+   "verify": false
+  },
+  {
+   "fact": "Samsung Electronics agreed to acquire Modexus Solutions for $14.5 billion, representing the largest outbound acquisition by a South Korean corporation.",
+   "type": "Dynamic",
+   "topic": "Global Business",
+   "verify": true
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-10-l1",
+   "question": "Will LexCorp's legal challenge against the revocation succeed?",
+   "options": [
+    "Yes, because once a statutory agency delegates certifying power to a private body, that authority vests perpetually.",
+    "No, because the statutory authority that possesses power to grant recognition also retains the power to withdraw it on lawful grounds.",
+    "Yes, because legal education can only be accredited by non-governmental bodies free from executive supervision.",
+    "No, but only if LexCorp voluntarily renounces its accrediting status through a formal resolution."
+   ],
+   "answer": "B",
+   "explanation": "Applying the stated principle directly, the body that holds statutory authority to recognize or accredit also possesses the inherent authority to revoke or modify that recognition based on lawful administrative grounds. Because recognition does not confer an unalterable or perpetual vested right, LexCorp's claim cannot succeed.",
+   "title": "Delegation and Revocation of Regulatory Authority",
+   "area": "Administrative Law",
+   "principle": "An administrative authority empowered by statute to recognize or accredit private associations as certifying bodies possesses the inherent authority to revoke or modify such recognition, provided that the decision is based on lawful administrative grounds and does not violate established statutory mandates.",
+   "facts": "A statutory higher education board designated an independent legal association, 'LexCorp', as the sole accrediting body for national law colleges. Five years later, after reviewing public comments and finding that LexCorp imposed arbitrary non-academic criteria on colleges, the board issued an executive order cancelling LexCorp's accreditation status without granting LexCorp a perpetual right to remain the sole regulator. LexCorp filed a writ petition challenging the revocation, asserting that its past recognition gave it an unalterable vested right to govern legal education accreditation.",
+   "context": "Relates to Item 10, where the United States Department of Education rescinded the American Bar Association's long-standing status as the federally recognized accreditor for national law schools.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347802"
+   }
+  },
+  {
+   "id": "2026-12-10-l2",
+   "question": "Is Raman guilty of criminal misconduct under the principle?",
+   "options": [
+    "No, because Raman himself did not receive any direct cash payments or personal monetary dividends.",
+    "No, because disqualifying SunGlow Ventures solely because of family connections violates his son's freedom of profession.",
+    "Yes, because Raman abused his official position to obtain a substantial pecuniary advantage for his relative without public interest justification.",
+    "Yes, but only if the rival bidders initiate a civil recovery suit in an appellate commercial court."
+   ],
+   "answer": "C",
+   "explanation": "The principle explicitly holds that a public servant commits criminal misconduct by abusing official power to secure pecuniary advantage for themselves OR any relative without public interest justification. Raman awarded the contract to his son's company over more qualified, lower-priced bidders; therefore, direct personal cash receipt is not required to establish guilt.",
+   "title": "Public Procurement and Abuse of Official Position",
+   "area": "Criminal and Public Law",
+   "principle": "A public servant commits the offense of criminal misconduct if they abuse their official position to obtain any valuable thing or pecuniary advantage for themselves or any relative, without any public interest justifying the concession.",
+   "facts": "Raman, a Cabinet Minister in charge of the Department of Energy, oversaw the competitive bidding process for a state solar infrastructure project. Raman awarded the highly lucrative contract to 'SunGlow Ventures', a consortium in which his dependent adult son held a 40% equity stake, despite two rival firms submitting significantly lower financial bids and possessing higher technical qualifications. When prosecuted for abuse of position, Raman contended that his son was an independent citizen possessing constitutional rights to conduct trade, and that he did not personally receive direct cash bribes.",
+   "context": "Relates to Item 9, concerning corruption and plunder charges against Philippine public officials and their relatives over the fraudulent award of multimillion-dollar government solar contracts.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2347801"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Politics of Postcolonial Memory: Statues, Sovereignty, and Substance",
+  "passage": [
+   "The symbolic reconfiguration of institutional architecture has once again assumed prominence with the installation of a bust of C. Rajagopalachari, replacing the likeness of British architect Edwin Lutyens at Rashtrapati Bhavan. Framed by official narratives as a decisive rupture from colonial mindsets, such acts seek to reclaim sacred democratic spaces for indigenous statesmen. The rationale is historically compelling: imperial monuments were not neutral aesthetic artifacts, but deliberately constructed pedagogical instruments meant to project imperial permanence and native subjugation. To substitute an architect of empire with the first Indian Governor-General—a cerebral legal luminary, independence stalwart, and classical scholar—symbolically sanctifies self-determination within the seat of executive authority.",
+   "Yet, this deliberate iconoclasm invites a deeper constitutional inquiry: does the physical erasure of colonial symbols liberate the postcolonial consciousness, or does it merely provide a superficial aesthetic detour around difficult institutional reforms? Critics argue that erasing British architects and administrators from the physical contours of New Delhi risks reducing history to an ideological slate, whitewashing the complex, dialectical emergence of modern Indian statehood. Edwin Lutyens, whatever his imperial condescension, designed the very administrative citadel that democratic India subsequently inhabited. Preserving such artifacts in situ or within contextual museum galleries allows a mature republic to confront its subjugation critically, rather than seeking solace in retrospective erasure.",
+   "Moreover, the politics of renaming and remaking landmarks risks trivializing genuine decolonisation. Real decolonisation is fundamentally structural rather than nominal; it demands the systemic dismantling of oppressive colonial-era statutes, the radical overhaul of coercive policing paradigms, and the democratization of access to fundamental constitutional guarantees. Replacing statues while preserving the archaic procedural labyrinth of bureaucratic governance is a hollow victory. A bust of Rajaji, who fiercely championed civil liberties and restrained state intervention, sits uncomfortably alongside an administrative machinery that still frequently deploys colonial sedition-style reflexes to stifle dissent.",
+   "Nevertheless, dismissing symbolic recalibration as mere tokenism understates the profound psychological power of iconography in a developing democracy. Symbols legitimize state values and define public memory. If Rashtrapati Bhavan belongs to the sovereign people of India, its grand vestibules must reflect the intellectual architects of our republic rather than the master-builders of the Raj. The true challenge lies in ensuring that this symbolic reappropriation does not exhaust our reformist zeal, but rather serves as a prelude to dismantling the enduring coloniality embedded within our institutional DNA."
+  ],
+  "central_argument": "While symbolic decolonisation through the replacement of colonial iconography with national stalwarts is psychologically vital, it remains incomplete without substantive structural and institutional reforms.",
+  "arguments_for": [
+   "Imperial monuments were designed to reinforce subjugation, making their removal a justifiable assertion of national sovereignty.",
+   "Honouring indigenous intellectuals like C. Rajagopalachari in executive institutions fosters republican pride and aligns state iconography with democratic values.",
+   "Public memory should not permanently canonize imperial masters in the sovereign house of a self-governing republic."
+  ],
+  "counterpoints": [
+   "Replacing historical artifacts risks ideological revisionism and sanitizes the historical reality of British colonial rule.",
+   "Symbolic iconoclasm can act as a distraction from pressing structural reforms in governance, law, and civil liberties.",
+   "True historical consciousness is fostered by critical contextualisation rather than the outright erasure of colonial heritage."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Iconoclasm - The deliberate destruction or removal of revered symbols or monuments.",
+   "Pedagogical - Relating to teaching or the imparting of values and knowledge.",
+   "Decolonisation - The process of dismantling colonial structures, ideologies, and influences.",
+   "Subjugation - The act of bringing someone or something under domination or control.",
+   "Dialectical - Involving the interaction of conflicting ideas or forces that lead to development."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-10-r1",
+    "question": "Which of the following best expresses the primary claim of the author in the passage?",
+    "options": [
+     "Colonial statues should be preserved without alteration to maintain historical accuracy.",
+     "Replacing colonial relics is meaningful only if accompanied by deeper systemic legal reform.",
+     "The architectural contributions of Edwin Lutyens should be expunged from all textbooks.",
+     "Symbolic changes in government premises are purely cosmetic ploys devoid of any value."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that while symbolic reclamation holds psychological importance, it remains superficial unless substantive colonial structures and bureaucratic practices are reformed."
+   },
+   {
+    "id": "2026-12-10-r2",
+    "question": "Based on the passage, the author mentions the beliefs of C. Rajagopalachari primarily to:",
+    "options": [
+     "Highlight the irony of honouring a champion of liberty within an unreformed administrative state.",
+     "Prove that the first Indian Governor-General was hostile to Western architecture.",
+     "Demonstrate that classical scholarship is essential for executive leaders.",
+     "Argue that colonial statues should be placed in provincial museums instead."
+    ],
+    "answer": "A",
+    "explanation": "The passage notes that Rajaji fiercely defended civil liberties, contrasting this with the administrative machinery that still uses colonial-style coercive methods to stifle dissent."
+   },
+   {
+    "id": "2026-12-10-r3",
+    "question": "The author's attitude towards the removal of Edwin Lutyens' bust can best be described as:",
+    "options": [
+     "Categorically dismissive and hostile.",
+     "Unreservedly celebratory and nationalistic.",
+     "Nuanced and critically reflective.",
+     "Indifferent and politically unconcerned."
+    ],
+    "answer": "C",
+    "explanation": "The author recognizes both the symbolic and psychological merits of decolonisation and the counter-arguments regarding historical revisionism and structural stagnation."
+   },
+   {
+    "id": "2026-12-10-r4",
+    "question": "As used in paragraph 1 of the passage, the word 'sanctifies' most nearly means:",
+    "options": [
+     "Endows with legitimate, reverent status",
+     "Conceals flaws beneath religious ritual",
+     "Subject to ecclesiastical authority",
+     "Removes from public observation"
+    ],
+    "answer": "A",
+    "explanation": "In this context, 'sanctifies self-determination' means providing legitimate, dignified, and revered status to Indian democratic sovereignty."
+   },
+   {
+    "id": "2026-12-10-r5",
+    "question": "Which underlying assumption must hold true for the critics' argument in paragraph 2 to remain valid?",
+    "options": [
+     "Colonial architects were sympathetic to the goals of Indian independence.",
+     "Removing an architect's bust from display impedes society's ability to critically engage with history.",
+     "Democratic institutions operate better inside buildings constructed by imperial powers.",
+     "Physical monuments have no impact whatsoever on public psychology or education."
+    ],
+    "answer": "B",
+    "explanation": "Critics argue that removing statues risks whitewashing history; this assumes that taking down such physical representations hinders our ability to confront and remember imperial rule."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Iconoclasm",
+   "meaning": "The action of attacking or overthrowing cherished beliefs, institutions, or established symbols.",
+   "pos": "noun",
+   "sentence": "The replacement of colonial monuments at Rashtrapati Bhavan represents an act of political iconoclasm aimed at shedding imperial vestiges.",
+   "synonyms": "subversion, destruction, repudiation, radicalism",
+   "antonyms": "traditionalism, veneration, orthodoxism, reverence"
+  },
+  {
+   "word": "Pedagogical",
+   "meaning": "Relating to the theory and practice of teaching or educating.",
+   "pos": "adjective",
+   "sentence": "Colonial urban planners designed administrative edifices with pedagogical intentions to project British dominance over colonial subjects.",
+   "synonyms": "didactic, instructional, educational, academic",
+   "antonyms": "uninformative, misleading, noninstructive"
+  },
+  {
+   "word": "Citadel",
+   "meaning": "A fortress or strong stronghold commanding a city, often used metaphorically for a center of power.",
+   "pos": "noun",
+   "sentence": "The bureaucratic citadel of New Delhi inherited institutional frameworks that date back to British colonial administration.",
+   "synonyms": "fortress, bastion, stronghold, redoubt",
+   "antonyms": "vulnerability, opening, weakness"
+  },
+  {
+   "word": "Dialectical",
+   "meaning": "Relating to the logical discussion of conflicting ideas or forces to discover truth.",
+   "pos": "adjective",
+   "sentence": "The evolution of the modern Indian state reflects a dialectical process between colonial administrative structures and democratic protests.",
+   "synonyms": "analytical, rational, discursive, intellectual",
+   "antonyms": "dogmatic, illogical, simplistic"
+  },
+  {
+   "word": "Tokenism",
+   "meaning": "The practice of making only a perfunctory or symbolic effort to do something.",
+   "pos": "noun",
+   "sentence": "Critics caution that renaming streets and replacing statues degenerates into tokenism if the rule of law remains inaccessible to the poor.",
+   "synonyms": "symbolism, lip-service, nominalism, superficiality",
+   "antonyms": "substantiveness, thoroughness, actualisation"
+  },
+  {
+   "word": "Vestibule",
+   "meaning": "An antechamber, hall, or lobby next to the outer door of a building.",
+   "pos": "noun",
+   "sentence": "Dignitaries gathered in the grand vestibule of the presidential palace to observe the unveiling of the commemorative statue.",
+   "synonyms": "foyer, hallway, lobby, antechamber",
+   "antonyms": "interior, egress, extremity"
+  },
+  {
+   "word": "Reappropriation",
+   "meaning": "The process of reclaiming or adapting something previously controlled by others for one's own purpose.",
+   "pos": "noun",
+   "sentence": "The state's reappropriation of grand imperial halls affirms indigenous sovereignty over historical spaces of governance.",
+   "synonyms": "reclamation, recovery, retrieval, repossession",
+   "antonyms": "forfeiture, surrender, relinquishment"
+  },
+  {
+   "word": "Luminary",
+   "meaning": "A person who inspires or influences others, especially one prominent in a particular field.",
+   "pos": "noun",
+   "sentence": "C. Rajagopalachari was celebrated as a distinguished legal luminary and a founding pillar of the Indian republic.",
+   "synonyms": "intellectual, dignitary, stalwart, leader",
+   "antonyms": "nobody, nonentity, amateur"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-10-q1",
+   "question": "Which notable freedom fighter's bust replaced that of British architect Edwin Lutyens near the Ashok Mandap in Rashtrapati Bhavan?",
+   "options": [
+    "Sardar Vallabhbhai Patel",
+    "Rajagopalachari",
+    "Dr. B. R. Ambedkar",
+    "Gopal Krishna Gokhale"
+   ],
+   "answer": "B",
+   "explanation": "Prime Minister Narendra Modi noted the unveiling of C. Rajagopalachari's bust at Rashtrapati Bhavan, replacing that of Edwin Lutyens.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-10-q2",
+   "question": "Which digital forecasting and surveillance system developed by ICAR-NIVEDI was showcased to a visiting Kenyan delegation in Bengaluru?",
+   "options": [
+    "NADRES v2.0",
+    "PASCHIM v1.0",
+    "KRISHI-NET",
+    "VET-SANJIVANI"
+   ],
+   "answer": "A",
+   "explanation": "ICAR-NIVEDI demonstrated the National Animal Disease Referral Expert System (NADRES v2.0) to the Kenyan livestock delegation.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-10-q3",
+   "question": "According to the World Bank's October 2026 data cited by the Union Government, India's poverty level declined to what percentage?",
+   "options": [
+    "21.5 per cent",
+    "18.4 per cent",
+    "16.1 per cent",
+    "12.1 per cent"
+   ],
+   "answer": "C",
+   "explanation": "Union Minister Pralhad Joshi cited World Bank data showing poverty levels declined from 57.7% to 16.1%, expected to fall to 12.1% by 2028.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-10-q4",
+   "question": "Who was elected as the President of Switzerland in the December 2026 Swiss Federal Council election to succeed Guy Parmelin?",
+   "options": [
+    "Viola Amherd",
+    "Karin Keller-Sutter",
+    "Beat Jans",
+    "Ignazio Cassis"
+   ],
+   "answer": "D",
+   "explanation": "Vice President Ignazio Cassis was elected President of the Swiss Confederation during the 2026 Swiss Federal Council election.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-10-q5",
+   "question": "Swahid Diwas is observed annually on December 10 in Assam to commemorate the martyrs of which historic movement?",
+   "options": [
+    "Assam Movement",
+    "Bodo Peace Accord Movement",
+    "Non-Cooperation Movement in Kamrup",
+    "Tea Garden Labour Movement"
+   ],
+   "answer": "A",
+   "explanation": "Swahid Diwas (Martyrs' Day) is observed on December 10 in Assam in memory of those killed during the six-year-long Assam Movement (1979–1985).",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-10-q6",
+   "question": "C. Rajagopalachari made constitutional history by serving in which of the following distinguished posts?",
+   "options": [
+    "First Chief Justice of Independent India",
+    "First Indian Governor-General of India",
+    "First Law Minister of Independent India",
+    "First Vice-President of Independent India"
+   ],
+   "answer": "B",
+   "explanation": "C. Rajagopalachari succeeded Lord Mountbatten to become the first and only Indian Governor-General of independent India (1948–1950).",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-10-q7",
+   "question": "Principle: An administrative order revoking institutional accreditation is invalid if made without statutory authority or without fair hearing.\nFacts: An education department strips a law council's regulatory status abruptly without statutory backing. Is the order legally sustainable?",
+   "options": [
+    "No, because administrative actions must strictly adhere to statutory jurisdiction and natural justice.",
+    "Yes, executive agencies possess unfettered discretionary power to derecognize bodies.",
+    "Yes, statutory procedures can be bypassed if the department deems it necessary.",
+    "No, unless the President explicitly approves the order beforehand."
+   ],
+   "answer": "A",
+   "explanation": "Under administrative law, any order revoking accreditation without statutory jurisdiction or observance of natural justice is ultra vires and invalid.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-10-q8",
+   "question": "Principle: Under Article 21, the right to life encompasses the right to a clean environment and sustainable livelihood.\nFacts: A public project transitions rural regions to solar energy, eliminating diesel pollution and lowering power costs. Does this advance Article 21?",
+   "options": [
+    "No, Article 21 is exclusively concerned with illegal detention and state arrest.",
+    "No, economic schemes cannot be evaluated under fundamental rights jurisprudence.",
+    "Yes, clean energy access promotes ecological wellbeing and a dignified livelihood.",
+    "Yes, but only if Parliament passes a specific constitutional amendment for solar power."
+   ],
+   "answer": "C",
+   "explanation": "The Supreme Court has expanded Article 21 to include clean environmental conditions, access to essential basic utilities, and dignified living.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-10-q9",
+   "question": "Select the option that gives the most appropriate synonym for 'PLUNDER' in the context of anti-corruption proceedings against public officials.",
+   "options": [
+    "Reparation",
+    "Embezzlement",
+    "Remuneration",
+    "Philanthropy"
+   ],
+   "answer": "B",
+   "explanation": "'Plunder' in legal and governance contexts refers to the widespread theft or corrupt misappropriation of public funds, akin to embezzlement.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-10-q10",
+   "question": "Identify the option that is the most accurate antonym for 'INOPPORTUNE'.",
+   "options": [
+    "Untimely",
+    "Disadvantageous",
+    "Propitious",
+    "Tenuous"
+   ],
+   "answer": "C",
+   "explanation": "'Inopportune' means occurring at an inconvenient or inappropriate time. Its direct antonym is 'propitious' or 'timely/advantageous'.",
+   "section": "English",
+   "difficulty": "Hard"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "A new start: on forming the next government in Israel",
+   "url": "https://www.thehindu.com/opinion/editorial/a-new-start-on-forming-the-next-government-in-israel/article71795769.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Stop the spread: on the Nipah cases in Telangana",
+   "url": "https://www.thehindu.com/opinion/editorial/stop-the-spread-on-the-nipah-cases-in-telangana/article71795751.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Seizing the opportunity: on India’s trade deals",
+   "url": "https://www.thehindu.com/opinion/editorial/seizing-the-opportunity-on-indias-trade-deals/article71791594.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "High and dry: On gig workers, social security",
+   "url": "https://www.thehindu.com/opinion/editorial/high-and-dry-on-gig-workers-social-security/article70470838.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tantalising hunt: on the elusive Vandalur tiger",
+   "url": "https://www.thehindu.com/opinion/editorial/tantalising-hunt-on-the-vandalur-tiger-t37/article71791724.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Vandalur tiger trail: Day-wise updates as massive search is on to capture the big cat near Chennai",
+   "url": "https://www.thehindu.com/news/cities/chennai/vandalur-tiger-escaped-key-day-wise-updates-massive-search-gfd-22-chennai/article71794899.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thirupparankundram dargah hearing LIVE: The flag-hoisting custom is multi-religious, says dargah's counsel",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-on-sikandar-badusah-dargah-dispute-on-decemeber-10-thirupparankundram/article71798412.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Telangana HC to hear PIL plea over land allotment to TPCC",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-hear-pil-plea-over-land-allotment-to-tpcc/article71796635.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "When Israeli raids in occupied West Bank homes kill",
+   "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
+   "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
+   "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
+   "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Is Lebanon’s political system reaching breaking point?",
+   "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+   "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's BSE suspends trading in shares of cash-strapped SpiceJet",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUJxZ0FDemI2emF6Q1pCRVRyMGFnbUFvODdTcDZOQVZWZkZ6Zks3aVJzeTVTUjAxNTJKeFhvQ1VHNTBjR3Myb1lOczlsaW9oVUpYRlZOdnZTZmM0Z20tR2VFVmVPeWYtanZGc216cDNZVmN4ZFZEd3VLWW5DUGJnYjdycEJ4alctQnFqUzRFeGpod1l0aFpIaGw1MUo5U2habmpiU1FINVU?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Nipah virus death toll in southern India rises to 5, states step up surveillance",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcWVQVDJ1dFBQYUhlRXQxT3FZQVgwSEc0Y0gwdHc2TWRLTWtHNFdhQ2NwT0FYT3hpdU1OV3YxanNNdjdIYnZuLVVfWlJFcHZLMHBVWnFKU0EzdVBrdHFmVHQ0bHR0ZHFzTk40ZGFxdHhBQkxFWDIxazE0NFNETWEzaE9kck1ueGZhQU54bHAtc3pfV2xnNlN2dzdXX0ZhVnQzVktRZWtzU016VmFjbkRELS1UaFh0RUxrb1ctNUZVT3pFSG81RERPT1p6TE1jQkRjR3ZsZm5SV1ZSYXctTnc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Authorities race to contain spread of Nipah virus in southern India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India regulator may dilute proposed insurance distribution reforms, industry sources say",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkFqMnhnV2RBcnNTTURxU0VBcEhPd1BUbEh4QVh6cllIS1RvVmxENmkzUUU1cW11WHVSZDhNOFBrWEE1R3NqcG1WSVpkOWZhUDVDbjJFV3JhSmJwd2pHV2wyWlFSOENUVGdHTXF5cW1mTFFDbTBjZGc3RkRXS1BaY2RKZGdtMHd3QUlqRTltMGZaU0tKVkFrX1ZhOTdFak83YnV1TV9RakxMMFdpQkxOZTBiUzljdHJHdGlxamRlQjA1MFEzdi0w?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Prime Minister pays tribute to martyrs of Assam Movement on Swahid Diwas",
+  "Prime Minister pays tribute to Shri C. Rajagopalachari",
+  "Prime Minister shares Sanskrit Subhashitam emphasizing on righteousness, selflessness and duty",
+  "Prime Minister's Departure Statement",
+  "From Disease Surveillance to Predictive Analytics: ICAR-NIVEDI Shares India's Expertise with Kenyan Delegation",
+  "Nearly 50 crore Indians move out of poverty in 12 years: New & Renewable Energy Minister",
+  "The Houthis launch a missile attack on the Kingdom Centre skyscraper in Riyadh, Saudi Arabia, damaging it and injuring 13 people.",
+  "One person is killed and another injured in an attempted drone attack on the helicopter of Colombian president Abelardo de la Espriella in Pasto, Nariño Department. The president is unharmed.",
+  "Samsung Electronics agrees to purchase American cooling systems manufacturer Modexus Solutions for US$14.5 billion (₩19.1 trillion) to expand its AI infrastructure business, in what would be the largest overseas acquisition by a South Korean company.",
+  "The Philippines' Sandiganbayan appellate court orders the arrest of senator Loren Legarda, her son, representative Leandro Leviste, and former energy secretary Alfonso Cusi on plunder charges involving alleged irregularities in government-awarded solar energy contracts worth ₱35.8 billion (US$557 million).",
+  "The United States Department of Education revokes the American Bar Association's status as the federally-recognized accrediting organization of law schools in the country.",
+  "Vice president Ignazio Cassis is elected president to succeed Parmelin."
+ ]
+}
