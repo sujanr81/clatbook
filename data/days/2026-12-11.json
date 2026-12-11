@@ -1,0 +1,726 @@
+{
+ "version": 1,
+ "date": "2026-12-11",
+ "summary": "Today's global developments feature major diplomatic, political, and strategic shifts. Prime Minister Narendra Modi paid a historic visit to the Czech Republic—the first by an Indian PM since 1993—elevating bilateral ties to a Strategic Partnership and signing accords in defence, energy, and secure mobility. In West Asia, Israel's Knesset elected former military chief Gadi Eisenkot as Prime Minister, unseating Benjamin Netanyahu. Canada announced the establishment of its first dedicated foreign espionage service to reduce intelligence dependence on the CIA. In the UK, a visa ban was imposed on Eritrean nationals over asylum disputes, while South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae. Finally, Uzbekistan's Javokhir Sindarov won the 2026 World Chess Championship.",
+ "motivation": "Leadership and global politics change quickly, but steady discipline wins. Today, make a three-column table of countries, new leaders, and key treaties covered; reviewing it regularly will make your static and dynamic recall effortless.",
+ "stories": [
+  {
+   "id": "2026-12-11-s1",
+   "headline": "India and Czech Republic Elevate Bilateral Ties to Strategic Partnership",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi held delegation-level discussions with Czech Prime Minister Andrej Babis in Prague.",
+    "Both nations decided to elevate their diplomatic engagement to the level of a Strategic Partnership.",
+    "A Comprehensive Joint Action Plan will be developed to outline future milestones across priority sectors.",
+    "The Czech Republic reaffirmed support for India's entry into the Nuclear Suppliers Group and permanent UNSC membership.",
+    "India was designated as the official Partner Country for the 2027 International Engineering Fair in Brno."
+   ],
+   "why_it_matters": "Enhances India's strategic reach in Central Europe and strengthens engagement with the European Union on critical supply chains.",
+   "static_link": "Article 51 of the Indian Constitution urges the State to foster international peace and maintain just relations between nations.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348115"
+   }
+  },
+  {
+   "id": "2026-12-11-s2",
+   "headline": "Prime Minister Modi Congratulates Newly Elected Israeli Prime Minister",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi extended formal congratulations to Gadi Eisenkot on becoming Prime Minister of Israel.",
+    "The leadership highlighted a shared commitment to advance the India-Israel Special Strategic Partnership.",
+    "Key focus areas between both countries continue to include defence cooperation, security, and regional stability.",
+    "Bilateral relations between India and Israel were formally upgraded to a strategic level during state visits in 2017.",
+    "Leadership transitions in Israel are closely watched by New Delhi due to key partnerships in technology and intelligence."
+   ],
+   "why_it_matters": "India-Israel relations are pivotal for defence procurement, counterterrorism collaboration, and the I2U2 minilateral framework.",
+   "static_link": "India officially recognized Israel in 1950 and established full diplomatic relations in 1992 during the P. V. Narasimha Rao administration.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348170"
+   }
+  },
+  {
+   "id": "2026-12-11-s3",
+   "headline": "Historic First Visit by an Indian Prime Minister to Czechia Since 1993",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Modi's visit marks the first by an Indian Prime Minister to the Czech Republic since its creation in 1993.",
+    "Both sides welcomed the conclusion of negotiations on the ambitious India-European Union Free Trade Agreement.",
+    "The leaders supported enhanced engagement with regional formats, including the Visegrad Four and Slavkov 3.",
+    "Bilateral trade between the two nations has more than doubled over the last five years.",
+    "The new agreement builds upon the previous Strategic Partnership on Innovation signed in January 2024."
+   ],
+   "why_it_matters": "Provides momentum to India-EU free trade negotiations and opens access to Central European advanced industrial technology.",
+   "static_link": "The Czech Republic and Slovakia peacefully separated on January 1, 1993, in an event widely termed the 'Velvet Divorce'.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348114"
+   }
+  },
+  {
+   "id": "2026-12-11-s4",
+   "headline": "India and Czechia Ink Bilateral Accords Across Defence, Energy and Railways",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Multiple MoUs and Letters of Intent were signed spanning environment, nuclear energy, healthcare, and sports.",
+    "A defence manufacturing pact was finalized between the Society of Indian Defence Manufacturers and Czech body AOBP.",
+    "Both governments signed a Declaration on Secure Mobility to ease lawful movement of professionals and students.",
+    "Specialised Joint Working Groups will be instituted for bilateral cooperation in mining and education.",
+    "Czech firms will participate in major Indian exhibitions including IMTEX 2027 in Bengaluru and IME 2027 in Kolkata."
+   ],
+   "why_it_matters": "Covers high-yield CLAT testing areas relating to bilateral treaties, defence industrial pacts, and bilateral mobility deals.",
+   "static_link": "The Global Centre for Nuclear Energy Partnership is an Indian nuclear training and research facility located in Haryana.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348111"
+   }
+  },
+  {
+   "id": "2026-12-11-s5",
+   "headline": "UK Imposes Entry Ban on Eritrean Nationals Over Asylum Repatriation",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "British Home Secretary Shabana Mahmood announced a complete entry ban on nationals from Eritrea.",
+    "The sanction was imposed because the Eritrean government refused to readmit failed asylum seekers.",
+    "The measure is tied to London's domestic efforts to curb irregular crossings across the English Channel.",
+    "Eritrea is located in the Horn of Africa, bordering Sudan, Ethiopia, Djibouti, and the Red Sea.",
+    "Immigration controls and diplomatic entry bars remain sovereign policy tools exercised under domestic law."
+   ],
+   "why_it_matters": "Relates directly to refugee law, state sovereignty over border control, and the principle of non-refoulement.",
+   "static_link": "The 1951 UN Refugee Convention and its 1967 Protocol govern the rights of refugees and states' legal obligations.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+   }
+  },
+  {
+   "id": "2026-12-11-s6",
+   "headline": "Gadi Eisenkot Elected Prime Minister of Israel Following Knesset Vote",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Former military chief Gadi Eisenkot assumed office as the new Prime Minister of Israel.",
+    "The appointment followed a narrow parliamentary vote in the Knesset that unseated Benjamin Netanyahu.",
+    "Eisenkot previously served as the Chief of the General Staff of the Israel Defense Forces.",
+    "The Knesset is Israel's unicameral national legislature comprising 120 elected members.",
+    "The political transition occurs amidst ongoing conflict and complex negotiations in West Asia."
+   ],
+   "why_it_matters": "Major political leadership changes in key geopolitical players frequently appear in CLAT international affairs sections.",
+   "static_link": "Israel follows a parliamentary democratic system without a single codified constitution, relying instead on Basic Laws.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+   }
+  },
+  {
+   "id": "2026-12-11-s7",
+   "headline": "Canada Establishes Dedicated Foreign Intelligence Service Under CSIS",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Canadian Prime Minister Mark Carney announced the creation of Canada's first dedicated foreign intelligence service.",
+    "The move broadens the mandate of the Canadian Security Intelligence Service to collect intelligence abroad.",
+    "The agency will focus on geopolitical developments and economic security interests overseas.",
+    "The policy seeks to reduce Canada's traditional operational reliance on the US Central Intelligence Agency.",
+    "Canada shares global intelligence through the multilateral Five Eyes alliance."
+   ],
+   "why_it_matters": "Pivotal for questions regarding global intelligence alliances, security frameworks, and geopolitical shifts.",
+   "static_link": "The Five Eyes intelligence alliance comprises the United States, the United Kingdom, Canada, Australia, and New Zealand.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+   }
+  },
+  {
+   "id": "2026-12-11-s8",
+   "headline": "South Korean Parliament Votes to Impeach Chief Justice Cho Hee-dae",
+   "category": "Polity",
+   "region": "International",
+   "notes": [
+    "The South Korean National Assembly passed an impeachment motion against Chief Justice Cho Hee-dae by 169 votes to 4.",
+    "The motion cited failure to protect judicial independence during the 2024 martial law turmoil.",
+    "Allegations also included irregularities in managing an election law trial against incumbent President Lee Jae Myung.",
+    "The impeachment resolution has now been sent to the Constitutional Court of Korea for final determination.",
+    "Under South Korean law, the Chief Justice's official powers are suspended pending the Constitutional Court's ruling."
+   ],
+   "why_it_matters": "Relevant for comparative constitutional questions on separation of powers, judicial independence, and presidential-judicial conflicts.",
+   "static_link": "In India, Supreme Court judges can be removed under Article 124(4) only on grounds of proved misbehaviour or incapacity.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+   }
+  },
+  {
+   "id": "2026-12-11-s9",
+   "headline": "Javokhir Sindarov Wins 2026 World Chess Championship Title",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "Uzbekistan's Grandmaster Javokhir Sindarov emerged victorious in the 2026 World Chess Championship.",
+    "Sindarov defeated defending Indian Grandmaster Gukesh Dommaraju with a final match score of 7.5 to 5.5.",
+    "With this victory, Sindarov became the 19th undisputed world champion in the history of classical chess.",
+    "Gukesh had made history in 2024 by becoming the youngest undisputed world chess champion.",
+    "The championship is conducted under the aegis of the International Chess Federation."
+   ],
+   "why_it_matters": "Major world titles, international sports trophies, and world chess champions are recurrent topics in competitive law entrances.",
+   "static_link": "The International Chess Federation (FIDE) was established in 1924 and is currently headquartered in Lausanne, Switzerland.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Javokhir Sindarov of Uzbekistan became the 19th undisputed World Chess Champion in 2026.",
+   "type": "Dynamic",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "FIDE, the governing body of world chess, was founded in Paris in 1924 and has its headquarters in Lausanne, Switzerland.",
+   "type": "Static",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "India and the Czech Republic elevated their bilateral relationship to a formal Strategic Partnership in December 2026.",
+   "type": "Dynamic",
+   "topic": "International Relations",
+   "verify": false
+  },
+  {
+   "fact": "The Visegrad Group (V4) is a Central European regional alliance comprising the Czech Republic, Hungary, Poland, and Slovakia.",
+   "type": "Static",
+   "topic": "International Groupings",
+   "verify": false
+  },
+  {
+   "fact": "Gadi Eisenkot was elected Prime Minister of Israel following a narrow confidence vote in the Knesset.",
+   "type": "Dynamic",
+   "topic": "International Politics",
+   "verify": false
+  },
+  {
+   "fact": "Israel's parliament, known as the Knesset, sits in Jerusalem and contains 120 members elected by party-list proportional representation.",
+   "type": "Static",
+   "topic": "Comparative Government",
+   "verify": false
+  },
+  {
+   "fact": "Canada decided to set up its first dedicated overseas foreign intelligence collection apparatus under CSIS.",
+   "type": "Dynamic",
+   "topic": "National Security",
+   "verify": false
+  },
+  {
+   "fact": "The UKUSA Agreement of 1946 laid the historical foundation for the Five Eyes multilateral intelligence-sharing alliance.",
+   "type": "Static",
+   "topic": "International Security",
+   "verify": false
+  },
+  {
+   "fact": "South Korea's National Assembly voted to impeach Supreme Court Chief Justice Cho Hee-dae over martial law handling.",
+   "type": "Dynamic",
+   "topic": "Comparative Law",
+   "verify": false
+  },
+  {
+   "fact": "Under Article 124(4) of the Indian Constitution, an address for judicial removal must be supported by a special majority in each House of Parliament.",
+   "type": "Static",
+   "topic": "Indian Constitution",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-11-l1",
+   "question": "Can Justice Verma be constitutionally removed from judicial office under the stated principle?",
+   "options": [
+    "Yes, because striking down an emergency order during public protests imperils state security and amounts to gross misbehaviour.",
+    "No, because judicial decisions delivered in good faith cannot be treated as misbehaviour simply because the legislature disagrees with the outcome.",
+    "Yes, because the elected legislative majority holds absolute sovereignty to dismiss any judge whose decisions obstruct governance.",
+    "No, because high court judges enjoy absolute constitutional immunity from removal under all circumstances."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, a judge cannot be removed or impeached merely because of bona fide judicial rulings or legal interpretations. Since the motion against Justice Verma was grounded solely on displeasure with his judgment rather than proven corruption or gross personal misconduct, removal is legally impermissible.",
+   "title": "Independence of the Judiciary and Impeachment Grounds",
+   "area": "Constitutional Law",
+   "principle": "Judicial independence demands that a judge cannot be removed or impeached simply on the basis of bona fide judicial decisions or disagreements in statutory interpretation. Removal is permissible solely when proved misbehaviour, gross institutional incapacity, or established corruption is demonstrated through proper constitutional procedure.",
+   "facts": "Justice Verma of the High Court delivered a judgment invalidating an executive emergency order promulgated during public protests, finding it disproportionate. Displeased with the verdict, the parliamentary majority moved an impeachment motion against Justice Verma, asserting that invalidating executive emergency measures during unrest constitutes gross misbehaviour, without presenting any evidence of corruption or personal bias.",
+   "context": "Reflects the controversies surrounding the impeachment of South Korea's Supreme Court Chief Justice by the legislature over judicial decisions and independence.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348115"
+   }
+  },
+  {
+   "id": "2026-12-11-l2",
+   "question": "Will Tariq succeed in compelling Country Alpha to allow his entry under the stated principle?",
+   "options": [
+    "Yes, because state sanctions cannot penalize private citizens who have personally complied with hotel booking norms.",
+    "Yes, because international law recognizes an unrestricted fundamental right for every individual to travel abroad.",
+    "No, because Alpha possesses sovereign discretion to regulate alien entry in the absence of a binding treaty duty requiring admission.",
+    "No, but only if Country Beta formally accedes to Alpha's executive order within a reasonable time frame."
+   ],
+   "answer": "C",
+   "explanation": "According to the principle, a sovereign state has an inherent, discretionary right to admit or refuse entry to foreign nationals unless constrained by a specific, binding treaty obligation. Because Tariq holds no treaty-based right of admission, Country Alpha has full sovereign authority to exclude him.",
+   "title": "Sovereign Discretion in the Regulation of Aliens",
+   "area": "International Law",
+   "principle": "Every sovereign state possesses the inherent, discretionary authority to control its borders and deny entry or issue visas to foreign nationals, unless it has bound itself to admit them under a specific, enforceable international treaty obligation.",
+   "facts": "Country Alpha faced non-cooperation from Country Beta regarding the return of unauthorized migrants. In response, Alpha passed an executive order barring all citizens of Beta from entering Alpha's borders. Tariq, a private citizen of Beta who held hotel bookings in Alpha but had no existing visa or bilateral treaty right guaranteeing entry, brought a legal challenge claiming that Alpha's blanket national ban violates his right to international travel.",
+   "context": "Draws directly upon the UK's decision to ban Eritrean citizens from entry following disputes over the repatriation of failed asylum seekers.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348170"
+   }
+  },
+  {
+   "id": "2026-12-11-l3",
+   "question": "Can foreign State X successfully claim sovereign immunity against Apex Locomotives' claim for breach of contract?",
+   "options": [
+    "Yes, because all state ministries are organs of the sovereign and retain complete immunity irrespective of the nature of the transaction.",
+    "No, because railway contracts are related to public utility and therefore automatically exempt from private contract principles.",
+    "Yes, because private domestic companies can never enforce monetary decrees against foreign sovereigns without their prior written consent.",
+    "No, because the dispute arises out of a purely commercial purchase agreement for which sovereign immunity is legally unavailable."
+   ],
+   "answer": "D",
+   "explanation": "Under the principle of restrictive sovereign immunity, immunity does not extend to disputes arising from purely commercial or trade transactions. Because State X entered into a commercial purchase agreement for railway engines with a commercial firm, it cannot claim immunity to shield itself from a breach of contract claim.",
+   "title": "Restrictive Sovereign Immunity in Commercial Transactions",
+   "area": "Contract Law",
+   "principle": "Under the doctrine of restrictive sovereign immunity, a foreign state or its public department cannot claim immunity from the jurisdiction of local courts in lawsuits arising directly out of purely commercial or trade transactions entered into with commercial entities.",
+   "facts": "The Ministry of Transport of foreign State X entered into a written commercial agreement with Apex Locomotives, a private manufacturing company in India, for the purchase of fifty railway engines. After Apex Locomotives delivered the engines, State X refused to remit payment and claimed sovereign immunity, asserting that a foreign ministry can never be sued in local domestic courts.",
+   "context": "Relevant to state-backed commercial contracts and bilateral industry partnerships, such as the defence and railway agreements inked between India and the Czech Republic.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348114"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Diplomatic Extortion at the Border: Why Blanket Travel Bans Fail",
+  "passage": [
+   "The British government's decision to institute a sweeping entry ban on all Eritrean nationals—prompted by Asmara's recalcitrant refusal to repatriate its citizens whose asylum petitions were rejected—marks a contentious escalation in immigration enforcement. By transforming diplomatic frustration into punitive visa restrictions, Westminster seeks to compel sovereign cooperation. However, this coercive manoeuvre conflates legitimate state sovereignty with collective retribution, establishing a deeply troubling precedent in contemporary international relations.",
+   "Proponents of the embargo contend that border control is the quintessential hallmark of sovereign authority. When origin countries deliberately stonewall repatriation mechanisms, destination states are left with limited leverage to deter unauthorised channel crossings and dismantle human smuggling networks. Under this realist framework, imposing blanket diplomatic costs is seen not as malice, but as necessary geopolitical brinkmanship to uphold the rule of law. If a foreign regime externalises its governance failures and refuses customary obligations to receive its own populace, punitive immigration curbs ostensibly provide the sharpest non-military instrument to compel bilateral compliance.",
+   "Yet, this utilitarian calculation collaterally harms the innocent and disregards humanitarian imperatives. Eritrea remains one of the world's most repressive autocracies, where indefinite national service and systemic human rights abuses drive thousands into perilous flight. To punish ordinary dissidents, students, and vulnerable families for the obstinacy of an authoritarian regime in Asmara is an egregious abdication of moral duty. Such indiscriminate bans violate the foundational spirit of the 1951 Refugee Convention, which prohibits penalising vulnerable populations based on national origin or diplomatic disputes between sovereign states.",
+   "Moreover, weaponising entry curbs rarely yields the desired geopolitical capitulation. Authoritarian regimes are notoriously indifferent to the mobility rights of their citizens; indeed, dictatorships often welcome restrictions that trap dissidents within their borders. Consequently, collective travel bans do little to alter the behaviour of despots while severely eroding the liberal democratic credentials of the states enacting them. Immigration policy must not degenerate into diplomatic extortion that tramples individual dignity under the banner of border security."
+  ],
+  "central_argument": "Imposing blanket travel bans on foreign nationals to penalise their non-cooperative government constitutes unjust collective punishment that fails to deter authoritarian regimes and compromises humanitarian commitments.",
+  "arguments_for": [
+   "States possess sovereign prerogatives to manage borders and enforce reciprocal repatriation agreements.",
+   "Coercive visa bans provide essential diplomatic leverage against states deliberately flouting migration protocols.",
+   "Restricting entry deters irregular crossings and breaks the economic business model of human smuggling cartels."
+  ],
+  "counterpoints": [
+   "Blanket entry restrictions unjustly punish innocent asylum seekers and citizens for the actions of a brutal dictatorship.",
+   "Coercive visa bars violate the humanitarian ethos and individualised protections enshrined in international refugee conventions.",
+   "Authoritarian regimes are largely indifferent to the overseas mobility of their citizens, making such bans geostrategically futile."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Collective retribution - Punishing an entire community or nationality for the acts or policies of a government.",
+   "Sovereign prerogative - The exclusive, internationally recognised authority of an independent state to govern its borders.",
+   "Geopolitical brinkmanship - Pushing diplomatic or strategic tensions to extreme limits to coerce an adversary into submission.",
+   "Repatriation - The official return of individuals to their country of origin or citizenship.",
+   "Utilitarian calculation - An approach that prioritises practical expediency or aggregate utility over ethical and human rights considerations."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-11-r1",
+    "question": "Which of the following best expresses the primary claim advanced by the author in the passage?",
+    "options": [
+     "Immigration bans are the most potent non-military weapon to compel rogue states to respect customary international law.",
+     "Blanket entry curbs amount to collective punishment that betrays humanitarian values without successfully coercing autocracies.",
+     "The British government should suspend all diplomatic relations with Eritrea until human trafficking across the English Channel halts.",
+     "Sovereign destination countries bear no obligation to observe the 1951 Refugee Convention during severe immigration crises."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that penalising ordinary citizens for their government's obstinacy is an unjust collective punishment that erodes democratic values without altering despots' behaviour."
+   },
+   {
+    "id": "2026-12-11-r2",
+    "question": "Based on the passage, why are blanket travel bans largely ineffective against autocratic regimes?",
+    "options": [
+     "Dictatorships are unbothered by visa curbs because restricting citizen mobility can actually assist them in containing dissidents.",
+     "Autocratic governments immediately retaliate by expelling international humanitarian aid workers and shutting down embassies.",
+     "The 1951 Refugee Convention imposes heavy economic penalties on any destination country that initiates visa sanctions.",
+     "Most asylum seekers voluntarily choose repatriation once transit routes across the English Channel are heavily fortified."
+    ],
+    "answer": "A",
+    "explanation": "Paragraph 4 explicitly notes that authoritarian regimes are indifferent to their citizens' mobility and often welcome curbs that keep dissenters trapped inside their borders."
+   },
+   {
+    "id": "2026-12-11-r3",
+    "question": "The author's attitude towards the British policy of barring all Eritrean nationals can best be described as:",
+    "options": [
+     "Resigned and fatalistic",
+     "Objective and celebratory",
+     "Reprobative and reproachful",
+     "Detached and ambivalent"
+    ],
+    "answer": "C",
+    "explanation": "The author uses words like 'egregious abdication of moral duty', 'diplomatic extortion', and 'collective retribution', displaying a clearly reproachful and reprobative (critical) stance."
+   },
+   {
+    "id": "2026-12-11-r4",
+    "question": "In the context of the second paragraph, what does the word 'stonewall' most nearly mean?",
+    "options": [
+     "Systematically obstruct and delay cooperation",
+     "Construct physical fortifications along frontiers",
+     "Financially sponsor trans-border maritime trade",
+     "Completely collapse under external economic sanctions"
+    ],
+    "answer": "A",
+    "explanation": "To 'stonewall' in this context means to deliberately refuse to cooperate, obstruct procedures, or stall bilateral repatriation mechanisms."
+   },
+   {
+    "id": "2026-12-11-r5",
+    "question": "Which unstated assumption underpins the proponents' argument mentioned in the second paragraph?",
+    "options": [
+     "Eritrea possesses a robust democratic judiciary capable of defending returning migrants from domestic retaliation.",
+     "Denying visas to ordinary citizens creates enough domestic friction to force foreign leaders into changing state policy.",
+     "International maritime laws permit complete military blockades of refugee boats navigating international waters.",
+     "Human smuggling networks cannot function without direct financial subsidies from origin country governments."
+    ],
+    "answer": "B",
+    "explanation": "Proponents assume that inflicting diplomatic and mobility costs through blanket bans exerts meaningful leverage to compel the origin regime to comply with international obligations."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Recalcitrant",
+   "meaning": "Stubbornly refusing to obey authority, orders, or discipline.",
+   "pos": "Adjective",
+   "sentence": "The ministry faced a recalcitrant regime that rejected all formal requests for citizen repatriation.",
+   "synonyms": "defiant, obstinate, uncooperative, intractable",
+   "antonyms": "compliant, amenable, cooperative, yielding"
+  },
+  {
+   "word": "Conflate",
+   "meaning": "To combine or blend two or more distinct concepts into one, often erroneously.",
+   "pos": "Verb",
+   "sentence": "Policy analysts warn that governments must not conflate legitimate border security with collective retribution.",
+   "synonyms": "fuse, merge, confound, equate",
+   "antonyms": "differentiate, separate, distinguish, decouple"
+  },
+  {
+   "word": "Brinkmanship",
+   "meaning": "The practice of pursuing a dangerous policy to the limits of safety before stopping.",
+   "pos": "Noun",
+   "sentence": "The ongoing visa standoff reflects high-stakes geopolitical brinkmanship between the two nations.",
+   "synonyms": "hazard, confrontation, escalation, posturing",
+   "antonyms": "pacification, conciliation, compromise, moderation"
+  },
+  {
+   "word": "Abdication",
+   "meaning": "A failure or refusal to fulfil an accepted responsibility or duty.",
+   "pos": "Noun",
+   "sentence": "Refusing humanitarian asylum to dissidents fleeing persecution represents a total abdication of legal obligations.",
+   "synonyms": "renunciation, abandonment, dereliction, surrender",
+   "antonyms": "assumption, acceptance, fulfilment, undertaking"
+  },
+  {
+   "word": "Egregious",
+   "meaning": "Outstandingly bad, shocking, or flagrant.",
+   "pos": "Adjective",
+   "sentence": "The court ruled that the prolonged arbitrary detention was an egregious breach of fundamental rights.",
+   "synonyms": "atrocious, flagrant, outrageous, abhorrent",
+   "antonyms": "admirable, insignificant, commendable, trivial"
+  },
+  {
+   "word": "Capitulation",
+   "meaning": "The act of surrendering or yielding to an opponent's demands.",
+   "pos": "Noun",
+   "sentence": "Western sanctions rarely yield swift diplomatic capitulation from deeply entrenched dictators.",
+   "synonyms": "surrender, submission, concession, acquiescence",
+   "antonyms": "defiance, resistance, intransigence, perseverance"
+  },
+  {
+   "word": "Stonewall",
+   "meaning": "To delay, obstruct, or impede a discussion or process through uncooperativeness.",
+   "pos": "Verb",
+   "sentence": "Foreign officials attempted to stonewall the bilateral inquiry by withholding flight departure records.",
+   "synonyms": "filibuster, stall, hinder, obstruct",
+   "antonyms": "facilitate, expedite, aid, advance"
+  },
+  {
+   "word": "Retribution",
+   "meaning": "Punishment inflicted on someone as vengeance for a wrong or criminal act.",
+   "pos": "Noun",
+   "sentence": "Imposing sweeping travel curbs against innocent civilians constitutes collective retribution.",
+   "synonyms": "reprisal, retaliation, vengeance, recompense",
+   "antonyms": "forgiveness, clemency, pardon, leniency"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-11-q1",
+   "question": "Which historic milestone was marked during Prime Minister Narendra Modi's official visit to the Czech Republic in December 2026?",
+   "options": [
+    "First visit by an Indian Prime Minister since the Czech Republic's establishment in 1993",
+    "The permanent accession of the Czech Republic to the BRICS strategic partnership council",
+    "The complete free movement agreement between Indian IT professionals and Central Europe",
+    "The final ratification of India's permanent membership in the UN Security Council"
+   ],
+   "answer": "A",
+   "explanation": "Czech PM Andrej Babiš welcomed PM Modi on the first-ever visit by an Indian Prime Minister to the Czech Republic since its establishment in 1993.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-11-q2",
+   "question": "Who was elected as the Prime Minister of Israel in December 2026, succeeding Benjamin Netanyahu following a vote in the Knesset?",
+   "options": [
+    "Yair Lapid",
+    "Gadi Eisenkot",
+    "Benny Gantz",
+    "Naftali Bennett"
+   ],
+   "answer": "B",
+   "explanation": "Former military chief Gadi Eisenkot became Prime Minister of Israel after ousting Benjamin Netanyahu in a Knesset vote.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-11-q3",
+   "question": "Why did Canadian Prime Minister Mark Carney announce the establishment of Canada's first foreign intelligence service?",
+   "options": [
+    "To enforce immigration sanctions against Latin American trade blocs",
+    "To replace the domestic police forces in all major Canadian provinces",
+    "To gather intelligence abroad and decrease reliance on the US CIA",
+    "To directly administer Commonwealth diplomatic affairs in Europe"
+   ],
+   "answer": "C",
+   "explanation": "Canada established its foreign intelligence mandate under CSIS to gather foreign intelligence independently and reduce reliance on the CIA.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-11-q4",
+   "question": "Who emerged victorious in the World Chess Championship 2026 after defeating Gukesh Dommaraju by a score of 7½-5½?",
+   "options": [
+    "Ding Liren",
+    "Alireza Firouzja",
+    "Nodirbek Abdusattorov",
+    "Javokhir Sindarov"
+   ],
+   "answer": "D",
+   "explanation": "Javokhir Sindarov defeated Gukesh Dommaraju 7.5-5.5 to become the 19th undisputed World Chess Champion in 2026.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-11-q5",
+   "question": "The 'Visegrad Group' (V4), a Central European cultural and political alliance referenced in recent diplomatic talks, includes which nations?",
+   "options": [
+    "Czech Republic, Poland, Hungary, and Slovakia",
+    "Austria, Czech Republic, Slovenia, and Croatia",
+    "Germany, Poland, Czech Republic, and Hungary",
+    "Romania, Bulgaria, Hungary, and Slovakia"
+   ],
+   "answer": "A",
+   "explanation": "The Visegrad Group (V4) comprises four Central European states: Czech Republic, Poland, Hungary, and the Slovak Republic.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-11-q6",
+   "question": "In the Israeli constitutional framework, what is the official name of the unicameral national legislature?",
+   "options": [
+    "Sejm",
+    "Knesset",
+    "Bundestag",
+    "Diet"
+   ],
+   "answer": "B",
+   "explanation": "The unicameral national legislature of Israel is the Knesset, located in Jerusalem.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-11-q7",
+   "question": "Principle: A judge of a superior court can only be removed on grounds of proven misbehaviour or incapacity through a constitutionally defined process.\nFact: Parliament passes a motion to impeach a judge over political disagreement on an election ruling. Is this constitutional?",
+   "options": [
+    "Yes, Parliament holds sovereign supremacy over all judicial decisions without limitation.",
+    "Yes, as long as a simple majority of members present and voting ratify the resolution.",
+    "No, judicial removal requires proved misbehaviour or incapacity, not mere political dispute.",
+    "No, superior court judges enjoy lifetime tenure and can never be impeached by Parliament."
+   ],
+   "answer": "C",
+   "explanation": "Superior court judges cannot be removed for political disagreements; removal requires proved misbehaviour or incapacity following rigorous constitutional procedure.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-11-q8",
+   "question": "Principle: The principle of non-refoulement forbids expelling refugees to territories where their lives or freedoms would be threatened.\nFact: State X deports a failed asylum claimant to a nation notorious for torture, citing national visa quarrels. Did State X violate this rule?",
+   "options": [
+    "No, because the claimant's country refused to participate in normal diplomatic negotiations.",
+    "No, because states hold unlimited discretion to repatriate any non-citizen at will.",
+    "Yes, but only if the claimant had already acquired full permanent citizenship in State X.",
+    "Yes, returning someone to face potential torture or threats to life violates non-refoulement."
+   ],
+   "answer": "D",
+   "explanation": "Non-refoulement applies whenever an individual faces genuine threats of torture or persecution upon return, irrespective of bilateral diplomatic quarrels.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-11-q9",
+   "question": "Identify the word that is most nearly SYNONYMOUS with 'ostensibly' as used in formal political discourse:",
+   "options": [
+    "Apparently",
+    "Conclusively",
+    "Secretly",
+    "Inevitably"
+   ],
+   "answer": "A",
+   "explanation": "'Ostensibly' means stated or appearing to be true on the surface, but not necessarily so; its closest synonym is 'apparently'.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-11-q10",
+   "question": "Choose the word that is most nearly OPPOSITE in meaning to 'recalcitrant':",
+   "options": [
+    "Obdurate",
+    "Compliant",
+    "Fractious",
+    "Truculent"
+   ],
+   "answer": "B",
+   "explanation": "'Recalcitrant' denotes uncooperative or defiant behaviour; 'compliant' means yielding, submissive, or willing to conform, which is its opposite.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Symbol of syncretism: on the Court interim order and Thiruppurankundram",
+   "url": "https://www.thehindu.com/opinion/editorial/symbol-of-syncretism-on-the-court-interim-order-and-thiruppurankundram/article71800012.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Turbulent skies: On the SpiceJet crisis",
+   "url": "https://www.thehindu.com/opinion/editorial/turbulent-skies-on-the-spicejet-crisis/article71800073.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty",
+   "url": "https://www.thehindu.com/opinion/editorial/covenant-of-water-on-india-bangladesh-and-the-ganga-water-treaty/article71783825.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Telangana Nipah | Samples from bats sent for tests; cases only in Jagtial, Karimnagar",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-nipah-samples-from-bats-sent-for-tests-cases-only-in-jagtial-karimnagar/article71803216.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Kuki organisations oppose Manipur CM’s proposed visit to Churachandpur",
+   "url": "https://www.thehindu.com/news/national/manipur/kuki-organisations-oppose-manipur-cms-proposed-visit-to-churachandpur/article71803211.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Madras High Court dismisses as withdrawn PIL against Tamil Nadu’s new Secretariat complex at Pattinapakkam",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-dismisses-as-withdrawn-pil-against-tamil-nadu-new-assembly-secretariat-complex-at-pattinapakkam/article71802842.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "CPI(M) protests against price rise across Andhra Pradesh, seeks 14 items in ration shops",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-protests-against-price-rise-across-andhra-pradesh-seeks-14-items-in-ration-shops/article71799193.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tamil Nadu Ministers, fishers meet over proposed Secretariat at Pattinapakkam",
+   "url": "https://www.thehindu.com/news/cities/chennai/ministers-fishers-meet-over-proposed-secretariat-at-foreshore-estate/article71796723.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US chip controls are alienating allies rather than containing China",
+   "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+   "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+   "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+   "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Thousands of migrant children were detained in Europe, some alone",
+   "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India deploys drones, elephants and special forces in the hunt for an escaped tiger",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQURXdTRBdnNuWDNtdFFwUm9DY3pudzlCaHhMUFdBbVR1YjJHalc4WXlZTDBEalRUV0ZyX2NUdF96UkZScTV4V3A3bXQ3dDNKWjI2dkJJNHRYQVgtc1dPU1I5ODl2N0s0YkxlR0YzQ1pmUDV3ZXR6eFNZY0RnMUpObXh0M09ESWV2R3I1UUFBazZla2FRbUswMGRMZnUwbVVwcVB3WDlldDcxOXZBTGc3R3BZWS1VQlpJMlZZM2kxbzVyZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVjNGbVl3dGVSV2R6MGU4ZmJOOHdNTThlVGpnaDQ4VklBd25VQlp3Mi1SLWNDV3hfZ2o1b3FXQXBXdno4aU9CZkp3Q2JoM2ZZNkJRelltOUszZXZBVFkxYV9xZ0xpT01mYVRBRklCUk1xaHpGaklqSEV4X3BPZFRsVlVoYlpUUThiczVxcVBERGM4Vi1Dam1mTGxBUWVxTnpnblNRWUZKVm1ZbnFpa3E1RDJjWkp1OWF2Yy10TmNGNlFzUGs?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Uzbekistan's Sindarov beats Gukesh to win world title",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbVpCc1lOSUZoTjBhMjdfazc1NjhIdmJVczJzN1hsSUhWZHhmdThCbFFLT01ySS0xdk9IWnZMUjI0NnRzUHFNQ3F3RmZNQXdWN0JEY296UW9waFg2ZmlOOGpUcXVWYURoT2RQTVhBbHJnVGZOdE5iUlBITEdVeHNzWU9tWVdfWldwdnlwSGFYVF9Gekl1MFp3YW5xWXN0NDdOQkJ0MUNVX2RhT2JL?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Chess.com backs commentators after racist allegations",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWi1NLW1UOXVWSGNldHFzOFZSWmh0UUhvdjY4SGZaVEZ2OTZfWFZrQmJuVjZSY3VHaUVRLV9TN29lYktJQVQ2RFZyTHVnZWlINEZQQ0JGYm96S3ZsbTBMbWc0aTNMN0FwVUw3QVRlTDlFSjlfeGZfbUhTTHI2V09zQno0cXYyb3hJNVNfR051cXJZLWQwWmx5OXpPd2otRDl5ZlBj?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India market regulator probing SpiceJet over possible disclosure violations, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Prime Minister meets with Prime Minister of the Czech Republic",
+  "Prime Minister congratulates Mr. Gadi Eisenkot on becoming the Prime Minister of Israel",
+  "India-Czech Republic Joint Statement",
+  "List of Outcomes: Visit of the Prime Minister of India to the Czech Republic",
+  "British home secretary Shabana Mahmood bans Eritrean nationals from entering the UK after the Eritrean government refused to take back failed asylum seekers.",
+  "Gadi Eisenkot becomes prime minister of Israel, ousting Benjamin Netanyahu in a narrow vote in the Knesset.",
+  "Canadian prime minister Mark Carney announces the establishment of Canada's first foreign intelligence service, expanding the Canadian Security Intelligence Service's mandate to gather intelligence abroad on geopolitical and economic matters and reduce dependence on the United States' Central Intelligence Agency.",
+  "The South Korean National Assembly votes 169–4 to impeach the Chief Justice of the Supreme Court Cho Hee-dae due to various allegations such as failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities regarding the handling of an election law case against then-presidential candidate and incumbent president Lee Jae Myung.",
+  "Javokhir Sindarov defeats Gukesh Dommaraju to win the World Chess Championship with the score 7½-5½, becoming the 19th undisputed chess world champion."
+ ]
+}
