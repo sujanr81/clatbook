@@ -1,0 +1,809 @@
+{
+ "version": 1,
+ "date": "2026-12-13",
+ "summary": "Today's developments were headlined by the historic conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA) during Prime Minister Narendra Modi's official visit to Ottawa. The landmark agreement aims to expand two-way trade to CAD 70 billion by 2030, with Canada eliminating tariffs on over 97% of tariff lines. Alongside CEPA, 21 strategic bilateral arrangements covering defense cooperation, counter-terrorism, and critical minerals were established. Nationally, India observed the 25th anniversary of the 2001 Parliament attack, paying tribute to nine martyrs. On the global front, an oil tanker was struck by a mine in the Strait of Hormuz, an explosion devastated a Serbian munitions factory, and Belgium's Prime Minister resigned amid budget deadlocks.",
+ "motivation": "Consistency turns complex international agreements into second nature. Review treaty frameworks like CEPA methodically today, noting tariff timelines and constitutional treaty-making powers under Article 253.",
+ "stories": [
+  {
+   "id": "2026-12-13-s1",
+   "headline": "PM Modi Meets Canadian Governor General Louise Arbour at Rideau Hall",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi held a bilateral meeting with Canadian Governor General Louise Arbour at Rideau Hall in Ottawa.",
+    "The leaders acknowledged shared democratic roots, parliamentary governance traditions, and societal diversity.",
+    "Both dignitaries welcomed the breakthrough conclusion of the India-Canada CEPA negotiations.",
+    "Discussions emphasized the Indian diaspora serving as a vital living bridge between the two countries.",
+    "This marks a significant diplomatic thaw and high-level re-engagement between New Delhi and Ottawa."
+   ],
+   "why_it_matters": "High-level bilateral engagements restore diplomatic stability and foster economic and diaspora partnerships essential for India's foreign policy.",
+   "static_link": "Under Canada's constitutional monarchy, the Governor General represents the British monarch as the federal viceregal representative, analogous to the President of India as nominal executive.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348958"
+   }
+  },
+  {
+   "id": "2026-12-13-s2",
+   "headline": "India and Canada Elevate Ties with 21 Agreements During PM Modi's Visit",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Modi completed a landmark official visit to Canada from 11 to 12 December 2026 upon Prime Minister Mark Carney's invitation.",
+    "This bilateral visit came after an eleven-year interval since Prime Minister Modi's last visit to Canada in 2015.",
+    "Both nations decided to institutionalize annual prime-ministerial summits to be hosted alternatively.",
+    "A total package of 21 agreements spanning defence, customs, security, critical minerals, and space was concluded.",
+    "The leaders declared 2027 as the India-Canada Year of Culture to mark the 80th anniversary of diplomatic relations."
+   ],
+   "why_it_matters": "Strengthening institutional bilateral frameworks and establishing annual summits are crucial topics for international relations and global grouping questions in CLAT.",
+   "static_link": "Diplomatic ties between India and Canada were officially initiated in 1947; Raisina Dialogue is India's flagship multilateral conference on geopolitics organized by MEA and ORF.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348957"
+   }
+  },
+  {
+   "id": "2026-12-13-s3",
+   "headline": "Key Strategic Outcomes and Agreements Signed During India-Canada Summit",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Key pacts included a Defence Cooperation Arrangement and an Agreement on Protection of Classified Information.",
+    "A Joint Security Task Force was formed targeting transnational organized crime, terror financing, and narcotics smuggling.",
+    "Canada was invited to station an official Liaison Officer at the Information Fusion Centre – Indian Ocean Region (IFC-IOR) in Gurugram.",
+    "The Nuclear Cooperation Working Group was upgraded to National Security Advisor (NSA) level oversight.",
+    "ISRO and the Canadian Space Agency signed a Letter of Intent alongside migration and mobility facilitation accords."
+   ],
+   "why_it_matters": "Defence pacts, maritime domain awareness liaisons (IFC-IOR), and intelligence-sharing frameworks are vital areas of contemporary international security testing.",
+   "static_link": "The IFC-IOR was established by India in 2018 in Gurugram, Haryana, to strengthen maritime security and real-time information-sharing across the Indian Ocean.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348956"
+   }
+  },
+  {
+   "id": "2026-12-13-s4",
+   "headline": "Nation Observes 25th Anniversary of 2001 Parliament Terrorist Attack",
+   "category": "Polity",
+   "region": "India",
+   "notes": [
+    "India observed the 25th anniversary of the audacious terrorist assault on the Parliament building carried out on 13 December 2001.",
+    "Vice-President C.P. Radhakrishnan, Lok Sabha Speaker Om Birla, and political leaders across parties paid solemn homage.",
+    "The 2001 attack claimed the lives of nine security and parliamentary personnel who repelled the armed terrorists.",
+    "Among those martyred was Constable Kamlesh Kumari of the CRPF, who was posthumously awarded the Ashoka Chakra.",
+    "A voluntary blood donation drive was held on the Parliament premises to honor the supreme sacrifice of the personnel."
+   ],
+   "why_it_matters": "National security milestones and martyrs are standard CLAT static and dynamic awareness questions, intersecting with national antiterror legislation.",
+   "static_link": "Following the 2001 attack, India enacted the Prevention of Terrorism Act (POTA), 2002, which was subsequently repealed in 2004.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Rajya Sabha Secretariat",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349005"
+   }
+  },
+  {
+   "id": "2026-12-13-s5",
+   "headline": "India and Canada Conclude Landmark CEPA Free Trade Negotiations",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "Negotiations for the India-Canada Comprehensive Economic Partnership Agreement (CEPA) concluded after seven intensive rounds.",
+    "The agreement targets expanding two-way merchandise and services trade to CAD 70 billion (INR 4.65 lakh crore) by 2030.",
+    "Canada will eliminate tariffs across 97.77% of tariff lines, encompassing 99.64% of Indian export trade value.",
+    "Indian labour-intensive sectors including textiles, leather, footwear, gems, and jewellery will secure duty-free access.",
+    "Core national sensitivities were ring-fenced, protecting India's domestic dairy and agriculture and Canadian supply management."
+   ],
+   "why_it_matters": "Free Trade Agreements (FTAs/CEPAs) are high-yield CLAT topics, specifically tariff coverage percentages, targeted timelines, and export impacts.",
+   "static_link": "Under Article XXIV of the General Agreement on Tariffs and Trade (GATT) within the WTO, member nations can enter regional trade pacts provided duties are eliminated on substantially all trade.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Commerce & Industry",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348984"
+   }
+  },
+  {
+   "id": "2026-12-13-s6",
+   "headline": "Commerce Ministers of India and Canada Issue Joint Statement on CEPA",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "Indian Commerce Minister Piyush Goyal and Canadian International Trade Minister Maninder Sidhu formally issued the joint declaration.",
+    "Negotiations were wrapped up within nine months, having officially started under Terms of Reference signed in March 2026.",
+    "The treaty provides predictable legal rules for digital trade, sanitary and phytosanitary (SPS) norms, and foreign direct investment.",
+    "The trade agreement will officially be signed in 2027 following domestic legal scrubbing and procedural approvals.",
+    "It aims to build secure supply chains across energy, industrial machinery, pharmaceuticals, and critical minerals."
+   ],
+   "why_it_matters": "Understanding bilateral ministerial agreements helps candidates grasp the procedural journey of international treaties from negotiation to ratification.",
+   "static_link": "Under Article 253 of the Constitution of India, Parliament has the exclusive power to legislate for implementing international treaties and agreements.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Commerce & Industry",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348952"
+   }
+  },
+  {
+   "id": "2026-12-13-s7",
+   "headline": "Government Roadmap Outlines India's Potential in Global Care Economy",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "The Union Budget 2026-27 set an ambitious target of training 1.5 lakh caregivers to address international and local demands.",
+    "The global care economy encompasses both paid and unpaid health, child, and elder-care services.",
+    "Demographic shifts show low- and middle-income nations hold 760 million youth, while developed nations face rapidly ageing populations.",
+    "By 2050, lower-middle-income countries are projected to house 69% of the global youth population.",
+    "Formal certification and standardized training are targeted to lift female labour force participation and ensure safe overseas mobility."
+   ],
+   "why_it_matters": "Socio-economic policies focusing on demographic dividends, women empowerment, and the care economy are frequently tested in CLAT comprehension passages.",
+   "static_link": "Article 42 of the Directive Principles of State Policy directs the State to secure just and humane conditions of work and maternity relief.",
+   "verify": false,
+   "source": {
+    "name": "PIB · PIB Backgrounder",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348968"
+   }
+  },
+  {
+   "id": "2026-12-13-s8",
+   "headline": "Oil Supertanker Crippled by Naval Mine Blast in Southern Strait of Hormuz",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "An oil supertanker transporting more than two million barrels of crude was struck by a naval mine in the Strait of Hormuz.",
+    "The explosion triggered fires and extensive engine damage, forcing the crew to abandon ship.",
+    "Iranian authorities asserted that the vessel was navigating an unauthorized maritime shipping channel when hit.",
+    "The incident escalated security risks along one of the planet's most critical maritime petroleum transit chokepoints.",
+    "Global crude markets experienced immediate volatility due to heightened regional naval friction."
+   ],
+   "why_it_matters": "Geopolitical chokepoints and maritime security issues frequently appear in the GK and current affairs segments of law entrance exams.",
+   "static_link": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and the Arabian Sea, handling approximately one-fifth of global petroleum consumption.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  },
+  {
+   "id": "2026-12-13-s9",
+   "headline": "Ongoing Military Strikes Cause Casualties Across Khan Younis and Jabalia",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Renewed military bombardments were reported across designated sectors in the Gaza Strip.",
+    "Strikes in al-Mawasi in Khan Younis resulted in civilian fatalities, including a family.",
+    "Shelling was also reported in northern Gaza's Jabalia refugee encampment.",
+    "International humanitarian agencies renewed urgent appeals regarding vulnerable civilian populations in conflict zones.",
+    "The protracted West Asian crisis continues to prompt debates over international humanitarian law compliance."
+   ],
+   "why_it_matters": "International humanitarian law and civilian protections during armed conflicts are common themes in CLAT legal reasoning and current events.",
+   "static_link": "The Fourth Geneva Convention of 1949 establishes comprehensive legal protections for civilians caught in armed conflicts and occupied territories.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  },
+  {
+   "id": "2026-12-13-s10",
+   "headline": "Bangladesh Air Force Intercepts Unidentified Aerial Object at High Altitude",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "The Bangladesh Air Force intercepted and shot down an unidentified flying object inside national airspace.",
+    "The engagement occurred at an altitude of 22,000 feet following air defense tracking protocols.",
+    "Sovereign airspace violation protocols were activated to protect national civilian and defense installations.",
+    "Security agencies initiated recovery operations to determine the payload, origin, and nature of the aerial device.",
+    "The incident reflects growing regional focus on unauthorized surveillance craft and unmanned aerial systems."
+   ],
+   "why_it_matters": "Airspace sovereignty principles and defense interceptions are relevant for public international law and regional security analysis.",
+   "static_link": "The Chicago Convention on International Civil Aviation (1944) recognizes that every State has complete and exclusive sovereignty over the airspace above its territory.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  },
+  {
+   "id": "2026-12-13-s11",
+   "headline": "Deadly Explosions at Serbian Munitions Facility Cause Heavy Casualties",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A catastrophic sequence of blasts tore through the Prva Iskra munitions facility in Barič near Belgrade, Serbia.",
+    "The disaster claimed at least 11 lives and left over 1,600 people wounded by flying debris and shockwaves.",
+    "Extensive structural damage was documented across neighboring commercial and residential buildings.",
+    "Emergency rescue teams instituted safety cordons amid fears of secondary chemical and ordnance detonations.",
+    "State authorities launched comprehensive judicial inquiries into industrial safety and explosive manufacturing standards."
+   ],
+   "why_it_matters": "Major industrial disasters highlight strict liability doctrines and hazardous material regulatory frameworks commonly tested in CLAT tort law.",
+   "static_link": "The legal doctrine of Strict Liability was established in Rylands v. Fletcher (1868), later expanded into Absolute Liability in India through the MC Mehta case (1987).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  },
+  {
+   "id": "2026-12-13-s12",
+   "headline": "Belgian Prime Minister Resigns Following Stalemate Over State Budget",
+   "category": "Appointments",
+   "region": "International",
+   "notes": [
+    "Belgian Prime Minister Bart De Wever tendered his formal resignation to head of state King Philippe.",
+    "The resignation followed irreconcilable coalition differences during national budget negotiations.",
+    "King Philippe accepted the resignation and asked De Wever to lead a caretaker government pending fresh political consensus.",
+    "Caretaker administrations in parliamentary systems possess restricted powers, handling routine governance without introducing major policy shifts.",
+    "Belgium has a long history of complex coalition bargaining owing to its linguistic and regional political divisions."
+   ],
+   "why_it_matters": "Comparative parliamentary systems, caretaker government conventions, and political science concepts often appear in general awareness papers.",
+   "static_link": "In parliamentary democracies, the executive must maintain the confidence of the legislature to stay in power, failing which the cabinet must resign.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  },
+  {
+   "id": "2026-12-13-s13",
+   "headline": "Mao Shimada Secures Senior Grand Prix Final Women's Figure Skating Title",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "Japanese figure skater Mao Shimada captured her maiden senior ISU Grand Prix Final women's singles crown in Chongqing, China.",
+    "Shimada achieved a career-best aggregate score of 247.42 points to claim gold.",
+    "Japanese teammates Ami Nakai and Mone Chiba took silver and bronze, completing a historic podium sweep.",
+    "The International Skating Union (ISU) Grand Prix Final is one of the premier annual competitions in elite figure skating.",
+    "The victory established Shimada as a top international contender ahead of the upcoming Winter Olympic cycle."
+   ],
+   "why_it_matters": "Major world sports championships and title winners are regular one-liner GK questions in competitive entrance tests.",
+   "static_link": "The International Skating Union (ISU), established in 1892 in Scheveningen, Netherlands, is the oldest governing international winter sports federation.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The 2001 Indian Parliament attack occurred on December 13, carried out by Lashkar-e-Taiba and Jaish-e-Mohammed terrorists.",
+   "type": "Static",
+   "topic": "Indian History & Security",
+   "verify": false
+  },
+  {
+   "fact": "India and Canada agreed to an ambitious bilateral trade target of CAD 70 billion (INR 4.65 lakh crore) by the year 2030 under their newly finalized CEPA.",
+   "type": "Dynamic",
+   "topic": "Economy & Trade",
+   "verify": false
+  },
+  {
+   "fact": "Article 253 of the Constitution empowers the Indian Parliament to enact laws for implementing any treaty, agreement, or convention with foreign countries.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "Canada has agreed to eliminate tariffs on 97.77% of its tariff lines, representing 99.64% of total export trade value from India.",
+   "type": "Dynamic",
+   "topic": "Economy & Trade",
+   "verify": false
+  },
+  {
+   "fact": "The Information Fusion Centre – Indian Ocean Region (IFC-IOR), launched by the Indian Navy in 2018, is located in Gurugram, Haryana.",
+   "type": "Static",
+   "topic": "Defence & Security",
+   "verify": false
+  },
+  {
+   "fact": "Union Budget 2026-27 set a specific initiative to provide formal training to 1.5 lakh caregivers for the domestic and global care economy.",
+   "type": "Dynamic",
+   "topic": "Government Schemes",
+   "verify": false
+  },
+  {
+   "fact": "The Strait of Hormuz is a crucial oil chokepoint situated between the Persian Gulf and the Gulf of Oman.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Chicago Convention on International Civil Aviation, which codified sovereign control over national airspace, was signed in 1944.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "The doctrine of Absolute Liability was formulated by the Supreme Court of India in the landmark 1987 Oleum Gas Leak case (M.C. Mehta v. Union of India).",
+   "type": "Static",
+   "topic": "Law of Torts",
+   "verify": false
+  },
+  {
+   "fact": "Mao Shimada of Japan scored a personal best of 247.42 points to win the 2026 ISU Grand Prix Final women's singles title in Chongqing, China.",
+   "type": "Dynamic",
+   "topic": "Sports",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-13-l1",
+   "question": "Is the action taken by the Air Force of Country X legally justified under the stated principle?",
+   "options": [
+    "No, because the craft was merely a scientific research drone and not an armed military aircraft.",
+    "Yes, because Country X has exclusive sovereignty over its airspace and the craft was unauthorized, unidentified, and near sensitive sites.",
+    "No, because unmanned objects operating above 20,000 feet belong to the international common heritage of mankind.",
+    "Yes, but only if Country X obtains post-facto authorization from the International Civil Aviation Organization."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, Country X has complete and exclusive sovereignty over its airspace. Since the aerial craft was unauthorized, failed to communicate identification via transponder, and neared sensitive security installations, Country X was fully entitled to intercept and disable it.",
+   "title": "Airspace Sovereignty and Defense Interceptions",
+   "area": "International Law",
+   "principle": "Every sovereign state has complete and exclusive sovereignty over the airspace directly above its territorial borders. A state is legally entitled to intercept, divert, or disable any unauthorized aerial object entering its territorial airspace if it poses a threat to national security, provided reasonable efforts are made to identify it.",
+   "facts": "A private atmospheric weather research firm launched an unmanned motorized sensor craft from an international marine vessel. Due to sudden navigational equipment failure, the craft drifted across the national border of Country X at 25,000 feet without seeking prior clearance. Country X's air defense radars detected the unrecognized object approaching sensitive coastal naval radar bases. After failing to receive automated transponder responses, the Air Force of Country X dispatched a fighter jet and destroyed the drone.",
+   "context": "Relates to the Bangladesh Air Force shooting down an unidentified aerial craft flying unauthorized at 22,000 feet within national airspace.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348958"
+   }
+  },
+  {
+   "id": "2026-12-13-l2",
+   "question": "Can AeroExplo Ltd successfully escape liability for the injuries and property destruction caused by the blast?",
+   "options": [
+    "Yes, because munitions manufacturing was conducted under a valid government license.",
+    "Yes, because the subterranean spark was unforeseeable and AeroExplo took all standard safety measures.",
+    "No, because enterprises conducting inherently hazardous industrial operations are absolutely liable for damage without any defense of absence of negligence.",
+    "No, but their liability is limited only to compensating property destruction, not personal bodily injuries."
+   ],
+   "answer": "C",
+   "explanation": "Under the principle of absolute liability, an enterprise undertaking an inherently dangerous or hazardous activity (like manufacturing explosives) has a non-delegable duty. The absence of negligence or compliance with safety measures is not an admissible defense.",
+   "title": "Absolute Liability for Ultra-Hazardous Industrial Operations",
+   "area": "Law of Torts",
+   "principle": "An enterprise engaged in a hazardous or inherently dangerous activity owes an absolute and non-delegable duty to the community to ensure that no harm results to anyone. If any damage escapes from such enterprise, the enterprise is liable to compensate all affected parties, and it cannot plead absence of negligence, an accident, or an act of God as a defense.",
+   "facts": "AeroExplo Ltd operated a licensed munitions manufacturing plant adjacent to an industrial suburb. The company adhered to all government-mandated safety certifications. However, an unexpected subterranean electrical spark occurred inside a highly pressurized detonator storage unit, causing an immense explosion that destroyed three neighbouring office blocks and injured 400 nearby residents. AeroExplo argued that it had taken every humanly possible safety precaution and was not negligent.",
+   "context": "Reflects the deadly industrial explosions at the Prva Iskra munitions facility in Barič, Serbia, causing massive casualties and surrounding destruction.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348957"
+   }
+  },
+  {
+   "id": "2026-12-13-l3",
+   "question": "Is the signing of the free trade treaty by caretaker Prime Minister Vane legally valid under the stated principle?",
+   "options": [
+    "Yes, because a Prime Minister retains full constitutional powers until a successor formally takes the oath.",
+    "Yes, provided the foreign partner nation acts in good faith and without knowledge of domestic political troubles.",
+    "No, because executing a binding bilateral trade agreement constitutes a major policy decision beyond routine daily administration.",
+    "No, but the treaty automatically becomes valid if general elections re-elect the same caretaker Prime Minister."
+   ],
+   "answer": "C",
+   "explanation": "The principle unambiguously restricts a caretaker government to routine, day-to-day administration and prohibits it from signing binding bilateral international treaties or introducing major structural changes. Hence, Prime Minister Vane lacked the legal competence to execute the trade agreement.",
+   "title": "Caretaker Conventions and Sovereign Executive Authority",
+   "area": "Constitutional Law",
+   "principle": "When a Prime Minister resigns following the collapse of a legislative coalition and heads a caretaker administration, the executive possesses authority only to administer routine day-to-day administrative matters. A caretaker government cannot introduce new taxation bills, enter into binding bilateral international treaties, or enact major structural policy changes.",
+   "facts": "Following the collapse of budget talks, Prime Minister Vane of Country Z resigned and was reappointed as caretaker Prime Minister by the Head of State until general elections took place. During this interim period, Vane signed a binding 10-year bilateral free trade treaty with a partner state, granting broad duty exemptions on imported agricultural products. Citizen Action Group challenged the treaty's execution in court.",
+   "context": "Draws from Belgian Prime Minister Bart De Wever resigning and assuming a caretaker role following deadlocked coalition budget negotiations.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2348956"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Pragmatic Pivot: Rebuilding Indo-Canadian Ties",
+  "passage": [
+   "The formal conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement marks an extraordinary turnaround in a diplomatic relationship recently paralysed by mutual recriminations. After prolonged acrimony over sovereignty, diaspora radicalism, and extra-territorial friction, New Delhi and Ottawa have pivoted decidedly toward economic pragmatism. By committing to eliminate reciprocal tariffs on an overwhelming majority of goods, safeguarding domestic vulnerabilities such as agriculture and supply management, and aiming for bilateral trade of seventy billion Canadian dollars by 2030, both democracies have acknowledged that protracted estrangement serves neither their strategic interests nor their commercial aspirations.",
+   "Yet, this sudden convergence reflects hard-nosed geopolitical calculus rather than spontaneous amity. In a fragmenting international order plagued by maritime disruptions, weaponised supply chains, and rising protectionism, Western middle powers like Canada urgently need reliable partners in the Indo-Pacific to diversify away from over-concentrated markets. Simultaneously, India seeks foreign capital, technology transfer, and tariff-free access for its labour-intensive manufacturing and burgeoning service sector. By embedding institutional guardrails—spanning customs cooperation, critical mineral frameworks, and defence arrangements—the pact constructs a functional architecture capable of withstanding episodic political shocks.",
+   "However, scepticism remains warranted regarding whether commercial synergy can permanently subsume deep-seated security friction. Past disputes between the two nations were not born out of tariff disputes or economic grievances, but from irreconcilable views on national security, surveillance, and the permissible limits of political assembly. The establishment of a joint security task force on transnational organised crime and counter-terrorism is a tacit concession that unresolved structural anxieties still simmer beneath the surface. If domestic political exigencies in Ottawa or New Delhi rekindle inflammatory rhetoric, institutional pacts may easily fracture under the pressure.",
+   "Ultimately, trade cannot serve as an absolute panacea for profound ideological dissonance, but it offers a vital anchor. When sovereign nations cultivate interdependent supply chains, mobility pacts, and mutual financial stakes, the structural cost of diplomatic rupture rises steeply. By anchoring bilateral relations in measurable mutual benefit, both governments have embraced a mature, compartmentalised statecraft. Whether this detente matures into an enduring alliance will depend entirely on their shared willingness to manage contentious domestic politics with prudence."
+  ],
+  "central_argument": "While the India-Canada trade pact signals a pragmatic and necessary diplomatic reset, durable bilateral stability requires resolving deep-seated security frictions rather than relying solely on economic interdependence.",
+  "arguments_for": [
+   "Commercial integration raises the threshold and material cost of future diplomatic breakdowns.",
+   "Tariff elimination provides essential market diversification for manufacturing and critical minerals amid global volatility.",
+   "Institutional mechanisms like the joint task force establish official channels to manage contentious security concerns."
+  ],
+  "counterpoints": [
+   "Underlying political and ideological grievances regarding extremism and sovereignty remain unaddressed by trade deals.",
+   "Domestic electoral compulsions in either nation could easily reignite diplomatic acrimony.",
+   "Free trade agreements cannot single-handedly neutralize sovereign mistrust or extra-territorial accusations."
+  ],
+  "tone": "Pragmatic",
+  "key_terms": [
+   "Economic pragmatism - Prioritising practical commercial gains over ideological and diplomatic disagreements.",
+   "Supply management - A Canadian agricultural policy framework regulating production and protecting domestic sectors.",
+   "Detente - The easing of strained relations or political hostility between sovereign states.",
+   "Extra-territorial friction - Disputes arising when one state asserts sovereign concerns or actions beyond its national borders."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-13-r1",
+    "question": "Which of the following best captures the central thesis of the author?",
+    "options": [
+     "The India-Canada CEPA will eliminate all historical political mistrust through shared trade.",
+     "Economic pragmatism offers a crucial stabilising anchor, but unresolved security disputes still threaten the partnership.",
+     "India and Canada should avoid commercial agreements until ideological grievances are fully litigated.",
+     "Western middle powers have failed to diversify their trading partnerships away from authoritarian regimes."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that while CEPA provides a valuable economic anchor and raises the cost of rupture, deep-seated political and security anxieties could still undermine ties if mismanaged."
+   },
+   {
+    "id": "2026-12-13-r2",
+    "question": "Based on the passage, what motivated Canada and India to institutionalise their economic detente?",
+    "options": [
+     "A desire to resolve identical agricultural supply policies through a shared supranational court.",
+     "Geopolitical pressures, supply chain diversification needs, and complementary economic interests.",
+     "The complete and permanent eradication of transnational organised crime across both jurisdictions.",
+     "Unanimous domestic consensus across diaspora communities in both countries regarding foreign policy."
+    ],
+    "answer": "B",
+    "explanation": "Paragraph 2 notes that the convergence reflects geopolitical calculus, diversifying away from concentrated markets, and matching India's manufacturing and service capacity with Canadian capital."
+   },
+   {
+    "id": "2026-12-13-r3",
+    "question": "Which assumption underlies the author's argument that economic interdependence helps stabilise diplomatic relations?",
+    "options": [
+     "Nations are less likely to escalate conflicts when political ruptures inflict substantial material and economic costs.",
+     "Trade pacts automatically rewrite domestic criminal procedures and constitutional free speech safeguards.",
+     "Security conflicts between democracies never re-emerge once bilateral trade targets are reached.",
+     "Bilateral trade between sovereign nations is immune to global supply chain disruptions."
+    ],
+    "answer": "A",
+    "explanation": "The author explicitly states that 'when sovereign nations cultivate interdependent supply chains... the structural cost of diplomatic rupture rises steeply,' assuming this cost deters escalation."
+   },
+   {
+    "id": "2026-12-13-r4",
+    "question": "As used in paragraph 3, the phrase 'tacit concession' most closely means:",
+    "options": [
+     "An aggressive public rebuttal.",
+     "An unspoken or implicit acknowledgement.",
+     "A legally binding extradition treaty.",
+     "A formal withdrawal from international arbitration."
+    ],
+    "answer": "B",
+    "explanation": "'Tacit' means implied or understood without being stated directly, and 'concession' refers to an admission or acknowledgement of underlying anxieties."
+   },
+   {
+    "id": "2026-12-13-r5",
+    "question": "The author's attitude towards the long-term sustainability of the newly declared India-Canada partnership can be described as:",
+    "options": [
+     "Unconditionally celebratory and exuberant.",
+     "Cautiously optimistic yet alert to structural vulnerabilities.",
+     "Cynically dismissive of international commercial law.",
+     "Indifferent to the geopolitical realignments of the Indo-Pacific."
+    ],
+    "answer": "B",
+    "explanation": "The author commends the pragmatic pivot and mutual benefits of CEPA while persistently warning that ideological dissonance and domestic politics can easily fracture the pact."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Acrimony",
+   "meaning": "Bitterness, ill feeling, or harsh animosity in speech or debate.",
+   "pos": "noun",
+   "sentence": "The trade summit sought to move past the acrimony that had characterised bilateral exchanges over the preceding year.",
+   "synonyms": "rancour, hostility, bitterness, animosity",
+   "antonyms": "amity, goodwill, harmony, benevolence"
+  },
+  {
+   "word": "Subsume",
+   "meaning": "To include, absorb, or incorporate something within a larger or comprehensive category.",
+   "pos": "verb",
+   "sentence": "Negotiators hoped that shared commercial interests would subsume contentious geopolitical disputes.",
+   "synonyms": "incorporate, assimilate, absorb, encompass",
+   "antonyms": "exclude, differentiate, isolate, separate"
+  },
+  {
+   "word": "Detente",
+   "meaning": "The easing of hostility or strained relations, especially between nations.",
+   "pos": "noun",
+   "sentence": "The conclusion of the economic agreement ushered in an unexpected diplomatic detente between the two capitals.",
+   "synonyms": "reconciliation, rapprochement, truce, conciliation",
+   "antonyms": "conflict, escalation, estrangement, antagonism"
+  },
+  {
+   "word": "Panacea",
+   "meaning": "A solution or remedy for all difficulties, diseases, or complex problems.",
+   "pos": "noun",
+   "sentence": "Trade treaties are valuable instruments, but they cannot act as a panacea for deep structural distrust.",
+   "synonyms": "cure-all, universal remedy, elixir, catholicon",
+   "antonyms": "bane, hindrance, toxin, poison"
+  },
+  {
+   "word": "Pragmatism",
+   "meaning": "An approach that assesses the truth of meaning or policies in terms of the success of their practical application.",
+   "pos": "noun",
+   "sentence": "By focusing on economic gains, the diplomats demonstrated commendable pragmatism over political dogma.",
+   "synonyms": "practicality, realism, expediency, utilitarianism",
+   "antonyms": "idealism, dogmatism, impracticality, rigidity"
+  },
+  {
+   "word": "Estrangement",
+   "meaning": "The state of being alienated or estranged; a cessation of friendly relations.",
+   "pos": "noun",
+   "sentence": "A decade of occasional estrangement between the two democracies ended with the signing of bilateral pacts.",
+   "synonyms": "alienation, detachment, isolation, disaffection",
+   "antonyms": "reconciliation, affinity, closeness, solidarity"
+  },
+  {
+   "word": "Exigency",
+   "meaning": "An urgent need, requirement, or demand characteristic of a particular circumstance.",
+   "pos": "noun",
+   "sentence": "The exigencies of domestic electoral politics frequently complicate prudent foreign policy decisions.",
+   "synonyms": "urgency, necessity, crisis, imperative",
+   "antonyms": "unimportance, luxury, ease, superfluity"
+  },
+  {
+   "word": "Recrimination",
+   "meaning": "An accusation made in response to an accusation from another party.",
+   "pos": "noun",
+   "sentence": "Both leaders resolved to discard reciprocal recrimination and pursue collaborative supply chain safeguards.",
+   "synonyms": "counter-accusation, countercharge, retaliation, reproach",
+   "antonyms": "praise, endorsement, commendation, approval"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-13-q1",
+   "question": "Under the India-Canada CEPA concluded in December 2026, what percentage of tariff lines will Canada eliminate?",
+   "options": [
+    "Canada will eliminate tariffs on 97.77% of lines, covering 99.64% of trade value.",
+    "Canada will eliminate tariffs on 85.50% of lines, covering 90.00% of trade value.",
+    "Canada will eliminate tariffs on 90.00% of lines, covering 92.50% of trade value.",
+    "Canada will eliminate tariffs on 100% of lines across all sensitive sectors."
+   ],
+   "answer": "A",
+   "explanation": "Under the newly concluded CEPA, Canada agreed to eliminate duties on 97.77% of tariff lines, which accounts for 99.64% of total bilateral trade value.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-13-q2",
+   "question": "What is the shared bilateral trade target set by India and Canada to be achieved by the year 2030?",
+   "options": [
+    "USD 30 billion (CAD 40 billion)",
+    "CAD 70 billion (INR 4.65 lakh crore / USD 50 billion)",
+    "USD 100 billion (INR 8.5 lakh crore)",
+    "CAD 120 billion (INR 7.2 lakh crore)"
+   ],
+   "answer": "B",
+   "explanation": "Both governments announced a target of CAD 70 billion (INR 4.65 lakh crore or USD 50 billion) in bilateral trade by 2030 under the CEPA framework.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-13-q3",
+   "question": "In December 2026, which Prime Minister resigned following the collapse of domestic budget negotiations?",
+   "options": [
+    "Mark Carney of Canada",
+    "Emmanuel Macron of France",
+    "Bart De Wever of Belgium",
+    "Alexander De Croo of the Netherlands"
+   ],
+   "answer": "C",
+   "explanation": "King Philippe of Belgium accepted the resignation of Prime Minister Bart De Wever following failed budget negotiations; De Wever assumed a caretaker role.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-13-q4",
+   "question": "Which Japanese figure skater won her first senior ISU Grand Prix Final women's singles title in December 2026?",
+   "options": [
+    "Ami Nakai",
+    "Mone Chiba",
+    "Kaori Sakamoto",
+    "Mao Shimada"
+   ],
+   "answer": "D",
+   "explanation": "Mao Shimada won the senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best score of 247.42 points.",
+   "section": "Current Affairs",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-13-q5",
+   "question": "Under the Constitution of India, who among the following is designated as the ex-officio Chairman of the Rajya Sabha?",
+   "options": [
+    "The Vice-President of India",
+    "The Chief Justice of India",
+    "The Speaker of the Lok Sabha",
+    "The Union Minister of Parliamentary Affairs"
+   ],
+   "answer": "A",
+   "explanation": "According to Article 64 and Article 89(1) of the Indian Constitution, the Vice-President of India is the ex-officio Chairman of the Council of States (Rajya Sabha).",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-13-q6",
+   "question": "Which narrow waterway connects the Persian Gulf with the Gulf of Oman and is a globally vital transit chokepoint for crude oil?",
+   "options": [
+    "Bab-el-Mandeb",
+    "Strait of Hormuz",
+    "Strait of Malacca",
+    "Bosphorus Strait"
+   ],
+   "answer": "B",
+   "explanation": "The Strait of Hormuz connects the Persian Gulf and the Gulf of Oman, handling a large share of maritime crude oil shipments worldwide.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-13-q7",
+   "question": "Principle: Sovereign immunity does not shield commercial transactions entered into by a state or state-owned corporation with private entities.\nFacts: State X's state oil corporation breaches a commercial charter party contract in India. Can it plead sovereign immunity?",
+   "options": [
+    "Yes, because State X is a foreign sovereign and cannot be sued without direct executive fiat.",
+    "No, because the contract was an ordinary commercial act rather than a sovereign public function.",
+    "Yes, because maritime charter contracts automatically fall under absolute diplomatic protection.",
+    "No, but the suit can only be heard in the International Court of Justice in The Hague."
+   ],
+   "answer": "B",
+   "explanation": "Under the doctrine of restrictive sovereign immunity followed in modern international law and India, commercial transactions (acta jure gestionis) do not attract sovereign immunity.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-13-q8",
+   "question": "Principle: A treaty signed by the executive becomes enforceable domestic law only when the legislature enacts enabling statutory legislation.\nIndia signs the CEPA. Can an Indian importer enforce zero customs duty directly under the treaty before Parliament amends tariff laws?",
+   "options": [
+    "Yes, international treaties override domestic customs statutes automatically under Article 51.",
+    "Yes, executive notifications signed by ambassadors have higher standing than Parliament laws.",
+    "No, treaties are not self-executing in India and require statutory implementation into domestic law.",
+    "No, because treaties signed with Commonwealth nations require royal assent from the Crown."
+   ],
+   "answer": "C",
+   "explanation": "India follows the dualist theory of international law. Treaties must be transformed into municipal law through domestic legislation or statutory notifications under powers like the Customs Act.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-13-q9",
+   "question": "Identify the word most nearly OPPOSITE in meaning to 'ACRIMONY' as used in international diplomacy:",
+   "options": [
+    "Antagonism",
+    "Asperity",
+    "Cordiality",
+    "Petulance"
+   ],
+   "answer": "C",
+   "explanation": "'Acrimony' means bitterness or hostility. 'Cordiality' signifies warm, sincere friendship and affection, making it the direct antonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-13-q10",
+   "question": "Choose the option that best expresses the meaning of 'TACIT' in the phrase 'tacit concession':",
+   "options": [
+    "Expressed through loud spoken debate",
+    "Written formally into a charter",
+    "Invalidated by subsequent conduct",
+    "Implied or understood without direct expression"
+   ],
+   "answer": "D",
+   "explanation": "'Tacit' means understood or implied without being openly or explicitly stated.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "The escape of tiger GFD-22 in the outskirts of Chennai",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/the-escape-of-gudalur-tiger-gfd-22-at-vandalur-in-chennai-city/article71808807.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Youth held with 54 grams of suspected MDMA in Kochi; fourth time in two years",
+   "url": "https://www.thehindu.com/news/cities/Kochi/youth-held-with-54-grams-of-suspected-mdma-in-kochi-fourth-time-in-two-years/article71810112.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+   "url": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Tribals to stay out of UCC ambit in Chhattisgarh: CM Sai",
+   "url": "https://www.thehindu.com/news/national/chhattisgarh/tribals-to-stay-out-of-ucc-ambit-in-chhattisgarh-cm-sai/article71810118.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Air quality 'moderate', minimum temperature settles above season's normal",
+   "url": "https://www.thehindu.com/news/cities/Delhi/air-quality-moderate-minimum-temperature-settles-above-seasons-normal/article71810056.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Edappadi Palaniswami demands compensation for delta farmers for crop loss",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/edappadi-palaniswami-demands-compensation-for-delta-farmers-for-crop-loss/article71808325.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Delhi tops road accident deaths among cities with over 1 million population in 2025",
+   "url": "https://www.thehindu.com/news/national/delhi-tops-road-accident-deaths-among-cities-with-over-1-million-population-in-2025/article71807429.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Delhi High Court set to hold special hearing on Vinesh Phogat's plea to stay suspension",
+   "url": "https://www.thehindu.com/news/cities/Delhi/vinesh-phogat-wfi-suspension-stay-plea-hearing-delhi-high-court/article71810111.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "What the Houthis really want",
+   "url": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+   "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "South Africa’s poorest pupils still learning under asbestos roofs",
+   "url": "https://www.aljazeera.com/news/2026/12/13/south-africas-poorest-pupils-still-learning-under-asbestos-roofs?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "French right-wing mayor to hold first major presidential campaign rally",
+   "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-mayor-to-hold-first-major-presidential-campaign-rally?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+   "url": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+   "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Netflix's reported World Cup deal latest test of sport's love affair with streaming",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlZFSkgyMkRZTmhWLU1LYTlCdHNMMXpDd2s2QU5tb284eDl1TXItNGJOTWpPMHctM1pRZnJHSGN0RlkzMnpYLTZTbjlLSFBycUV4ekRKZmFHMVNBNEhNdVhxa3V4eDUzbmNHakozRGJkQmV4aUFVYnZpdlM5aFVER2dBbklNWjlCUmlBSkQzZ2hlY0VsTU90X3R5UXZ3U01VanVmNTM4ZHVVV01XdEZaejVNLUhxcG1hV1BJVmlmck9wVzkzQW9VQlpXbDdCa2xQRnBR?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Antonsen, Farhan reach men's final, all-Chinese women's title match",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVk85UlRmQlhSeDlBLXFxNWhzVmtxeUUzWXFmTEVPaDlQeklJRXl1QVNJTE4zTXFtcjk1aTNfR2hUZHhWcWlsanZYYlNjZ3hjMWYza2hCakFvQlNXTjhNWEZkNGJZWHZrX0ZGUTc3WnVVdnZTNEhHM3hsa0RZVmxVVWdzMmxBaHdiamFsN2g4WG1tWVhDSWV3T29Rb252dDBxQmsyc3M2N3hxcXltNVhwMQ?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Prime Minister meets with the Governor General of Canada",
+  "Prime Minister’s Visit to Canada",
+  "List of Outcomes: Prime Minister’s visit to Canada",
+  "Vice-President of India, Speaker, Lok Sabha and other Dignitaries pay Tribute to the Martyrs of Parliament Attack",
+  "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement (CEPA)",
+  "Joint Statement on the conclusion of negotiations for the Canada-India Comprehensive Economic Partnership Agreement",
+  "Global Care Economy",
+  "The Iranian military says that a supertanker carrying more than two million barrels of crude oil struck a naval mine and caught fire in the southern Strait of Hormuz after taking an unauthorized route, leaving the vessel abandoned with heavy engine room damage.",
+  "Israeli attacks across the Gaza Strip kill at least six Palestinians, including a pregnant woman and her husband in al-Mawasi, Khan Younis, and several in Jabalia.",
+  "The Bangladesh Air Force shoots down an unidentified flying object at an altitude of 22,000 feet inside Bangladeshi airspace.",
+  "A series of explosions at the Prva Iskra munitions factory in Barič, Belgrade, Serbia, kills at least 11 people, wounds over 1,600 others, and causes damage to several nearby buildings.",
+  "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
+  "In figure skating, Japanese skater Mao Shimada wins her first senior ISU Grand Prix Final women's singles title in Chongqing, China, with a personal best of 247.42 points, ahead of compatriots Ami Nakai and Mone Chiba."
+ ]
+}
