@@ -1,0 +1,642 @@
+{
+ "version": 1,
+ "date": "2026-12-17",
+ "summary": "Today's developments spotlight major geopolitical flashpoints alongside historic economic progress. In Brussels, India and the European Union signed a landmark Free Trade Agreement after two decades of talks, promising broad tariff cuts and enhanced market integration. Meanwhile, maritime security faced severe crises as tanker explosions caused by naval mines were reported in the Strait of Hormuz, alongside a deadly projectile strike on a commercial vessel off Djibouti near Bab al-Mandab. In Syria, an artillery shell strike near Mount Hermon claimed the lives of four Nepalese UN peacekeepers. Politically, Dominica conducted general elections with Roosevelt Skerrit contesting for a sixth term, and Republika Srpska elected Igor Dodik as its new prime minister.",
+ "motivation": "Consistent daily study turns complex global affairs into effortless points on exam day. Review map locations of major strategic straits today.",
+ "stories": [
+  {
+   "id": "2026-12-17-s1",
+   "headline": "Iran Reports Tanker Explosions from Naval Mines in Strait of Hormuz",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "Iran's Islamic Revolutionary Guard Corps Navy reported that four commercial tankers suffered explosions in the Strait of Hormuz.",
+    "The maritime blasts were attributed to underwater naval mines placed along critical shipping lanes.",
+    "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+    "It serves as the world's most critical maritime chokepoint, handling roughly one-fifth of global petroleum transit.",
+    "The incident severely escalates security anxieties across international energy and logistics markets."
+   ],
+   "why_it_matters": "Maritime chokepoints and energy corridor disputes frequently appear in CLAT international relations, geography, and UNCLOS-related questions.",
+   "static_link": "Under the UN Convention on the Law of the Sea (UNCLOS) 1982, the Strait of Hormuz is governed by the regime of transit passage for international shipping.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-s2",
+   "headline": "Fatal Projectile Attack on Tanker off Djibouti Near Bab al-Mandab",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Multiple seafarers lost their lives when unidentified projectiles struck an oil tanker off the coast of Djibouti.",
+    "The targeted vessel was navigating near the Strait of Bab al-Mandab at the southern entrance to the Red Sea.",
+    "Bab al-Mandab is a vital maritime gateway that links the Indian Ocean to the Mediterranean Sea via the Suez Canal.",
+    "Attacks in this zone continue to disrupt global supply chains, forcing cargo rerouting around the Cape of Good Hope.",
+    "Security risks in the Red Sea corridor have drastically inflated maritime insurance premiums and transit timelines."
+   ],
+   "why_it_matters": "Understanding global maritime security, navigation freedoms, and strategic straits is crucial for CLAT contemporary affairs.",
+   "static_link": "The Strait of Bab al-Mandab separates the Arabian Peninsula (Yemen) from the Horn of Africa (Djibouti and Eritrea).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-s3",
+   "headline": "UN Peacekeepers Killed by Artillery Shell Strike Near Mount Hermon",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Four Nepalese United Nations peacekeepers were killed and 15 wounded after an Israeli artillery strike near Mount Hermon.",
+    "The shell hit an established United Nations installation along the contested border zone between Israel and Syria.",
+    "The Israeli military claimed that the artillery projectile inadvertently veered off its intended course.",
+    "The area is monitored by the United Nations Disengagement Observer Force (UNDOF), instituted following the 1973 Yom Kippur War.",
+    "The incident has ignited global concern over the safety and legal protections accorded to blue helmet personnel in active conflict zones."
+   ],
+   "why_it_matters": "Questions on UN peacekeeping mandates, Geneva Conventions, and immunity of international personnel are recurring CLAT topics.",
+   "static_link": "The 1994 Convention on the Safety of United Nations and Associated Personnel criminalizes intentional attacks against UN peacekeeping forces.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-s4",
+   "headline": "India and European Union Sign Landmark Free Trade Agreement in Brussels",
+   "category": "Economy",
+   "region": "India",
+   "notes": [
+    "India and the European Union officially inked a comprehensive Free Trade Agreement in Brussels, Belgium.",
+    "The landmark bilateral trade pact concludes nearly two decades of protracted negotiations launched originally in 2007.",
+    "The agreement seeks to eliminate tariffs on high-value goods, ease market access for services, and protect intellectual property.",
+    "The European Union stands as one of India's largest trading partners and a crucial source of foreign direct investment.",
+    "The deal is expected to significantly accelerate bilateral supply chain resilience and technology collaboration."
+   ],
+   "why_it_matters": "Major bilateral trade accords, economic partnerships, and international trade law are top-priority areas for CLAT UG.",
+   "static_link": "Under Article 253 of the Constitution of India, Parliament has the exclusive power to enact legislation for implementing international treaties and agreements.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-s5",
+   "headline": "Dominica Conducts General Elections as Roosevelt Skerrit Eyes Sixth Term",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Voters in the Caribbean island nation of Dominica cast their ballots to elect 21 members of the House of Assembly.",
+    "Incumbent Prime Minister Roosevelt Skerrit contested for a historic sixth consecutive term representing the Dominica Labour Party.",
+    "Dominica operates as a parliamentary republic within the Commonwealth of Nations, with a unicameral legislative system.",
+    "Skerrit has held the prime ministerial post since 2004, ranking among the world's longest-serving democratically elected leaders.",
+    "Key election issues centered around climate resilience funding, regional integration, and citizenship-by-investment programs."
+   ],
+   "why_it_matters": "CLAT tests knowledge of forms of government, world capitals, and Commonwealth democratic frameworks.",
+   "static_link": "The capital of Dominica is Roseau, and its currency is the East Caribbean dollar (XCD).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-s6",
+   "headline": "Republika Srpska Assembly Elects Igor Dodik as New Prime Minister",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The National Assembly of Republika Srpska voted 56 to 13 with three abstentions to elect Igor Dodik as Prime Minister.",
+    "Dodik succeeds Savo Minic, who transitioned to the regional presidency following the general election.",
+    "Republika Srpska constitutes one of the two semi-autonomous political entities that make up Bosnia and Herzegovina.",
+    "The governance structure was established under the internationally brokered 1995 Dayton Peace Agreement.",
+    "The power transition occurs amid prolonged constitutional and regional political complexities in the Western Balkans."
+   ],
+   "why_it_matters": "Post-conflict constitutional arrangements and European geopolitics frequently feature in CLAT reading comprehension and general knowledge.",
+   "static_link": "The 1995 Dayton Accords ended the Bosnian War, establishing a decentralized state comprising the Federation of Bosnia and Herzegovina and Republika Srpska.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman and is a primary chokepoint for global seaborne oil.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "India and the European Union concluded their Free Trade Agreement in Brussels after starting talks in 2007.",
+   "type": "Dynamic",
+   "topic": "International Economy",
+   "verify": false
+  },
+  {
+   "fact": "The Bab al-Mandab Strait is an Arabic phrase meaning 'Gate of Tears', named for its perilous navigation history.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The United Nations Disengagement Observer Force (UNDOF) was created in 1974 to maintain peace along the Golan Heights between Israel and Syria.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "Four Nepalese peacekeepers serving under the United Nations were killed by an artillery strike near Mount Hermon in December 2026.",
+   "type": "Dynamic",
+   "topic": "International",
+   "verify": false
+  },
+  {
+   "fact": "Article 253 of the Constitution of India empowers Parliament to make laws for implementing any treaty, agreement, or convention with foreign countries.",
+   "type": "Static",
+   "topic": "Indian Constitution",
+   "verify": false
+  },
+  {
+   "fact": "Dominica is a Caribbean island nation whose unicameral parliament is called the House of Assembly.",
+   "type": "Static",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "The 1995 Dayton Peace Agreement established the contemporary political partition of Bosnia and Herzegovina.",
+   "type": "Static",
+   "topic": "World History",
+   "verify": false
+  },
+  {
+   "fact": "The European Union is headquartered in Brussels, Belgium, which also hosts the Council of the European Union.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "The Islamic Revolutionary Guard Corps (IRGC) is a distinct military branch created following the 1979 Iranian Revolution.",
+   "type": "Static",
+   "topic": "World Affairs",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-17-l1",
+   "question": "Is the legislation enacted by the Union Parliament constitutionally valid?",
+   "options": [
+    "No, because the Seventh Schedule gives states absolute sovereignty over items in the State List without exception.",
+    "Yes, because Parliament is empowered to legislate on State List subjects when necessary to fulfill an international treaty obligation.",
+    "No, because Parliament can only enter into trade treaties with the prior formal consent of two-thirds of the State Legislatures.",
+    "Yes, but the law will only apply to those individual States that formally ratify the Central statute."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, Parliament possesses the constitutional power to make any law for the whole or any part of the territory of India for implementing any treaty or agreement with foreign countries, notwithstanding the division of subjects in the Seventh Schedule. Thus, the law is constitutionally valid.",
+   "title": "Parliamentary Competence in Implementing International Treaties",
+   "area": "Constitutional Law",
+   "principle": "Under the Constitution of India, Parliament has the exclusive power to enact laws for the whole or any part of India to implement international treaties, agreements, or conventions, even if the subject matter falls within the State List in the Seventh Schedule.",
+   "facts": "Following the signing of a comprehensive bilateral free trade agreement with a foreign economic bloc, the Central Government agreed to uniform agriculture-export regulations. The Union Parliament enacted a law establishing centralized marketing standards for agricultural produce destined for foreign export. State X challenged the legislation in court, arguing that agriculture is an exclusive State subject under Entry 14 of the State List and that Parliament had unconstitutionally encroached upon state autonomy.",
+   "context": "Relates to Item 3 concerning the signing of the India-European Union Free Trade Agreement and the constitutional power of the Union to legislate on treaty commitments under Article 253.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  },
+  {
+   "id": "2026-12-17-l2",
+   "question": "Did Country A violate the legal principle governing feasible precautions?",
+   "options": [
+    "No, because accidental deviations of shells during active combat cannot constitute a legal breach under any circumstances.",
+    "No, because military forces have an unrestricted prerogative to strike enemy positions anywhere within two kilometers of borders.",
+    "Yes, because Country A failed to take feasible precautions by firing uncalibrated artillery near a marked neutral facility without verification.",
+    "Yes, but only if the United Nations observer post had armed anti-artillery defensive weapons installed on site."
+   ],
+   "answer": "C",
+   "explanation": "The principle requires parties to take all feasible precautions to avoid damage to protected neutral installations. Firing unguided and uncalibrated artillery without verification drones near a marked UN base represents an omission of required feasible precautions, making Country A liable for breaching this obligation regardless of the assertion that the deviation was inadvertent.",
+   "title": "International Humanitarian Law and Reckless Military Operations",
+   "area": "International Law",
+   "principle": "Parties engaged in an armed conflict must take all feasible precautions in the choice of means and methods of attack to avoid or minimize incidental loss of civilian life, injury to civilians, and damage to protected neutral installations. Firing unguided heavy artillery into the immediate vicinity of an established and marked United Nations base without verifying the target amounts to an unlawful failure of precautions.",
+   "facts": "During border hostilities, Country A launched high-explosive artillery shells at an insurgent position situated two kilometers away from a clearly marked United Nations observer post. Country A's military unit used uncalibrated artillery without deploying reconnaissance drones or spotters to verify drift in turbulent mountain winds. One shell drifted off trajectory and hit the UN post, killing neutral peacekeepers. Country A claimed complete immunity, stating the strike was a legitimate military action and the error was purely inadvertent.",
+   "context": "Relates to Item 2 regarding the fatal Israeli artillery strike on an established United Nations peacekeeper installation near Mount Hermon.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Forging an Equilibrium: The Promise and Peril of the India-EU Trade Pact",
+  "passage": [
+   "The culmination of nearly twenty years of protracted negotiations between New Delhi and Brussels to ink a comprehensive Free Trade Agreement represents a watershed moment in contemporary global commerce. At a juncture when multilateralism under the World Trade Organization faces systemic paralysis and international supply chains are fractured by volatile maritime choke points, this bilateral pact signals a decisive tilt toward deepening economic interdependence between two democratic powerhouses.",
+   "Proponents rightly underscore the immense transformative potential of this accord. By dismantling punitive tariff walls and harmonizing regulatory discrepancies across key sectors such as pharmaceuticals, digital services, and clean energy technologies, the pact promises to integrate Indian manufacturing into European value chains while granting Indian professionals expanded market access. Furthermore, in an increasingly fragmented geopolitical landscape, diversifying commercial linkages away from over-reliance on coercive regional hegemonies provides both Brussels and New Delhi with indispensable strategic insulation.",
+   "However, this hard-won consensus must not blind policymakers to the contentious compromises it inevitably entails. European insistence on stringent carbon border adjustment mechanisms and uncompromising labor and environmental benchmarks risks erecting non-tariff barriers that disproportionately penalize developing world exporters. Conversely, domestic agricultural and dairy lobbies in India harbor legitimate anxieties that an influx of subsidized European agri-products could destabilize vulnerable rural livelihoods. True economic partnership cannot be forged at the expense of equitable domestic growth and developmental sovereignty.",
+   "Crucially, the pact arrives amid profound instability along critical maritime trade arteries, reminding negotiators that trade agreements do not function in a geopolitical vacuum. Enhanced trade volumes mean little if sea lanes through the Persian Gulf and Red Sea remain hostage to regional skirmishes and mine warfare. Hence, economic integration must be accompanied by robust cooperative maritime security mechanisms to safeguard commercial navigation and merchant fleets.",
+   "Ultimately, the enduring success of this landmark agreement will pivot on implementation rather than mere diplomatic fanfare. Bilateral pacts cannot remain symbolic trophies; they demand agile dispute-resolution architectures and domestic transitional safety nets. If steered with visionary pragmatism, the India-EU accord can furnish a balanced template for North-South economic cooperation, harmonizing stringent regulatory standards with the imperative of inclusive development."
+  ],
+  "central_argument": "While the India-EU Free Trade Agreement unlocks immense commercial and strategic value, its long-term viability requires addressing regulatory asymmetries, protecting vulnerable sectors, and ensuring secure maritime trade routes.",
+  "arguments_for": [
+   "Eliminates high tariffs to grant Indian services and manufacturers deeper integration into European markets.",
+   "Fosters strategic diversification of supply chains away from over-reliance on dominant coercive powers.",
+   "Catalyzes bilateral technological collaboration in sustainable energy and advanced digital industries."
+  ],
+  "counterpoints": [
+   "Strict European environmental and carbon criteria may act as disguised protectionist trade barriers.",
+   "Potential exposure of the Indian agrarian and dairy workforce to subsidized European imports poses economic risks.",
+   "Mounting maritime insecurity in Middle Eastern corridors threatens the practical delivery of expanded trade."
+  ],
+  "tone": "Evaluative",
+  "key_terms": [
+   "Free Trade Agreement - A treaty between nations that reduces tariffs and non-tariff trade barriers.",
+   "Non-Tariff Barriers - Restrictive trade measures like regulatory standards or quotas other than customs duties.",
+   "Strategic Insulation - Buffering national economic and diplomatic security against external geopolitical coercion.",
+   "Carbon Border Adjustment - A tariff on carbon-intensive imported goods to prevent carbon leakage."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-17-r1",
+    "question": "Which of the following best captures the primary argument articulated by the author in the passage?",
+    "options": [
+     "The India-EU trade agreement will fail because developing countries cannot meet European carbon norms.",
+     "The India-EU accord is a welcome economic milestone, but requires balanced implementation and threat mitigation.",
+     "Bilateral trade arrangements must be abandoned in favor of reviving the World Trade Organization.",
+     "India must fully open its agricultural sector to achieve economic parity with Western trading partners."
+    ],
+    "answer": "B",
+    "explanation": "The author praises the strategic and economic significance of the pact while emphasizing the need to address domestic vulnerabilities, regulatory barriers, and maritime threats."
+   },
+   {
+    "id": "2026-12-17-r2",
+    "question": "Based on the passage, why might European environmental standards pose a hurdle for Indian exporters?",
+    "options": [
+     "They permanently ban all pharmaceutical and digital services imports from developing economies.",
+     "They function as de facto non-tariff barriers that disproportionately burden developing-nation businesses.",
+     "They force India to subsidize European dairy imports above internationally established quotas.",
+     "They prevent European firms from investing in Indian clean energy technologies and value chains."
+    ],
+    "answer": "B",
+    "explanation": "The third paragraph notes that stringent carbon adjustment mechanisms and environmental benchmarks risk erecting non-tariff barriers that penalize developing world exporters."
+   },
+   {
+    "id": "2026-12-17-r3",
+    "question": "Which word best characterizes the overall tone of the author throughout the passage?",
+    "options": [
+     "Cynical and dismissive",
+     "Balanced and analytical",
+     "Uncritically laudatory",
+     "Indifferent and detached"
+    ],
+    "answer": "B",
+    "explanation": "The author systematically examines the advantages and potential drawbacks of the accord, adopting a balanced, forward-looking, and analytical perspective."
+   },
+   {
+    "id": "2026-12-17-r4",
+    "question": "In the context of the second paragraph, what does the phrase 'strategic insulation' most closely mean?",
+    "options": [
+     "Physical fortification of maritime borders against naval mine warfare.",
+     "Protection of an economy against external geopolitical coercion through trade diversification.",
+     "Total domestic isolation from foreign multinational corporations.",
+     "Granting unilateral subsidies to state-run domestic manufacturers."
+    ],
+    "answer": "B",
+    "explanation": "'Strategic insulation' refers to shielding the nation's interests from coercive hegemons by diversifying supply chains and commercial partnerships."
+   },
+   {
+    "id": "2026-12-17-r5",
+    "question": "Which assumption underlies the author's reference to maritime insecurity in the Persian Gulf and Red Sea?",
+    "options": [
+     "Trade agreements automatically resolve naval hostilities without government intervention.",
+     "Tangible gains from free trade treaties rely on the unhindered movement of maritime cargo.",
+     "European markets exclusively source goods transported through air freight corridors.",
+     "Naval mines in choke points have permanently halted all international commerce."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that tariff cuts mean little if shipping lanes are blocked, assuming physical sea transport is essential for realizing trade benefits."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Watershed",
+   "meaning": "An event or period that marks an important turning point in a situation.",
+   "pos": "noun",
+   "sentence": "The signing of the India-EU free trade pact marks a watershed moment after two decades of stalled negotiations.",
+   "synonyms": "turning point, milestone, landmark, breakthrough",
+   "antonyms": "inconsequence, triviality, dead end"
+  },
+  {
+   "word": "Protracted",
+   "meaning": "Lasting for a long time or longer than expected; prolonged.",
+   "pos": "adjective",
+   "sentence": "Diplomats managed to conclude the trade deal despite years of protracted disputes over tariff schedules.",
+   "synonyms": "prolonged, extended, drawn-out, lingering",
+   "antonyms": "abbreviated, brief, curtailed, swift"
+  },
+  {
+   "word": "Interdependence",
+   "meaning": "The state of mutual reliance between two or more people, groups, or countries.",
+   "pos": "noun",
+   "sentence": "Modern supply networks create profound economic interdependence between distant democratic economies.",
+   "synonyms": "interconnection, mutuality, reciprocity, interrelation",
+   "antonyms": "autarky, independence, isolation, self-sufficiency"
+  },
+  {
+   "word": "Discrepancy",
+   "meaning": "An illogical or unexpected lack of compatibility or similarity between two or more facts or standards.",
+   "pos": "noun",
+   "sentence": "Negotiators worked tirelessly to reconcile the regulatory discrepancy between European and Indian safety norms.",
+   "synonyms": "inconsistency, divergence, disparity, variance",
+   "antonyms": "consistency, conformity, congruity, harmony"
+  },
+  {
+   "word": "Coercive",
+   "meaning": "Using force, intimidation, or threats to persuade an entity to act against its will.",
+   "pos": "adjective",
+   "sentence": "Diversifying critical imports safeguards developing states from coercive economic diplomacy.",
+   "synonyms": "authoritarian, intimidatory, forceful, tyrannical",
+   "antonyms": "persuasive, consensual, voluntary, liberal"
+  },
+  {
+   "word": "Ingress",
+   "meaning": "The act or right of entering, or a means of entrance.",
+   "pos": "noun",
+   "sentence": "Domestic producers expressed deep apprehension regarding the unchecked ingress of subsidized agricultural imports.",
+   "synonyms": "entry, influx, admittance, accession",
+   "antonyms": "egress, departure, exit, expulsion"
+  },
+  {
+   "word": "Inadvertently",
+   "meaning": "Without intention; accidentally or through oversight.",
+   "pos": "adverb",
+   "sentence": "Military officials asserted that the artillery battery inadvertently targeted the marked peacekeeper observation post.",
+   "synonyms": "unintentionally, accidentally, mistakenly, unwittingly",
+   "antonyms": "deliberately, intentionally, purposefully, consciously"
+  },
+  {
+   "word": "Pragmatism",
+   "meaning": "An approach that assesses the truth of meaning of theories or beliefs in terms of the success of their practical application.",
+   "pos": "noun",
+   "sentence": "Implementing the ambitious trade pact will require political pragmatism rather than ideological rigidity.",
+   "synonyms": "practicality, realism, expediency, utilitarianism",
+   "antonyms": "idealism, dogmatism, impracticability, romanticism"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-17-q1",
+   "question": "Following nearly two decades of negotiations, where did India and the European Union officially sign their Free Trade Agreement in December 2026?",
+   "options": [
+    "New Delhi, India",
+    "Brussels, Belgium",
+    "Geneva, Switzerland",
+    "Strasbourg, France"
+   ],
+   "answer": "B",
+   "explanation": "India and the European Union signed their landmark free trade agreement in Brussels, Belgium, ending nearly two decades of bilateral talks.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-17-q2",
+   "question": "In December 2026, four commercial tankers experienced explosions after striking naval mines in which key maritime waterway?",
+   "options": [
+    "Strait of Hormuz",
+    "Bosphorus Strait",
+    "Strait of Malacca",
+    "Suez Canal"
+   ],
+   "answer": "A",
+   "explanation": "Iran's IRGC Navy reported that four tankers hit naval mines causing explosions in the strategic Strait of Hormuz.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-17-q3",
+   "question": "Roosevelt Skerrit ran for a sixth consecutive term as Prime Minister in the December 2026 general election of which Caribbean country?",
+   "options": [
+    "Barbados",
+    "The Bahamas",
+    "Dominica",
+    "Trinidad and Tobago"
+   ],
+   "answer": "C",
+   "explanation": "Incumbent Prime Minister Roosevelt Skerrit ran under the Labour banner for a sixth consecutive term in Dominica's general election.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-17-q4",
+   "question": "The National Assembly of Republika Srpska elected Igor Dodik as Prime Minister. Republika Srpska is an autonomous entity within which sovereign nation?",
+   "options": [
+    "Serbia",
+    "Montenegro",
+    "Croatia",
+    "Bosnia and Herzegovina"
+   ],
+   "answer": "D",
+   "explanation": "Republika Srpska is one of the two political entities that make up the state of Bosnia and Herzegovina.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-17-q5",
+   "question": "Mount Hermon, where a UN post was struck during regional conflict in Syria, falls under the operational mandate of which historic UN peacekeeping force?",
+   "options": [
+    "UNDOF",
+    "UNIFIL",
+    "UNTSO",
+    "UNFICYP"
+   ],
+   "answer": "A",
+   "explanation": "The United Nations Disengagement Observer Force (UNDOF) was established in 1974 to maintain the ceasefire between Israel and Syria in the Golan/Mount Hermon area.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-17-q6",
+   "question": "The Bab al-Mandab Strait, a crucial maritime choke point located off the coast of Djibouti and Yemen, connects the Red Sea to which body of water?",
+   "options": [
+    "Persian Gulf",
+    "Gulf of Aden",
+    "Mediterranean Sea",
+    "Gulf of Oman"
+   ],
+   "answer": "B",
+   "explanation": "The Bab al-Mandab Strait links the Red Sea to the Gulf of Aden, leading into the Arabian Sea and Indian Ocean.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-17-q7",
+   "question": "Principle: Under Article 253 of the Constitution of India, Parliament has the power to make laws on any subject to implement an international treaty.\nFacts: India signs an EU pact lowering duties on farm goods. Several states challenge it, citing Agriculture as a State List subject. Decide.",
+   "options": [
+    "Parliament's law is invalid because Agriculture belongs exclusively to the states.",
+    "The treaty requires approval from at least half of the state legislative assemblies.",
+    "Parliament's legislation is valid as Article 253 overrides ordinary federal divisions.",
+    "The law is unconstitutional because international treaties cannot touch domestic lists."
+   ],
+   "answer": "C",
+   "explanation": "Article 253 enables Parliament to legislate on State List subjects when necessary to give effect to international treaties and agreements.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-17-q8",
+   "question": "Principle: Under international humanitarian law, direct military attacks against neutral UN peacekeeping installations are illegal unless they are used for hostile acts.\nFacts: An artillery shell strikes a neutral UN post, killing peacekeepers. The state claims it veered off course inadvertently. Decide.",
+   "options": [
+    "The strike is lawful because artillery fire carries inherent risks during hostilities.",
+    "UN peacekeepers forfeit neutral status whenever armed conflict occurs nearby.",
+    "The attacking military is immune from inquiry if the command intended no harm.",
+    "The strike violates international norms; targeting failures toward neutral posts incur state responsibility."
+   ],
+   "answer": "D",
+   "explanation": "Peacekeepers retain protected status under international law, and combatants must exercise precautions; inadvertent errors do not absolve legal responsibility.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-17-q9",
+   "question": "In the sentence 'The talks reached a conclusion after protracted deliberations', which word is most synonymous with 'PROTRACTED'?",
+   "options": [
+    "Prolonged",
+    "Aggressive",
+    "Abbreviated",
+    "Unprecedented"
+   ],
+   "answer": "A",
+   "explanation": "'Protracted' means extended in duration or prolonged over a significant period of time.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-17-q10",
+   "question": "Select the option that is most nearly OPPOSITE in meaning to the word 'COERCIVE' as used in international trade relations:",
+   "options": [
+    "Compulsory",
+    "Consensual",
+    "Arbitrary",
+    "Stringent"
+   ],
+   "answer": "B",
+   "explanation": "'Coercive' involves force or involuntary pressure; its direct antonym is 'consensual', meaning done with mutual consent.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Bad blood: on Chhattisgarh’s Adivasi protests",
+   "url": "https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Collective failure: on the Donald Trump-hosted G-20 summit",
+   "url": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Stress test: on India and the Azure outage",
+   "url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mend the farm: on November’s retail inflation",
+   "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
+   "url": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
+   "url": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
+   "url": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
+   "url": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Google agrees to $1bn settlement over AI use in schools",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
+   "url": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Alaska says no criminality in same-name US Senate race investigation",
+   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EU and India sign free trade agreement",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTTB1V3dsTWJrMWlwSFJ2LVFRU19yS1FndklBQS1mNkFjbzdPVVpzZFlhTVl0MFBtZTZIak5MMUtqLVFqTzdCNkppVlhrUjA4ckJJeXhmbWxBWnpTZFRRbW5rZXNNOElwS0pEMWNjRldwSlZoYnFzQ2lDRWdveXBaR1oxZkxNZzU1amc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India coal mine blast toll rises to 18, hopes of survivors fade",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQng0ZUFDLUozVGhyVGplaEVqajViNXdLaDVaaU90SWRkNklIT0FsU1M3QnVYS0pNNjVtZGFFY1ZGeU1DX0hSV1NvU2Q0MUxCMDlVWGtEM0FJbVRoc2xaRDliT1ZteERBM0xfWjZXMFhYbTZ4emc5S2l3MzZrRWp0QXpZZXR0dGJDWUJFdHd0WTJNQ3UzRzJWTnBYUGVkMGt3UThnU2tvS2lDN0p3TVhiN0Yyanp4MGItUG9FQ1NlcE15dw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India opens to free trade with developed world in historic policy pivot",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjJlaWpraW04UnRZTm1rSXIwR0ZYMUx2YldQem1FaFZORG9WTUlPbmFpN2RPSG5WLUNJRVNrREx5VU5ITDRReTdmVEN3VElyMFltWHZGOWRJVzlSaHI2ajhpU25SV3BDc0k1dTVKVU1Ja3F2NXZVVzgyOWwweVlJUTZwME5CLTBaMjBzQnpjSXZ2TEx0amVrb2poX1NsSVNkUmozcndTZnpqUFF0TVhOdVJsNA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZEF0Y3JJVzI4S1pKRm0yVlRqbXdEZzZjeEdQMmpZd2dMUWtYeEFpckN2d2l1NE5xODJSSVZLY0lzaFlsU2lRT3BlRm9GbExmY2xIWVVtbGxmcjhnckYta3djUU9rc2dfQ2FSZHFBZkhPVlhJQ09kS01ORjlIM3lhNDJ1UEtvOFJQUHg5cmNOcVRFbVFFTzUzdENZM2w5WU1sUVVJNlZNdVJTZkFfaHRlTVNfYXg4NXJHRUNDZFJVak00dw?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Iran's Islamic Revolutionary Guard Corps Navy says that four tankers experienced explosions in the Strait of Hormuz after hitting naval mines.",
+  "Multiple seafarers are killed during an attack on a tanker off Djibouti, near the Strait of Bab al-Mandab, by unknown projectiles.",
+  "Four Nepalese United Nations (UN) peacekeepers are killed and 15 are wounded after an Israeli artillery shell strikes a UN post near Mount Hermon, with Israel claiming the shell inadvertently veered off course.",
+  "India and the European Union sign a free trade agreement in Brussels, Belgium, following nearly two decades of negotiations.",
+  "Dominicans vote to elect 21 members of the House of Assembly. Incumbent prime minister Roosevelt Skerrit is running for a sixth consecutive term in office under Labour.",
+  "The National Assembly of Republika Srpska, the Serb-majority region in Bosnia and Herzegovina, votes 56–13 with three abstensions to elect Igor Dodik as the new prime minister to succeed Savo Minić, who became President following the general election."
+ ]
+}
