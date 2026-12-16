@@ -1,0 +1,788 @@
+{
+ "version": 1,
+ "date": "2026-12-16",
+ "summary": "Today's news highlights significant developments across international diplomacy, governance, and historical commemorations. At the G20 Leaders' Summit in Miami, Prime Minister Modi championed energy security, clean cooking, and inclusive AI compute access for the Global South, as the G20 presidency passed to the United Kingdom. On the domestic front, the Department of Rural Development reported key strides under the reformed VB-G RAM G Act, guaranteeing 125 days of rural employment. Meanwhile, the nation commemorated Vijay Diwas, honoring the armed forces for the decisive 1971 victory. Internationally, Russia and Ukraine conducted a 500-person prisoner swap, while industrial and natural calamities in West Bengal and China emphasized urgent concerns in disaster and occupational management.",
+ "motivation": "Consistency beats cramming every single time. Study the VB-G RAM G Act and Geneva Conventions today, and note how legal principles directly apply to current affairs.",
+ "stories": [
+  {
+   "id": "2026-12-16-s1",
+   "headline": "PM Modi Addresses G20 Miami Summit on Clean Energy and Innovation",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Prime Minister Narendra Modi attended the plenary sessions of the G20 Leaders' Summit in Miami.",
+    "He highlighted that non-fossil fuel energy accounts for roughly 55 percent of India's current power capacity.",
+    "India reaffirmed its long-term objective of achieving 100 GW of nuclear power capacity by 2047.",
+    "The Prime Minister proposed a G20 Clean Cooking Partnership and joint critical mineral recycling centres.",
+    "The summit concluded with the adoption of the Doral Declaration, passing the 2027 presidency to the United Kingdom."
+   ],
+   "why_it_matters": "G20 declarations shape global economic governance, energy transition targets, and international cooperation frameworks vital for CLAT international affairs.",
+   "static_link": "The G20 was founded in 1999 following the Asian financial crisis and upgraded to heads of state level in 2008.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350136"
+   }
+  },
+  {
+   "id": "2026-12-16-s2",
+   "headline": "India Proposes AI Compute Access and Critical Mineral Circularity at G20",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "In his session on innovation, the Prime Minister advocated an AI Compute Access Partnership for the Global South.",
+    "The proposal aims to provide computing credits, datasets, and indigenous models to researchers and tech startups.",
+    "India pushed for a dedicated G20 Start-up Innovation Fund alongside youth-oriented AI skilling frameworks.",
+    "Addressing supply delays in grid transformers, India noted plans to double domestic transformer production by 2028-29.",
+    "PM Modi also emphasized the safety of seafarers who ensure global energy supply continuity amid geopolitical conflicts."
+   ],
+   "why_it_matters": "Shows India's growing leadership in global tech governance, digital public infrastructure, and South-South economic partnerships.",
+   "static_link": "India held the G20 Presidency in 2023 under the theme 'Vasudhaiva Kutumbakam' (One Earth, One Family, One Future).",
+   "verify": false,
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350134"
+   }
+  },
+  {
+   "id": "2026-12-16-s3",
+   "headline": "India Observes Vijay Diwas 2026 to Honour 1971 War Bravehearts",
+   "category": "Defence",
+   "region": "India",
+   "notes": [
+    "Vijay Diwas is commemorated across India every year on December 16 to celebrate victory in the 1971 war.",
+    "The conflict resulted in the unconditional surrender of Pakistani armed forces and the liberation of Bangladesh.",
+    "President Droupadi Murmu, the Vice-President, and the Prime Minister paid rich tributes to the armed forces.",
+    "Raksha Mantri Rajnath Singh paid floral homage by laying a wreath at the National War Memorial in New Delhi.",
+    "The 1971 war witnessed the historic signing of the Instrument of Surrender in Dhaka on December 16, 1971."
+   ],
+   "why_it_matters": "Vijay Diwas is a staple static and dynamic defence GK topic frequently tested in competitive law entrances.",
+   "static_link": "The Instrument of Surrender was signed by Pakistan's Lt. Gen. A.A.K. Niazi before India's Eastern Command chief Lt. Gen. Jagjit Singh Aurora.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Defence",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350181"
+   }
+  },
+  {
+   "id": "2026-12-16-s4",
+   "headline": "MeitY and STPI Launch IGNITE Incubation Centre for Industry 4.0",
+   "category": "Sci-Tech",
+   "region": "India",
+   "notes": [
+    "Software Technology Parks of India set up the IGNITE Centre of Entrepreneurship in Dehradun, Uttarakhand.",
+    "The facility supports Industry 4.0 domains like smart manufacturing, IoT, machine learning, and automation.",
+    "It features a 2,500 sq. ft. plug-and-play workspace and dedicated emerging technology laboratories.",
+    "The initiative connects regional MSMEs, the Industries Association of Uttarakhand, and IIT Roorkee as an academic partner.",
+    "Startups receive handholding, funding access, and patent assistance through its Open Challenge Program."
+   ],
+   "why_it_matters": "Highlights governmental initiatives fostering deep-tech innovation and intellectual property development in non-metro hubs.",
+   "static_link": "Software Technology Parks of India (STPI) was established in 1991 under MeitY to promote software exports.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Electronics & IT",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350161"
+   }
+  },
+  {
+   "id": "2026-12-16-s5",
+   "headline": "Citizen Feedback Portal Opened for Catch the Rain Water Movement",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The Ministry of Jal Shakti opened citizen feedback on the Jal Sanchay Jan Bhagidari: Catch the Rain 2026 portal.",
+    "Citizens can report on the actual condition of rainwater harvesting and artificial groundwater recharge structures.",
+    "The feedback helps assess the maintenance and functional status of water conservation infrastructure.",
+    "Performance rankings of districts, states, and Urban Local Bodies are linked to verified conservation assets.",
+    "The Jal Sanchay Jan Bhagidari initiative was originally inaugurated in September 2024 at Surat, Gujarat."
+   ],
+   "why_it_matters": "Demonstrates participatory governance and transparency mechanisms in major environmental and water security missions.",
+   "static_link": "Article 48A of the Constitution directs the State to protect and improve the environment and safeguard water resources.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Jal Shakti",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350182"
+   }
+  },
+  {
+   "id": "2026-12-16-s6",
+   "headline": "Reformed VB-G RAM G Act Delivers 125 Days of Guaranteed Rural Work",
+   "category": "Government Schemes",
+   "region": "India",
+   "notes": [
+    "The VB-G RAM G Act, 2025 has enhanced the statutory rural wage employment guarantee from 100 to 125 days.",
+    "The legislation took nationwide effect on July 1, 2026, following its national launch at Tirupati.",
+    "The law mandates work within 15 days of demand, failing which an unemployment allowance must be paid.",
+    "Plans are prepared bottom-up by Gram Sabhas as Viksit Gram Panchayat Plans integrated with PM Gati Shakti.",
+    "A mandatory 60-day pause during peak sowing and harvesting ensures agricultural labour remains available."
+   ],
+   "why_it_matters": "A monumental overhaul of India's rural welfare and employment jurisprudence directly relevant to legal and economic reasoning.",
+   "static_link": "The original MGNREGA was enacted in 2005 to fulfill the right to work under Directive Principle Article 41.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Rural Development",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350162"
+   }
+  },
+  {
+   "id": "2026-12-16-s7",
+   "headline": "India and Canada Sign Vocational Education and Training Agreement",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "The National Council for Vocational Education and Training signed a Letter of Intent with Colleges and Institutes Canada.",
+    "The partnership focuses on technical and vocational education and training institutional capacity.",
+    "Collaborative areas include critical minerals, artificial intelligence, aviation, mining, and clean energy.",
+    "The agreement seeks to facilitate dual-recognition of skills and industry-responsive curriculum development.",
+    "The pact marks a renewed technical engagement between educational bodies of India and Canada."
+   ],
+   "why_it_matters": "CLAT frequently tests international memoranda of understanding and statutory regulatory bodies in education and skilling.",
+   "static_link": "NCVET is a regulatory body notified in 2018 to establish standards for technical and vocational skilling in India.",
+   "verify": false,
+   "source": {
+    "name": "PIB · Ministry of Skill Development and Entrepreneurship",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350183"
+   }
+  },
+  {
+   "id": "2026-12-16-s8",
+   "headline": "Russia and Ukraine Exchange 500 Prisoners of War in Belarus",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Russia and Ukraine conducted a swap of 500 prisoners of war in Gomel, Belarus.",
+    "The exchange forms the first phase of the largest swap agreement in the conflict, targeting 3,404 prisoners.",
+    "Humanitarian swaps have continued periodically under international and regional mediation.",
+    "The event marks one of the most substantial humanitarian diplomacy breakthroughs of the conflict.",
+    "Prisoners of war are entitled to specific protections regarding repatriation and treatment under international law."
+   ],
+   "why_it_matters": "Relevant for questions on the law of armed conflict, the Geneva Conventions, and contemporary Eastern European geopolitics.",
+   "static_link": "The Third Geneva Convention of 1949 specifically outlines the treatment, living conditions, and repatriation rights of prisoners of war.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+   }
+  },
+  {
+   "id": "2026-12-16-s9",
+   "headline": "Sudan Military Drone Strike Kills 160 at Darfur RSF Training Base",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Sudanese military drone strikes hit an RSF training camp outside Nyala in South Darfur.",
+    "The strikes resulted in at least 160 deaths and left about 200 others severely wounded.",
+    "Nyala has seen intensive fighting since the civil war erupted between the military and paramilitary forces.",
+    "The Sudanese civil war between the Sudanese Armed Forces and Rapid Support Forces started in April 2023.",
+    "The escalating conflict in Darfur has triggered one of the world's most severe displacement crises."
+   ],
+   "why_it_matters": "Highlights ongoing global security crises and breaches of humanitarian norms in international legal contexts.",
+   "static_link": "Sudan is situated in the Sahel and Horn of Africa, bordering seven nations including Egypt, Chad, and Ethiopia.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+   }
+  },
+  {
+   "id": "2026-12-16-s10",
+   "headline": "Death Toll Rises to 62 Following Earthquake in Northwest China",
+   "category": "Environment",
+   "region": "International",
+   "notes": [
+    "A devastating earthquake struck Huining, affecting regions across Gansu and Ningxia provinces in China.",
+    "Official reports confirm that the death toll has climbed to 62, with over 150 people injured.",
+    "Search and rescue operations continue in mountainous terrain prone to secondary landslides.",
+    "Northwestern China is located near active fault lines along the intersection of the Eurasian and Indian plates.",
+    "Emergency shelters and relief provisions have been dispatched by provincial disaster authorities."
+   ],
+   "why_it_matters": "Disaster management, tectonic vulnerability, and global geographical occurrences form a key part of current GK.",
+   "static_link": "Earthquake magnitude is measured on the Richter scale, while intensity and damage are recorded on the Mercalli scale.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+   }
+  },
+  {
+   "id": "2026-12-16-s11",
+   "headline": "Mass Sea Turtle Deaths Reported Across Coastal Philippine Provinces",
+   "category": "Environment",
+   "region": "International",
+   "notes": [
+    "Over 140 dead sea turtles have been recovered along the shores of Romblon in the Philippines.",
+    "Additional carcasses were discovered in adjacent coastal areas of Oriental Mindoro and Masbate.",
+    "Environmental authorities are investigating possible marine toxicity, chemical runoff, or illegal fishing gear.",
+    "Sea turtles are globally endangered marine reptiles protected by international conservation treaties.",
+    "Marine biologists caution that mass mortality indicates significant degradation of local coral and ocean habitats."
+   ],
+   "why_it_matters": "Wildlife preservation and international marine biodiversity treaties are vital themes in environmental legal studies.",
+   "static_link": "Marine turtles are protected internationally under Appendix I of the Convention on International Trade in Endangered Species (CITES).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+   }
+  },
+  {
+   "id": "2026-12-16-s12",
+   "headline": "Philippine Anti-Graft Court Sentences Figures in Malampaya Scam",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "The Sandiganbayan, the anti-graft court of the Philippines, convicted businesswoman Janet Lim-Napoles.",
+    "Four employees and four former Department of Agrarian Reform officials were also convicted.",
+    "The defendants were found guilty of 97 counts each of malversation of public funds and graft.",
+    "The court imposed prison terms of up to 40 years for the misappropriation of 2009 Malampaya energy funds.",
+    "The ruling culminates years of proceedings over fake non-governmental organisations used to divert public revenue."
+   ],
+   "why_it_matters": "Illustrates comparative administrative criminal law, public trust doctrines, and anti-corruption mechanisms.",
+   "static_link": "The doctrine of public trust posits that public funds and natural resources are held by the government in trust for citizens.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+   }
+  },
+  {
+   "id": "2026-12-16-s13",
+   "headline": "Asansol Coal Mine Explosion Toll Reaches 18 in West Bengal",
+   "category": "Environment",
+   "region": "India",
+   "notes": [
+    "Rescuers recovered ten more bodies from inside the Chinakuri coal mine in Asansol, West Bengal.",
+    "The confirmed death toll from the subterranean explosion has increased to 18 workers.",
+    "Chinakuri is one of the deepest underground coal mines in the Raniganj coal belt.",
+    "Authorities are examining potential methane gas build-up and ventilation failures behind the blast.",
+    "The accident has revived calls for stringent enforcement of occupational safety and mine inspection standards."
+   ],
+   "why_it_matters": "Crucial for understanding legal liability regarding industrial accidents, strict liability, and workers' compensation laws.",
+   "static_link": "The principle of Absolute Liability was established in Indian law by the Supreme Court in the M.C. Mehta v. Union of India (1987) case.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Vijay Diwas is commemorated on December 16 to mark the surrender of Pakistani forces in the 1971 war.",
+   "type": "Static",
+   "topic": "Indian History",
+   "verify": false
+  },
+  {
+   "fact": "The 2026 G20 Leaders' Summit was hosted in Miami, and the presidency for 2027 was transferred to the United Kingdom.",
+   "type": "Dynamic",
+   "topic": "International Summits",
+   "verify": false
+  },
+  {
+   "fact": "The VB-G RAM G Act, 2025 guarantees 125 days of wage employment per financial year to rural households.",
+   "type": "Dynamic",
+   "topic": "Government Schemes",
+   "verify": false
+  },
+  {
+   "fact": "Article 41 of the Indian Constitution directs the State to secure the right to work, education, and public assistance.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Software Technology Parks of India (STPI) functions under the Ministry of Electronics and Information Technology.",
+   "type": "Static",
+   "topic": "Governance",
+   "verify": false
+  },
+  {
+   "fact": "The Third Geneva Convention of 1949 governs the rights, treatment, and protection of Prisoners of War during conflicts.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Raniganj in West Bengal is historically India's first commercial coal mining site, where mining began in 1774.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Under the VB-G RAM G Act, an unemployment allowance is statutorily payable if work is not given within 15 days.",
+   "type": "Dynamic",
+   "topic": "Legal Provisions",
+   "verify": false
+  },
+  {
+   "fact": "The National War Memorial, dedicated to fallen Indian soldiers post-independence, was inaugurated in 2019 near India Gate.",
+   "type": "Static",
+   "topic": "Defence",
+   "verify": false
+  },
+  {
+   "fact": "Nyala, the second largest city in Sudan and capital of South Darfur, has been a central battleground in the Sudanese war.",
+   "type": "Dynamic",
+   "topic": "World Geography",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-16-l1",
+   "question": "Is Shivam entitled to the statutory unemployment allowance?",
+   "options": [
+    "No, because administrative pressure is a valid implied ground to excuse performance of public duties.",
+    "No, because he was eventually offered employment on December 5, curing the initial delay.",
+    "Yes, because administrative inconvenience is not an express statutory exemption, making the duty absolute.",
+    "Yes, but only if he can prove that the Panchayat officials acted with malicious personal intent against him."
+   ],
+   "answer": "C",
+   "explanation": "Applying the principle strictly, the public authority is bound to provide the statutory unemployment allowance upon failure to provide work within the stipulated window unless it proves an express statutory exemption. Administrative workload and staff shortages are operational excuses, not express statutory exemptions.",
+   "title": "Statutory Duty and Unemployment Allowance",
+   "area": "Administrative Law",
+   "principle": "Where a statute creates an enforceable right to guaranteed employment within a specified period upon application, the failure of the public authority to provide work within such period entitles the applicant to a statutory unemployment allowance, unless the authority proves that non-provision was caused by an express statutory exemption.",
+   "facts": "Under a rural employment guarantee statute, an eligible worker must be assigned work within 15 days of submitting a valid demand, failing which a daily unemployment allowance must be paid. Shivam applied for work on November 1. Due to high administrative workload and staff shortages caused by internal meetings, the Gram Panchayat failed to allot him any work until December 5. The Panchayat rejected Shivam's claim for unemployment allowance, arguing that unavoidable administrative pressure serves as an implied defense.",
+   "context": "Reflects the statutory framework of India's rural employment guarantee under the VB-G RAM G Act, 2025, which mandates employment within 15 days or payment of an unemployment allowance.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350136"
+   }
+  },
+  {
+   "id": "2026-12-16-l2",
+   "question": "Can DeepMines Ltd. avoid liability for the deaths of the workers?",
+   "options": [
+    "Yes, because the company adhered to all statutory safety standards and performed regular inspections.",
+    "No, because an enterprise carrying out an inherently dangerous activity is absolutely liable regardless of care taken.",
+    "Yes, because subterranean methane build-ups constitute an inevitable accident under common law.",
+    "No, but its liability is limited only to nominal damages because there was no intentional wrongdoing."
+   ],
+   "answer": "B",
+   "explanation": "Under the principle of Absolute Liability, when an enterprise engages in a hazardous industry, its liability is absolute and cannot be avoided by showing reasonable care or that the event was an unforeseen accident. DeepMines Ltd. cannot use the defense of reasonable precautions.",
+   "title": "Principle of Absolute Liability in Hazardous Enterprises",
+   "area": "Law of Torts",
+   "principle": "An enterprise engaged in a hazardous or inherently dangerous activity owes an absolute and non-delegable duty to ensure that no harm results to anyone. If harm is caused by such activity, the enterprise is liable to compensate the victims, and this liability is not subject to any exceptions of reasonable care, unforeseen circumstances, or act of God.",
+   "facts": "DeepMines Ltd. operated an underground coal extraction facility. Despite adhering to all standard statutory safety measures and conducting weekly checks, an unexpected pocket of underground gas triggered a massive subterranean blast, claiming the lives of eight miners and injuring several others. DeepMines Ltd. pleaded that it had taken all reasonable and state-of-the-art precautions, making the blast an unforeseen accident beyond human foresight.",
+   "context": "Relates to industrial safety hazards and subterranean mine accidents, such as the fatal explosion at the Chinakuri coal mine in Asansol, West Bengal.",
+   "source": {
+    "name": "PIB · Prime Minister's Office",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350134"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Energy Abundance and the Imperative of Sovereign Transition",
+  "passage": [
+   "The adoption of the Doral Declaration at the G20 Leaders’ Summit in Miami marks a defining ideological crossroads in contemporary climate diplomacy. For decades, international climate negotiations have been dominated by the prescriptive dogma of advanced Western economies, which frequently advocate one-size-fits-all decarbonisation timelines. In sharp contrast, India’s firm articulation of 'energy abundance' reclaims a fundamental tenet of equitable development: that every sovereign nation possesses the inalienable prerogative to decide its domestic energy mix in accordance with its socioeconomic realities.",
+   "This insistence on energy sovereignty is neither an evasion of environmental responsibility nor a reactionary defence of fossil fuels. Developing nations in the Global South face the daunting twin imperatives of lifting hundreds of millions out of multidimensional poverty while simultaneously navigating the catastrophic consequences of global warming. Imposing abrupt transitions away from baseload energy without providing viable, low-cost alternatives merely entrenches energy poverty. As India demonstrated through its domestic expansion—surpassing 55 percent of non-fossil power capacity while setting ambitious targets for nuclear expansion and clean cooking—ecological stewardship thrives best when organically integrated with national security and human welfare.",
+   "To be sure, orthodox environmentalists argue that granting nations broad latitude over their energy choices risks derailing global climate targets. With ecological tipping points looming, critics caution that unrestricted sovereign discretion could become a rhetorical shield for inaction, delaying the phase-out of high-emitting thermal assets and compounding the planetary crisis. They contend that planetary survival demands uncompromising, universal metrics enforced through collective multilateral pressure rather than voluntary national pathways.",
+   "Yet, such critiques deliberately overlook the deep-seated hypocrisy embedded in global climate discourse. Historical cumulative emissions by advanced industrialised countries dwarf the footprints of developing societies, yet commitments regarding climate finance, equitable green technology transfers, and open supply chains remain largely unfulfilled. Multilateralism cannot devolve into ecological coercion. If the world is genuinely invested in decarbonisation, it must foster collaborative frameworks—such as critical minerals circularity and secure equipment supply chains—rather than penalising the developing world for prioritising the survival and dignity of its citizens."
+  ],
+  "central_argument": "Global climate diplomacy must respect every nation's sovereign right to determine its energy transition path, as rigid, externally imposed decarbonisation mandates unfairly penalise developing nations while ignoring historical emissions.",
+  "arguments_for": [
+   "Developing nations must balance poverty eradication and economic development with ecological protection.",
+   "Uniform transition mandates without adequate financing and technology transfers risk entrenching energy poverty.",
+   "Pragmatic, national-led initiatives can achieve substantial green expansion without compromising baseload energy security."
+  ],
+  "counterpoints": [
+   "Unchecked national discretion may become a convenient pretext for prolonged reliance on polluting fossil fuels.",
+   "Global climate targets require urgent, uncompromising collective action given imminent ecological tipping points.",
+   "Voluntary, fragmented commitments have historically proven insufficient to keep global temperature rise in check."
+  ],
+  "tone": "Persuasive",
+  "key_terms": [
+   "Energy Abundance - A strategic vision where energy is accessible, dependable, and affordable for all socioeconomic needs.",
+   "Prescriptive Dogma - Rigid, authoritarian rules or doctrines that dictate policies without accommodating contextual nuances.",
+   "Baseload Energy - The minimum constant level of electric power required to sustain continuous grid demand.",
+   "Circularity - An economic framework focused on recycling, regenerating, and reusing materials to reduce depletion and waste."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-16-r1",
+    "question": "Which of the following best captures the central thesis advanced by the author in the passage?",
+    "options": [
+     "Developed nations should bear the entire economic and technological burden of global decarbonisation.",
+     "Climate targets should be abandoned in favour of rapid fossil fuel exploitation across emerging markets.",
+     "Energy transition strategies must uphold sovereign policy discretion and balance development with sustainability.",
+     "International environmental agreements are inherently coercive and should be dismantled by developing nations."
+    ],
+    "answer": "C",
+    "explanation": "The author argues that climate action must respect sovereign choices and balance poverty alleviation with ecological responsibility rather than enforce rigid dictates."
+   },
+   {
+    "id": "2026-12-16-r2",
+    "question": "Based on the passage, why does the author view uniform decarbonisation mandates as inherently inequitable?",
+    "options": [
+     "They ignore historical emission disparities while failing to ensure affordable alternative energy infrastructure.",
+     "They promote nuclear power over more economically viable renewable alternatives like solar and wind.",
+     "They entirely exempt advanced economies from reporting their carbon emissions and ecological footprints.",
+     "They prohibit developing countries from investing in circular economy initiatives for critical minerals."
+    ],
+    "answer": "A",
+    "explanation": "The passage highlights that Western nations generated most historical emissions while failing to deliver finance or technology, making uniform mandates unfair to developing states."
+   },
+   {
+    "id": "2026-12-16-r3",
+    "question": "What is the primary function of the third paragraph in the structural flow of the editorial?",
+    "options": [
+     "To provide empirical data substantiating the failure of international climate treaties.",
+     "To acknowledge and outline counter-arguments concerning the risks of unconstrained sovereign discretion.",
+     "To condemn developing countries for their reluctance to retire thermal power generation plants.",
+     "To redefine the legal parameters of state sovereignty under international environmental conventions."
+    ],
+    "answer": "B",
+    "explanation": "The third paragraph introduces the opposing viewpoint, explaining why orthodox environmentalists fear that broad sovereign latitude could compromise global climate goals."
+   },
+   {
+    "id": "2026-12-16-r4",
+    "question": "In the context of the passage, the word 'prerogative' most nearly means:",
+    "options": [
+     "An enforced restriction",
+     "An exclusive right or privilege",
+     "A tentative hypothesis",
+     "An onerous legal liability"
+    ],
+    "answer": "B",
+    "explanation": "'Prerogative' refers to an exclusive right or sovereign privilege, used here to describe a state's sovereign right to determine its energy mix."
+   },
+   {
+    "id": "2026-12-16-r5",
+    "question": "Which of the following is an underlying assumption made by the author regarding sustainable development?",
+    "options": [
+     "Economic poverty can only be eradicated through long-term unmitigated coal consumption.",
+     "Global environmental stewardship cannot succeed if it compromises the basic human welfare of populations.",
+     "Multilateral institutions like the G20 lack the legal standing to adopt international declarations.",
+     "The Global South has already attained complete technological self-sufficiency in clean energy."
+    ],
+    "answer": "B",
+    "explanation": "The author presumes that green stewardship must be integrated with human welfare and poverty eradication to be just and viable, rather than causing impoverishment."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Inalienable",
+   "meaning": "Not able to be taken away or transferred to another; absolute.",
+   "pos": "Adjective",
+   "sentence": "The nation asserted its inalienable right to chart its own technological and industrial destiny.",
+   "synonyms": "Untransferable, absolute, sacrosanct, inviolable",
+   "antonyms": "Transferable, forfeitable, revocable, alienable"
+  },
+  {
+   "word": "Prerogative",
+   "meaning": "A right or privilege exclusive to a particular individual, group, or sovereign authority.",
+   "pos": "Noun",
+   "sentence": "Determining national energy policies remains the sovereign prerogative of every independent state.",
+   "synonyms": "Privilege, entitlement, birthright, mandate",
+   "antonyms": "Obligation, restriction, prohibition, limitation"
+  },
+  {
+   "word": "Dogma",
+   "meaning": "A principle or set of principles laid down by an authority as incontrovertibly true.",
+   "pos": "Noun",
+   "sentence": "The ministry warned that rigid ideological dogma should not impede pragmatic economic choices.",
+   "synonyms": "Creed, doctrine, tenet, canon",
+   "antonyms": "Scepticism, empiricism, doubt, open-mindedness"
+  },
+  {
+   "word": "Circularity",
+   "meaning": "The condition of being circular, especially referring to sustainable recycling and reuse of resources.",
+   "pos": "Noun",
+   "sentence": "Promoting mineral circularity is vital for maintaining resilience across industrial supply chains.",
+   "synonyms": "Recyclability, renewability, loop-closure, regenerativeness",
+   "antonyms": "Depletion, linearity, obsolescence, exhaustibility"
+  },
+  {
+   "word": "Entrench",
+   "meaning": "To establish an attitude, habit, or position so firmly that change is difficult.",
+   "pos": "Verb",
+   "sentence": "Premature economic curbs may entrench poverty in communities dependent on traditional energy.",
+   "synonyms": "Ingrain, consolidate, anchor, embed",
+   "antonyms": "Dislodge, uproot, weaken, eradicate"
+  },
+  {
+   "word": "Malversation",
+   "meaning": "Corrupt or fraudulent administration or misuse of public funds or positions of trust.",
+   "pos": "Noun",
+   "sentence": "The special court convicted several former department officials of high-level malversation.",
+   "synonyms": "Misappropriation, embezzlement, defalcation, corruption",
+   "antonyms": "Probity, integrity, stewardship, rectitude"
+  },
+  {
+   "word": "Indomitable",
+   "meaning": "Impossible to subdue, defeat, or discourage.",
+   "pos": "Adjective",
+   "sentence": "Leaders paid homage to the indomitable courage displayed by the armed forces during the 1971 campaign.",
+   "synonyms": "Invincible, unyielding, dauntless, steadfast",
+   "antonyms": "Timid, vulnerable, yieldable, submissive"
+  },
+  {
+   "word": "Coercion",
+   "meaning": "The practice of persuading someone to do something by using force or threats.",
+   "pos": "Noun",
+   "sentence": "True international cooperation requires mutual consensus rather than geopolitical coercion.",
+   "synonyms": "Compulsion, intimidation, duress, enforcement",
+   "antonyms": "Persuasion, volition, consensus, consent"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-16-q1",
+   "question": "Which country will assume the G20 Presidency for the year 2027 following the conclusion of the Miami Summit?",
+   "options": [
+    "Australia",
+    "Brazil",
+    "India",
+    "United Kingdom"
+   ],
+   "answer": "D",
+   "explanation": "At the concluding session of the G20 Summit in Miami, the G20 Presidency for 2027 was formally handed over to the United Kingdom.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-16-q2",
+   "question": "Under the Viksit Bharat – G RAM G Act, 2025, how many days of guaranteed wage employment are provided per rural household per financial year?",
+   "options": [
+    "100 days",
+    "125 days",
+    "150 days",
+    "200 days"
+   ],
+   "answer": "B",
+   "explanation": "The VB–G RAM G Act, 2025 enhanced the statutory wage employment guarantee from 100 to 125 days per rural household in every financial year.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-16-q3",
+   "question": "In which city did Russia and Ukraine conduct a 500-personnel prisoner of war exchange in December 2026?",
+   "options": [
+    "Gomel, Belarus",
+    "Geneva, Switzerland",
+    "Doha, Qatar",
+    "Ankara, Turkey"
+   ],
+   "answer": "A",
+   "explanation": "Russia and Ukraine conducted a swap of 500 prisoners of war in Gomel, Belarus, as the first stage of an extensive exchange.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-16-q4",
+   "question": "What is India's targeted nuclear energy capacity by the year 2047, as highlighted during the G20 Summit plenary sessions?",
+   "options": [
+    "50 gigawatts",
+    "75 gigawatts",
+    "100 gigawatts",
+    "125 gigawatts"
+   ],
+   "answer": "C",
+   "explanation": "Prime Minister Modi underlined India's target of achieving 100 gigawatts (GW) of nuclear energy capacity by 2047.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-16-q5",
+   "question": "On which date is 'Vijay Diwas' commemorated annually in India to mark the historic victory over Pakistan in the 1971 war?",
+   "options": [
+    "16 December",
+    "26 July",
+    "15 January",
+    "4 December"
+   ],
+   "answer": "A",
+   "explanation": "Vijay Diwas is observed annually on December 16 to honour the armed forces' triumph in the 1971 war leading to the liberation of Bangladesh.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-16-q6",
+   "question": "Which Directive Principle of State Policy in the Indian Constitution directs the State to secure the 'Right to Work'?",
+   "options": [
+    "Article 39A",
+    "Article 40",
+    "Article 41",
+    "Article 43A"
+   ],
+   "answer": "C",
+   "explanation": "Article 41 of the Constitution provides that the State shall make effective provision for securing the right to work, education, and public assistance.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-16-q7",
+   "question": "The legal term 'Malversation', frequently invoked in public accountability law, fundamentally refers to which illicit conduct?",
+   "options": [
+    "Refusal to testify before a legislative inquiry committee",
+    "Misappropriation or fraudulent administration of public funds",
+    "Defamation of public servants discharging official duties",
+    "Unlawful assembly obstructing state revenue collection"
+   ],
+   "answer": "B",
+   "explanation": "Malversation refers to the fraudulent appropriation, misuse, or embezzlement of public funds or property entrusted to a public officer.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-16-q8",
+   "question": "Principle: A statutory employer must pay delayed-wage compensation if wages remain unpaid past 15 days of muster roll closure. Facts: Worker Z completes work on Day 1. Muster roll closes on Day 2. Wages are credited on Day 20. Is Z entitled to compensation?",
+   "options": [
+    "No, because payment occurred within twenty calendar days of completing work.",
+    "Yes, because wages were not disbursed within 7 days of the work's commencement.",
+    "No, because the delay must exceed thirty days to trigger legal damages.",
+    "Yes, because wages were paid 18 days after muster roll closure, exceeding 15 days."
+   ],
+   "answer": "D",
+   "explanation": "Wages must be paid within 15 days of muster roll closure. Since 18 days elapsed between Day 2 and Day 20, Worker Z is legally entitled to compensation.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-16-q9",
+   "question": "Choose the word most SIMILAR in meaning to 'indomitable' as used to describe wartime valour:",
+   "options": [
+    "Impetuous",
+    "Evanescent",
+    "Unconquerable",
+    "Compliant"
+   ],
+   "answer": "C",
+   "explanation": "'Indomitable' means impossible to defeat or subdue; hence, 'unconquerable' is its most accurate synonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-16-q10",
+   "question": "In industrial and environmental parlance, what does the term 'circularity' primarily denote?",
+   "options": [
+    "Repetitive bureaucratic review cycles in governance",
+    "A closed-loop system of recycling and reusing materials",
+    "Spherical engineering models for pressure containment",
+    "Circumlocutory legal language in trade declarations"
+   ],
+   "answer": "B",
+   "explanation": "In supply chain and environmental contexts, 'circularity' refers to a restorative system where materials and scrap are continuously recovered and reused.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Mend the farm: on November’s retail inflation",
+   "url": "https://www.thehindu.com/opinion/editorial/mend-the-farm-on-novembers-retail-inflation/article71818530.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Stress test: on India and the Azure outage",
+   "url": "https://www.thehindu.com/opinion/editorial/stress-test-on-india-and-the-azure-outage/article71818491.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Occupation loop: On Israel’s Gadi Eisenkot government",
+   "url": "https://www.thehindu.com/opinion/editorial/occupation-loop-on-israels-gadi-eisenkot-government/article71814228.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Back on track: On India-Canada bilateral ties",
+   "url": "https://www.thehindu.com/opinion/editorial/back-on-track-on-india-canada-bilateral-ties/article71814254.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "CPI(M) alleges nine Visakhapatnam hills razed in two and a half years",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/cpim-alleges-nine-visakhapatnam-hills-razed-in-two-and-a-half-years/article71819333.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Asansol coal mine blast and rescue: Day-by-day update",
+   "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Climate’s impact on seasonal migration in Maharashtra",
+   "url": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
+   "url": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+   "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
+   "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
+   "url": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "AI is opening a new frontier of exploitation in the Global South",
+   "url": "https://www.aljazeera.com/opinions/2026/12/16/ai-is-opening-a-new-frontier-of-exploitation-in-the-global-south?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump’s G20 photo lineup sparks debate as UK’s Burnham put at the back",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/16/trumps-g20-photo-lineup-sparks-debate-as-uks-burnham-put-at-the-back?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India coal mine blast death toll rises to 18, survivors unlikely",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUx6LUFhb0FBZGJQbzhsbWRINkQ4VEhCYmlaM05RaEd6UVd6WFBILVRwQW1GYWpkN29DVGQySnBzeVpLelFfSzFTWl9vSUVxRTVZcWZ0YXFsaEsxNFBRVTBqekVZVnB0ZDJrb1J0a2VJb1I3QjNBNF9ncjBISVhSNFpxNGVaaEhRV1kzclhXM0M4bHIyRFVGSDBoVlUyRDR6a0luVmRrSGRUQmNnV1dSR0l0NnpZdEc4UXBDdw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "'Typing error' stalls production, sales at India's biggest power bank maker",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT1N1ZlVjSFY5TkZZeVNFWTRMdWpSMm5lZ1JJYUJqeUZONU1JbDh3bmQzeUJPMldyM2NaRU45MHpUaFBUZnFuOWttdXEtNUtzd1Nkd0dCUXdrdGhMRlk0T2g0cktPSDh0ZlBLMXE0Z3FVUklrWFpIWDRDX0F0V01jQ2pLdzRIdHhZc0ZoV1NteXI2c2lLU2RZUjYyUzNoUndPd0xGSUdENHdJSVVVX29GcW80TG95aUk?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India and EU fail to conclude investment pact to coincide with trade deal",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjFlNzhUOXRQSDk0d3RWU3hITXduQ1F3d2ljOFREc1owRjVwN0pGNkNnb3ZXa3UxbWcyelBzSVhpdnlJalJ3SDBTR2Q1Xy1keE1jdGhXVXZrNUhYaE9UQXhIeEhlOWxWWTNHaW1nT1M3MTFGRDE2eHVHWjNqOTZ1ZjQwMFd0clNWbGlLRnAtNVliSEh0eVdhbnBfc19PTzh4cmlLUWtRaGh5aXBkWEswNA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's top court asks for Air India crash report to be submitted privately",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdllWUzNQVUE4MVpHMWt3TmZSUDZGd2k4eEQ4YWhJUzJOUUszYnBfZ1EzdFdwcTc5OGVMQWp2MjNLNzNZZzJsck4yLXZuT0hvMDNyVF9NdzF6SEE5R01DY2JZQ0puZHlrQ2lpcHBCck8wZnpNcTJuTk9XSlp1d203cmRUcU1wa3JpLWdyTU1rZHFKRTc3aW9NbGdzUDg3bEhtMFE0SmpZeWJTRTBKOWxWMURn?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Prime Minister participates in Plenary Sessions on Day 2 of the G20 Leaders’ Summit in Miami",
+  "English Translation of Prime Minister’s Remarks during the G20 Summit: Session 2-\"Energy Abundance\"",
+  "Vijay Diwas: Nation pays tribute to the bravehearts of India’s victory in 1971 war",
+  "MeitY–STPI's IGNITE Centre in Dehradun Provides Ready-to-Use Incubation Space and Tech Labs to Industry 4.0 Startups",
+  "Ministry of Jal Shakti Opens Citizen Feedback for Jal Sanchay Jan Bhagidari: Catch the Rain (JSJB:CTR) – 2026",
+  "VB–G RAM G Act ushers in a new era of rural employment guarantee with 125 days of wage employment; 66.33 crore person-days generated since its commencement",
+  "NCVET and Colleges and Institutes Canada (CICan) Sign Letter of Intent to Strengthen Cooperation in Vocational Education and Training",
+  "Russia and Ukraine conduct a prisoner exchange of 500 prisoners of war in Gomel, Belarus, as part of the first stage of the largest prisoner exchange in the war's history, involving 3,404 prisoners in total.",
+  "Officials in Sudan report that military drone strikes hit a training camp of the Rapid Support Forces outside Nyala, South Darfur, on weekend, killing at least 160 people and injuring about 200 others.",
+  "The casualty toll for the earthquake in Ningxia and Gansu, China, increases to 62 people killed and over 150 others injured.",
+  "The number of dead sea turtles recovered across Romblon, Philippines, rises to 143. Moreover, six others are reported found in Oriental Mindoro and three in Masbate.",
+  "The Philippine anti-graft court convicts detained businesswoman Janet Lim-Napoles, four of her employees, and four former officials of the Department of Agrarian Reform of 97 counts of malversation and 97 counts of graft, and sentences them to prison terms of up to 40 years in relation to the illegal disbursement of Malampaya funds in 2009.",
+  "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18."
+ ]
+}
