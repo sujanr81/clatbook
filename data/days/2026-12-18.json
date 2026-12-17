@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "date": "2026-12-18",
+ "summary": "Today's international developments highlight significant themes in constitutional jurisprudence, corporate consolidation, and comparative governance. In the United States, Congress asserted its ultimate legislative authority by overriding an executive veto to pass the Epstein Files Transparency Act II, demonstrating the power of checks and balances. In the United Kingdom, monumental proposals emerged to abolish the centuries-old unelected House of Lords in favor of an elected senate. In the Philippines, Vice President Sara Duterte was removed and barred from future public office following an impeachment conviction for betraying public trust. Meanwhile, in corporate affairs, South Korea's aviation sector consolidated into a single dominant flag carrier as Asiana Airlines concluded its final flight and merged into Korean Air.",
+ "motivation": "Mastering constitutional systems and comparative separation of powers builds sharp analytical clarity. Read every statute and principle with meticulous attention, dissecting operative conditions before choosing your answer.",
+ "stories": [
+  {
+   "id": "2026-12-18-s1",
+   "headline": "Korean Air Completes Mega Merger with Asiana Airlines",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "Asiana Airlines officially merged into Korean Air after concluding its final commercial flight.",
+    "The deal consolidates South Korea's aviation sector into a single dominant national flag carrier.",
+    "The merger required multi-year regulatory antitrust clearances from global competition authorities including the US, EU, and Japan.",
+    "Consolidation aims to enhance international competitiveness, route efficiency, and fleet scale.",
+    "The unified carrier creates one of the largest passenger and cargo airline networks in the Asia-Pacific."
+   ],
+   "why_it_matters": "Aviation mergers provide critical illustrations of global antitrust oversight, competition regulation, and market monopoly considerations tested in international trade law.",
+   "static_link": "In India, mergers and acquisitions are regulated by the Competition Commission of India (CCI) under the Competition Act, 2002 to prevent abuse of dominant position.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  },
+  {
+   "id": "2026-12-18-s2",
+   "headline": "US Congress Overrides Presidential Veto on Epstein Files Transparency Act",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The US House of Representatives and Senate successfully voted to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+    "A congressional veto override in the United States requires a mandatory two-thirds supermajority vote in both legislative chambers.",
+    "The legislation mandates full public disclosure and unsealing of government records regarding Jeffrey Epstein.",
+    "Veto overrides are historically rare and represent a significant assertion of congressional authority over the executive branch.",
+    "The statute now becomes federal law immediately despite executive opposition."
+   ],
+   "why_it_matters": "Understanding legislative checks and balances, separation of powers, and veto override mechanisms is essential for comparative constitutional law questions in CLAT.",
+   "static_link": "Unlike the US President's qualified veto, the President of India exercises absolute, suspensive, and pocket vetoes under Article 111 of the Constitution, but must give assent if Parliament repasses a returned bill.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  },
+  {
+   "id": "2026-12-18-s3",
+   "headline": "UK Proposes Abolishing House of Lords in Major Constitutional Reform",
+   "category": "Polity",
+   "region": "International",
+   "notes": [
+    "A constitutional proposal was unveiled in the United Kingdom to abolish the 700-year-old unelected House of Lords.",
+    "The reform proposes replacing the upper chamber with an elected federal-style Senate representing UK nations and regions.",
+    "The House of Lords currently consists of hereditary peers, life peers appointed by the Crown, and Church of England bishops.",
+    "Critics have long argued that an unelected upper chamber undermines democratic legitimacy in modern parliamentary democracy.",
+    "The transition would represent the most sweeping structural transformation of the Westminster parliamentary model in modern history."
+   ],
+   "why_it_matters": "Bicameralism and the structural evolution of upper legislative houses are core themes in comparative governance and constitutional jurisprudence.",
+   "static_link": "India's bicameral Parliament comprises the Rajya Sabha (Council of States under Article 80) and Lok Sabha (House of the People under Article 81), where the upper house represents the states.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  },
+  {
+   "id": "2026-12-18-s4",
+   "headline": "Philippine Senate Convicts and Removes Vice President Sara Duterte",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Philippine Senate, sitting as an impeachment court, convicted Vice President Sara Duterte.",
+    "The charges sustained against her included betrayal of public trust and culpable violation of the Constitution of the Philippines.",
+    "Following the guilty verdict, Duterte was formally stripped of the vice presidency.",
+    "The judgment imposed perpetual disqualification preventing her from ever holding any public office.",
+    "This marks one of the most consequential high-profile impeachment trials in Southeast Asian political history."
+   ],
+   "why_it_matters": "Impeachment processes and mechanisms for enforcing public accountability of high constitutional functionaries are frequent focal points for legal reasoning passages.",
+   "static_link": "In India, Article 61 prescribes the quasi-judicial procedure for the impeachment of the President, whereas the Vice President is removed by a resolution under Article 67(b).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Under Article 111 of the Indian Constitution, the President cannot withhold assent if a non-money bill is repassed by both Houses of Parliament.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "A two-thirds supermajority in both the Senate and the House of Representatives is needed to override a presidential veto in the United States.",
+   "type": "Static",
+   "topic": "Comparative Polity",
+   "verify": false
+  },
+  {
+   "fact": "Korean Air completed its consolidation with Asiana Airlines following the latter carrier's final scheduled commercial flight.",
+   "type": "Dynamic",
+   "topic": "Aviation & Economy",
+   "verify": false
+  },
+  {
+   "fact": "The Competition Commission of India was established under the Competition Act, 2002 to prevent practices having an appreciable adverse effect on competition.",
+   "type": "Static",
+   "topic": "Corporate Law",
+   "verify": false
+  },
+  {
+   "fact": "The House of Lords serves as the upper house of the Parliament of the United Kingdom and meets in the Palace of Westminster.",
+   "type": "Static",
+   "topic": "World History & Polity",
+   "verify": false
+  },
+  {
+   "fact": "Vice President Sara Duterte of the Philippines was convicted by the Senate on charges of constitutional violation and betrayal of public trust.",
+   "type": "Dynamic",
+   "topic": "International Affairs",
+   "verify": false
+  },
+  {
+   "fact": "Article 67(b) of the Constitution of India provides that the Vice President may be removed by an effective majority in the Rajya Sabha agreed to by the Lok Sabha.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "The United States Congress enacted the Epstein Files Transparency Act II after overturning an executive veto.",
+   "type": "Dynamic",
+   "topic": "Legislation",
+   "verify": false
+  },
+  {
+   "fact": "The Parliament Act of 1911 in the UK substantially reduced the powers of the House of Lords by removing its ability to veto monetary legislation.",
+   "type": "Static",
+   "topic": "Constitutional History",
+   "verify": false
+  },
+  {
+   "fact": "The maximum sanctioned strength of the Rajya Sabha in India is 250 members, of which 12 are nominated by the President under Article 80.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-18-l1",
+   "question": "Does the Environmental Disclosure Act become binding law despite the presidential veto?",
+   "options": [
+    "No, because an executive veto is absolute and permanently ends the legislative life of any enactment.",
+    "Yes, because the legislative chambers satisfied the supermajority threshold required to override the suspensive veto.",
+    "No, because business confidentiality cannot be subordinated to statutory disclosure norms without judicial approval.",
+    "Yes, but only if the Supreme Court of the country reviews and validates the override decision."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle, the veto is suspensive because the legislature possesses the constitutional power to enact the statute through a supermajority override. Since both chambers secured 72 percent support, surpassing the required two-thirds threshold, the veto was successfully overridden, making the act binding law.",
+   "title": "Legislative Supremacy and Veto Overrides",
+   "area": "Constitutional Law",
+   "principle": "An executive veto over legislation is suspensive if the constitution empowers the legislature to enact the bill into enforceable law through a specified supermajority override vote, nullifying the executive refusal.",
+   "facts": "A republic's legislature passes an Environmental Disclosure Act requiring oil corporations to publish emission logs. The President exercises a formal veto, citing business confidentiality. Reconvening within statutory deadlines, both legislative chambers record a vote of 72 percent in favour of enacting the bill notwithstanding the executive veto, exceeding the constitutionally mandated two-thirds threshold.",
+   "context": "Relates to Item 1, where the US Congress overrode an executive veto to enact the Epstein Files Transparency Act II.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  },
+  {
+   "id": "2026-12-18-l2",
+   "question": "Is Clara's lifetime disqualification from holding future public office legally sustainable under the principle?",
+   "options": [
+    "No, because stripping an elected leader of future electoral rights violates natural justice.",
+    "Yes, because an impeachment tribunal has unchecked discretion to impose criminal penal sentences.",
+    "No, because the electorate retains the sovereign right to forgive past misconduct in later elections.",
+    "Yes, because disqualification from future office is a recognized consequence of conviction for breach of public trust when ordained by law."
+   ],
+   "answer": "D",
+   "explanation": "The principle specifies that conviction by an impeachment tribunal for breach of public trust entails both removal and disqualification from future public service where ordained. The tribunal acted within this framework, making the disqualification legally valid.",
+   "title": "Public Trust and Disqualification from Office",
+   "area": "Administrative Law",
+   "principle": "A constitutional public servant convicted by a competent impeachment tribunal for breach of public trust automatically forfeits office and incurs disqualification from future public service where explicitly ordained by constitutional statute.",
+   "facts": "A state governor, Clara, diverted dedicated public disaster relief reserves into unmonitored private accounts. The designated legislative impeachment tribunal conducted a full inquiry, found her guilty of willful breach of public trust, and issued an order removing her from office along with a lifetime ban on contesting future public elections. Clara challenges the electoral ban, arguing that removal from office is the sole permissible consequence.",
+   "context": "Relates to Item 3, where Vice President Sara Duterte of the Philippines was convicted, removed, and perpetually disqualified from public office.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Perils and Promise of Reforming the Upper House",
+  "passage": [
+   "According to political commentators in Westminster following Prime Minister Andy Burnham's recent constitutional proposal, the age-old debate surrounding bicameralism has reached a defining inflection point. Advocates of constitutional reform argue that replacing an unelected upper chamber with a democratically elected senate is an overdue democratic imperative. For centuries, the House of Lords has endured as a peculiar historical anomaly: an institution populated by political appointees, hereditary peers, and religious prelates holding legislative veto power over elected representatives. In a modern democracy grounded in universal franchise, proponents contend that laws governing citizens must derive legitimacy solely from the ballot box. An elected second chamber, from this perspective, deepens popular representation and dismantles archaic patronage networks.",
+   "Conversely, traditionalists and institutional scholars caution that hasty democratic overhaul risks undermining the distinct virtues of bicameral governance. The foundational purpose of an upper house, as constitutional theorists often highlight, is not to mirror the lower house but to temper its transient majoritarian passions. The current non-partisan and appointed structure often enables experienced technocrats, former jurists, civil servants, and crossbench scientists to scrutinize convoluted legislation without calculating electoral fallout. Transforming the chamber into an elected body could inadvertently replicate the virulent partisanship and short-termism that frequently bedevil the lower house, producing gridlock rather than measured revision.",
+   "Furthermore, the introduction of an elected senate inevitably ignites intractable jurisdictional contests regarding legislative supremacy. In standard parliamentary models, the primacy of the lower house rests on its unique electoral mandate to introduce money bills and form the executive government. If senators also possess direct democratic mandates, conflicts over legislative gridlock will become endemic. Proponents counter that codified constitutional conventions can readily establish clear mechanisms for resolution, but such statutory demarcation often proves brittle when rival party majorities control the respective chambers.",
+   "Ultimately, the dispute reflects an enduring constitutional friction between raw democratic legitimacy and technocratic, deliberate scrutiny. While an elected upper chamber remedies an indefensible democratic deficit, reformers must construct adequate safeguards to retain independent expertise and prevent paralyzing institutional deadlock. Striking this equilibrium is essential to ensure that constitutional modernization enriches governance rather than simply duplicating partisan acrimony."
+  ],
+  "central_argument": "Replacing an unelected upper chamber with an elected senate satisfies democratic legitimacy, but risks introducing partisan paralysis and eroding expert legislative scrutiny.",
+  "arguments_for": [
+   "A modern democracy requires that all legislators derive authority from the popular ballot rather than patronage.",
+   "Electoral representation dismantles archaic hereditary privileges and broadens regional accountability.",
+   "Codified statutory limits can prevent legislative gridlock between competing chambers."
+  ],
+  "counterpoints": [
+   "Unelected and crossbench peers provide non-partisan expertise and scrutiny free from re-election pressures.",
+   "An elected upper house risks mirroring the virulent partisanship and short-termism of the lower house.",
+   "Competing democratic mandates inevitably spark constitutional deadlocks over legislative supremacy."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Bicameralism - A legislative system divided into two separate chambers or houses.",
+   "Patronage - The power to control appointments to public office on grounds of political allegiance.",
+   "Majoritarian - Principles or practices prioritizing the immediate power and desires of an electoral majority.",
+   "Legislative Supremacy - The constitutional doctrine establishing the pre-eminence of a specific legislative body in passing law."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-18-r1",
+    "question": "Which of the following best captures the main idea of the passage?",
+    "options": [
+     "The House of Lords must be abolished immediately to preserve British parliamentary supremacy.",
+     "Transforming an upper chamber into an elected senate balances democratic legitimacy against deliberative expertise.",
+     "An elected upper chamber is fundamentally incompatible with the principles of Westminster governance.",
+     "Technocratic scrutiny in parliamentary systems is consistently superior to democratic representation."
+    ],
+    "answer": "B",
+    "explanation": "The passage explores both the imperative of democratic legitimacy and the risk of losing non-partisan, deliberative legislative expertise when moving to an elected senate."
+   },
+   {
+    "id": "2026-12-18-r2",
+    "question": "Based on the passage, what consequence can be inferred if an upper chamber is directly elected?",
+    "options": [
+     "Crossbench technocrats and jurists will automatically dominate the legislative committees.",
+     "The executive branch will immediately cease to be accountable to the lower house.",
+     "The upper chamber may claim equal democratic authority, challenging the lower house's supremacy.",
+     "Voters will universally reject candidates affiliated with major political parties."
+    ],
+    "answer": "C",
+    "explanation": "The third paragraph notes that if senators possess direct democratic mandates, conflicts over legislative primacy will become endemic, challenging the traditional supremacy of the lower house."
+   },
+   {
+    "id": "2026-12-18-r3",
+    "question": "What is the primary tone of the author throughout the passage?",
+    "options": [
+     "Dismissive and cynical",
+     "Balanced and analytical",
+     "Vehement and polemical",
+     "Indifferent and superficial"
+    ],
+    "answer": "B",
+    "explanation": "The author presents both the virtues of democratic representation and the counterarguments regarding legislative scrutiny and deadlock in a thoughtful, balanced, and analytical manner."
+   },
+   {
+    "id": "2026-12-18-r4",
+    "question": "In the context of the second paragraph, what does the word 'bedevil' most nearly mean?",
+    "options": [
+     "Enrich or elevate",
+     "Plague or cause distress to",
+     "Pacify or harmonize",
+     "Regulate or codify"
+    ],
+    "answer": "B",
+    "explanation": "'Bedevil' means to cause continual trouble or distress; in the passage, it refers to virulent partisanship causing persistent trouble in the lower house."
+   },
+   {
+    "id": "2026-12-18-r5",
+    "question": "Which assumption underlies the traditionalists' defense of an appointed upper house?",
+    "options": [
+     "Non-elected legislators are entirely immune to personal political ideology or self-interest.",
+     "Freedom from electoral concerns allows legislators to prioritize meticulous scrutiny over political expediency.",
+     "The public generally lacks the competence to evaluate complex legislative proposals.",
+     "Hereditary peers consistently possess greater legal knowledge than democratically chosen representatives."
+    ],
+    "answer": "B",
+    "explanation": "Traditionalists assume that because appointed peers do not have to campaign or worry about electoral fallout, they can focus on thorough, objective scrutiny without short-term political pressures."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Bicameral",
+   "meaning": "Having two branches, chambers, or legislative houses.",
+   "pos": "Adjective",
+   "sentence": "The proposed constitutional reform seeks to retain a bicameral legislature while altering its membership composition.",
+   "synonyms": "two-chambered, dual-chamber",
+   "antonyms": "unicameral, single-chambered"
+  },
+  {
+   "word": "Bedevil",
+   "meaning": "To cause great and continual trouble, torment, or confusion.",
+   "pos": "Verb",
+   "sentence": "Partisan gridlock continues to bedevil policy negotiations in modern parliamentary democracies.",
+   "synonyms": "plague, afflict, torment, vex",
+   "antonyms": "benefit, assist, soothe, relieve"
+  },
+  {
+   "word": "Technocrat",
+   "meaning": "An expert or technical specialist who exercises administrative or governmental authority.",
+   "pos": "Noun",
+   "sentence": "The appointed chamber frequently relied on seasoned technocrats to evaluate complex economic regulations.",
+   "synonyms": "expert, specialist, professional",
+   "antonyms": "amateur, layperson, dilettante"
+  },
+  {
+   "word": "Inflection",
+   "meaning": "A turning point or change in direction, course, or state.",
+   "pos": "Noun",
+   "sentence": "The announcement marked an important inflection point in the nation's constitutional jurisprudence.",
+   "synonyms": "turning point, watershed, crossroads",
+   "antonyms": "continuation, plateau, stagnation"
+  },
+  {
+   "word": "Majoritarian",
+   "meaning": "Governed by, or asserting the supreme authority of, the majority.",
+   "pos": "Adjective",
+   "sentence": "The second chamber was intended to restrain raw majoritarian impulses from dictating unjust legislation.",
+   "synonyms": "majorist, popularist",
+   "antonyms": "minoritarian, pluralist, counter-majoritarian"
+  },
+  {
+   "word": "Demarcation",
+   "meaning": "The setting or marking of boundaries, limits, or distinctions.",
+   "pos": "Noun",
+   "sentence": "The constitution lacked a precise demarcation of authority between the two legislative houses.",
+   "synonyms": "delimitation, boundary, separation, distinction",
+   "antonyms": "conflation, merger, unification"
+  },
+  {
+   "word": "Endemic",
+   "meaning": "Regularly found and widespread among a particular group or area; persistently present.",
+   "pos": "Adjective",
+   "sentence": "Institutional deadlocks may become endemic if both houses claim equal democratic mandates.",
+   "synonyms": "pervasive, prevalent, systemic, rampant",
+   "antonyms": "rare, sporadic, exotic, anomalous"
+  },
+  {
+   "word": "Preponderance",
+   "meaning": "Superiority in weight, power, importance, or number.",
+   "pos": "Noun",
+   "sentence": "A preponderance of evidence led the senate to convict the impeached official.",
+   "synonyms": "dominance, supremacy, predominance, majority",
+   "antonyms": "subservience, minority, inferiority"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-18-q1",
+   "question": "Which two South Korean commercial airlines completed a major merger following the final flight of one of the carriers in December 2026?",
+   "options": [
+    "Korean Air and Asiana Airlines",
+    "Jeju Air and Jin Air",
+    "Korean Air and Eastar Jet",
+    "Asiana Airlines and T'way Air"
+   ],
+   "answer": "A",
+   "explanation": "Asiana Airlines operated its final flight and subsequently merged with Korean Air, unifying South Korea's two full-service legacy carriers.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-18-q2",
+   "question": "The United States Congress enacted the Epstein Files Transparency Act II into law primarily through which constitutional mechanism?",
+   "options": [
+    "A unanimous consent decree by the Supreme Court",
+    "A joint resolution signed by the Chief Justice",
+    "Overriding a presidential veto in both chambers",
+    "A national referendum approved by state governors"
+   ],
+   "answer": "C",
+   "explanation": "Under Article I, Section 7 of the US Constitution, Congress can override a presidential veto with a two-thirds vote in both the House and the Senate.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-18-q3",
+   "question": "Vice President Sara Duterte of the Philippines was removed from office following an impeachment conviction predicated on which specific ground?",
+   "options": [
+    "Electoral fraud during presidential campaigning",
+    "Betrayal of public trust and constitutional violations",
+    "Illegal trading of foreign assets during tenure",
+    "Refusal to swear allegiance to the legislature"
+   ],
+   "answer": "B",
+   "explanation": "Sara Duterte was convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, leading to her removal and disqualification.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-18-q4",
+   "question": "Under British constitutional reform proposals introduced by PM Andy Burnham, which historic institution is slated for replacement by an elected senate?",
+   "options": [
+    "The Supreme Court of the United Kingdom",
+    "The Judicial Committee of the Privy Council",
+    "The House of Commons",
+    "The House of Lords"
+   ],
+   "answer": "D",
+   "explanation": "The proposal focuses on replacing the 700-year-old unelected House of Lords with an elected upper chamber representing nations and regions.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-18-q5",
+   "question": "Under the Indian Constitution, which Article empowers Parliament to create or abolish a Legislative Council (Vidhan Parishad) in a State?",
+   "options": [
+    "Article 169",
+    "Article 249",
+    "Article 123",
+    "Article 356"
+   ],
+   "answer": "A",
+   "explanation": "Article 169 provides for the abolition or creation of Legislative Councils in States if the Legislative Assembly passes a resolution by special majority.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-18-q6",
+   "question": "In the context of the Indian Parliament, what is the maximum permissible constitutional strength of the Rajya Sabha as stipulated under Article 80?",
+   "options": [
+    "245 members",
+    "250 members",
+    "252 members",
+    "260 members"
+   ],
+   "answer": "B",
+   "explanation": "Article 80 of the Constitution fixes the maximum permissible strength of the Rajya Sabha at 250 (up to 238 state/UT representatives and 12 nominated).",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-18-q7",
+   "question": "Principle: An impeachment conviction legally disqualifies an official only if prescribed by the constitutional text governing removal.\nFacts: Official X is convicted by an impeachment court in Country Z whose constitution allows removal and perpetual disqualification. Can X run for office?",
+   "options": [
+    "Yes, because universal adult suffrage overrides legislative impeachment decrees.",
+    "Yes, provided Official X obtains a pardon from the sitting head of state.",
+    "No, because the governing constitutional text expressly permits perpetual disqualification.",
+    "No, but only until the subsequent general legislative election concludes."
+   ],
+   "answer": "C",
+   "explanation": "Applying the stated principle, because Country Z's constitution authorizes perpetual disqualification upon impeachment conviction, Official X is barred from running.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-18-q8",
+   "question": "Principle: A legislative veto override requires an extraordinary majority in each chamber to convert a rejected bill into statutory law.\nFacts: A statute receives a simple majority override in the Senate and an extraordinary majority in the House. Has the bill become enforceable law?",
+   "options": [
+    "Yes, because an extraordinary majority in one chamber satisfies the override test.",
+    "No, because an extraordinary majority was required in each chamber to override the veto.",
+    "Yes, because the executive must assent once the lower chamber approves it.",
+    "No, but the judiciary has discretionary power to enforce the statute regardless."
+   ],
+   "answer": "B",
+   "explanation": "Under the principle, the override requires an extraordinary majority in each chamber; obtaining it in only one means the veto remains effective.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-18-q9",
+   "question": "Select the option that is closest in meaning to 'ANOMALY' as used to describe an unexpected or irregular institution.",
+   "options": [
+    "Benchmark",
+    "Paradigm",
+    "Aberration",
+    "Consensus"
+   ],
+   "answer": "C",
+   "explanation": "'Anomaly' refers to something that deviates from what is standard, normal, or expected, making 'aberration' the direct synonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-18-q10",
+   "question": "Identify the word most nearly OPPOSITE in meaning to 'PATRONAGE' when referring to public appointments.",
+   "options": [
+    "Favoritism",
+    "Nepotism",
+    "Meritocracy",
+    "Partisanship"
+   ],
+   "answer": "C",
+   "explanation": "'Patronage' involves conferring appointments based on political loyalty or favoritism; 'meritocracy' assigns positions based on merit and ability.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Dead with pollutants: on the Court and Palar river pollution",
+   "url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Different tracks: on India’s EU and U.S. trade deals",
+   "url": "https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bad blood: on Chhattisgarh’s Adivasi protests",
+   "url": "https://www.thehindu.com/opinion/editorial/bad-blood-on-chhattisgarhs-adivasi-protests/article71823242.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Collective failure: on the Donald Trump-hosted G-20 summit",
+   "url": "https://www.thehindu.com/opinion/editorial/collective-failure-on-the-donald-trump-hosted-g-20-summit/article71823383.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
+   "url": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "AIADMK members move Madras High Court questioning Palaniswami’s actions",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "NISHAD party ends protest after assurance from U.P. government",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-ends-protest-after-assurance-from-up-government/article71828107.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US deputy ambassador to UN departs, leaving looming leadership gap",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-deputy-ambassador-to-un-departs-leaving-looming-leadership-gap?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
+   "url": "https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report",
+   "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+   "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Iran attacks most tankers in single day since start of war",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdXIxYnpIcHhZd2tIR0tOdzhtNzBod3NQa0ZfSFM1eDNmcWozUDVRbTVOQWY1RGFhbmNzMUFZWW9OTUZmajNvek1KN2pKRW51TXNRVDVCUlgxNUY0U0k1Qi1KNTluZTBYVzlOaHF4eDRURmtSbjFQVmNUSXNYUEFIMGd5QmdKYTl1Tk1QV05teFFNQkFHd2xWb3YyaFo1cnNnZVVhbEkwbFptOExyck1JMmJTYlFPRkVIOGw1MDJfZUJJNmZ6?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India mine blast kills 36, prospects dim for about two dozen trapped miners",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdGVtejFGb3dNeHJEQmNZWVNtTWFUd0R0LVdDQ3BheWhadzVTTTJWQ3VhcDNTNldjNGRpYmhKdFZELXdXMnd6Y3ZKbEFBY2tMSllyMS1CeGNoWl9PSEZLY2ZwTTk5SlRkRjlEMEdmcWE1dlNGSzlDckR4andZTC11Um9VQkJIdElXN01BS0NfMUV2Y2c4OV9RenIzeFEzWVBJTE9zQnZPTXFSbUN4M19ZOGJSS0xVR3NGaFBvTjN3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Coal mine deaths rise in India as more private operators enter sector",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOTNtb09qMGxYdTdER19QU2xIZFJ4RXlWZTZ4cVVPNHVNUkhCa05TWmFSOHNtc3ZwVUZPV1RkTjFPcV9qZDd4Uy13U084RXd1czZSeVhIS3JYZEd6alJQVDBiOUVJWDZxRUthNlRMU3JQcF94b3hsTy1TWllfbEt6dWFNSjJZZjRybVdFMVJ1cno1QVZfNHhxTmdkWkt5Tjh3S3U4QzFGZ05pYl9oUndwMg?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Music labels seek to overturn OpenAI's landmark court win in India",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHpJRXhpMDM1Snl4VHZPTUFvTUhHaHI5MFRZaTRYcEppN0VsZUxSSkdfZG5vXzFmcG5EWnR6allqRXJiUTR1VHFWNmlqNkVLalZtMmJIYkVjMlJLUGo1dEtHY3NkYVB0Z2FtZkhiOWNWVGVaUUV3aXZtMjF0U25wTUhqMHdZVDI3amdDMU5GbVJmZUc3b3NiWkJtR1ZoMURJaUhN?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Punjab National Bank approves $1.09 billion fundraise",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEpDLXpFdThMVW9ZeU44Y2tWcUR6Y0d3dHMxeEFjelJQOXNScm1vVzJvMkZMVUU5QUNtMThVM24tWXZiLWdKTHp1WEVvSXB1dXU0V3cyX3RFYkJIamZKS3dlWnk4S0lYQXo4dWpKNXhncDc2QnZVR3A2Q3doV3l3bVMta3BMUG9qT1FIcmNCbGRRWmRYRno1dVlpNndLR2tXWG56X215R3hQZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India PM Modi meets Ukraine's Zelenskiy in Brussels",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzBqZUJVdi1Mamo2UjIyWXRPWmV6Z0RrWlZHQXd1YzhoTVRGa1FsQnNJSktpeW1TZDZJS0QxaTlFZTdDeVRremZTV3NvLWc0a2dzQ1l1SmpoXy1DclNGWnBpTGJ3UjJQa0tseHlRbW1BU0pkTDVjQXBGTkotNDF1Q2tYQmp4OUdDZjBieFQxeUNsYmRTMEtFaEFOZw?oc=5"
+  }
+ ],
+ "source_titles": [
+  "South Korean airline Asiana Airlines merges with Korean Air after taking its final flight.",
+  "The United States House of Representatives and the United States Senate both vote to override Donald Trump's veto of the Epstein Files Transparency Act II.",
+  "Prime Minister Andy Burnham announces his proposal to replace the 700-year old unelected House of Lords with an elected senate.",
+  "Vice President of the Philippines Sara Duterte is convicted for betrayal of public trust and culpable violation of the Constitution of the Philippines, removed from her position, and perpetually disqualified from holding public office."
+ ]
+}
