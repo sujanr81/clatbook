@@ -1,0 +1,558 @@
+{
+ "version": 1,
+ "date": "2026-12-19",
+ "summary": "Today's legal and international developments emphasize critical mechanisms in counter-terrorism enforcement and constitutional criminal jurisprudence. The United States Department of State designated the neo-Nazi group Maniac Murder Cult as a Foreign Terrorist Organization, invoking strict international sanctions and barring any form of material aid. Meanwhile, Luigi Mangione was sentenced to over 35 years in federal prison for the 2024 stalking and murder of healthcare executive Brian Thompson, alongside facing distinct state charges in New York. For CLAT aspirants, these cases underline vital legal concepts including the doctrine of double jeopardy, dual sovereignty in criminal law, statutory elements of distinct offences, and domestic and global counter-terrorism regimes under statutes like India's UAPA.",
+ "motivation": "Consistency transforms ambition into achievement. Today, review the constitutional protections under Article 20 of the Indian Constitution, especially the nuances of double jeopardy and ex post facto laws, to sharpen your legal reasoning skills.",
+ "stories": [
+  {
+   "id": "2026-12-19-s1",
+   "headline": "US Designates Neo-Nazi Maniac Murder Cult as Foreign Terrorist Organization",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The US Department of State has formally designated the neo-Nazi group known as Maniac Murder Cult as a Foreign Terrorist Organization.",
+    "The designation imposes severe financial sanctions, including asset freezes and travel restrictions on members and affiliates.",
+    "Under federal statutes, providing any material support or logistical resources to the designated group is strictly criminalized.",
+    "Also known as MKU, the group is notorious for promoting violent extremism, hate crimes, and transnational white supremacist propaganda.",
+    "The move highlights heightened global law enforcement scrutiny against transnational violent accelerationist movements."
+   ],
+   "why_it_matters": "Illustrates how international sanctions and counter-terrorism designation mechanisms operate, a frequent theme in CLAT static and dynamic legal awareness.",
+   "static_link": "In India, terrorist organizations and individuals are designated under the Unlawful Activities (Prevention) Act (UAPA), 1967, primarily under Chapter VI and Section 35.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+   }
+  },
+  {
+   "id": "2026-12-19-s2",
+   "headline": "Luigi Mangione Sentenced to Over 35 Years for Brian Thompson Murder",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "Luigi Mangione received a sentence of over 35 years in US federal prison for the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+    "The federal conviction encompasses charges of interstate stalking resulting in death and firearm-related offences.",
+    "The fatal shooting occurred in December 2024 outside a Manhattan hotel hosting an annual corporate investor conference.",
+    "Despite federal sentencing, Mangione continues to face separate state-level criminal charges brought by the State of New York.",
+    "The case has triggered international discourse on healthcare industry scrutiny, executive security, and dual-jurisdiction trials."
+   ],
+   "why_it_matters": "Crucial for understanding how federal systems handle dual prosecution, jurisdictional overlaps, and the constitutional limits of double jeopardy.",
+   "static_link": "Under Indian law, Article 20(2) of the Constitution safeguards citizens against double jeopardy, establishing that no person shall be prosecuted and punished twice for the same offence.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Foreign Terrorist Organization (FTO) designations in the US are issued by the Secretary of State under Section 219 of the Immigration and Nationality Act.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "In India, the Central Government is empowered to notify organizations as terrorist outfits under the First Schedule of the UAPA, 1967.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "The doctrine of dual sovereignty in federal systems permits both federal and provincial or state authorities to try a defendant for distinct violations arising from one act.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Article 20(2) of the Constitution of India incorporates the common law principle of 'autrefois convict', barring double jeopardy.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "The Latin maxim 'nemo debet bis vexari pro una et eadem causa' translates to no man should be twice vexed for one and the same cause.",
+   "type": "Static",
+   "topic": "Legal Maxim",
+   "verify": false
+  },
+  {
+   "fact": "In India, murder is punishable under Section 103 of the Bharatiya Nyaya Sanhita, 2023, which replaced Section 302 of the Indian Penal Code.",
+   "type": "Static",
+   "topic": "Criminal Law",
+   "verify": false
+  },
+  {
+   "fact": "The Financial Action Task Force (FATF), formed in 1989 by the G7, establishes global standards to counter terrorist financing.",
+   "type": "Static",
+   "topic": "International Bodies",
+   "verify": false
+  },
+  {
+   "fact": "Extradition procedures in India are regulated by the Extradition Act, 1962, based on reciprocal treaties and multilateral conventions.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Interstate stalking resulting in death is categorized as a federal crime in the United States under Title 18 of the United States Code.",
+   "type": "Dynamic",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Neo-Nazi accelerationism is an extremist doctrine that advocates committing acts of targeted violence to hasten societal collapse.",
+   "type": "Dynamic",
+   "topic": "International",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-19-l1",
+   "question": "Is Vikas's challenge against the murder prosecution sustainable under the given principle?",
+   "options": [
+    "Yes, because both charges arise out of a single continuous course of physical conduct by Vikas.",
+    "No, because illegal firearm possession and murder are distinct offences having different statutory ingredients.",
+    "Yes, because the state must exhaust all criminal charges in one single unified proceeding.",
+    "No, because protection against double jeopardy is available exclusively in civil proceedings and tort actions."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, double jeopardy only prevents repeated prosecution for the same offence. If one act gives rise to two distinct offences with different statutory ingredients, separate prosecutions are permissible. Unlawful possession of a firearm and murder require entirely different legal elements, so the second trial does not violate the principle.",
+   "title": "Double Jeopardy and Distinct Statutory Offences",
+   "area": "Constitutional Law",
+   "principle": "Protection against double jeopardy bars prosecuting or punishing an individual more than once for the same offence. However, when the same act constitutes two distinct offences with different statutory ingredients under different laws, prosecution for each distinct offence is legally valid and does not violate the protection against double jeopardy.",
+   "facts": "Vikas carried an unlicensed firearm into a high-security zone and shot a corporate executive, causing his death. Vikas was prosecuted, convicted, and sentenced to ten years' imprisonment by a competent court for the offence of unlawful possession of an unlicensed firearm. Later, the prosecution filed a separate indictment against Vikas charging him with murder. Vikas claims the murder trial is barred by double jeopardy because both charges originate from the exact same physical incident.",
+   "context": "Reflects the ongoing legal situation of Luigi Mangione, who was sentenced in federal court for federal crimes like stalking while continuing to face separate murder and weapons charges in New York state court.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+   }
+  },
+  {
+   "id": "2026-12-19-l2",
+   "question": "Applying the stated principle, who is liable for providing material support to the unlawful organization?",
+   "options": [
+    "Both Sameer and Farhan are liable because both rendered assistance that aided the organization's operations.",
+    "Neither Sameer nor Farhan is liable because neither directly committed an act of physical violence.",
+    "Only Sameer is liable because he knowingly provided technical and financial services with knowledge of the ban, whereas Farhan acted innocently in the ordinary course of business.",
+    "Only Farhan is liable because physical services to transport vehicles present a greater operational hazard than digital server maintenance."
+   ],
+   "answer": "C",
+   "explanation": "Under the principle, liability requires knowingly providing resources with knowledge of the group's designated status. Sameer knew of the ban and knowingly managed servers and funds, making him liable. Farhan carried out a standard commercial transaction without knowledge of the organization's status, exempting him from liability.",
+   "title": "Material Support to Unlawful Organizations",
+   "area": "Criminal Law",
+   "principle": "Any person who knowingly provides financial, technical, or logistical resources to an association designated as an unlawful or terrorist organization, while having knowledge of such designation, commits the offence of providing material support. Legitimate commercial transactions conducted without knowledge of the organization's unlawful status do not incur liability.",
+   "facts": "The central government declared an outfit named 'Subversive Front' an unlawful association via a public gazette notification. Sameer, a software consultant who followed news of the ban, agreed to maintain their encrypted servers and route funds for their operational cells. Farhan, an automobile mechanic unaware of the ban or the group, repaired a vehicle brought into his garage at standard commercial rates by a member of the Subversive Front.",
+   "context": "Corresponds to the US designation of the Maniac Murder Cult as a Foreign Terrorist Organization, which legally triggers severe criminal liability for anyone providing material assistance or resources to the group.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Peril of Vigilante Justice and the Sanctity of the Rule of Law",
+  "passage": [
+   "The sentencing of Luigi Mangione to over thirty-five years in federal prison for the calculated assassination of healthcare executive Brian Thompson brings a somber, necessary closure to an alarming episode of public violence. In the immediate aftermath of the killing, an unsettling cross-section of online discourse appeared to romanticize the act, casting the perpetrator as a contemporary folk hero striking against perceived corporate callousness. Such adulation is not merely misguided; it strikes at the very foundations of civilized constitutionalism. When individual grievances, however acute or widespread, are permitted to justify targeted bloodshed, the line separating justice from absolute anarchy dissolves.",
+   "Undeniably, modern corporate institutions often operate with an opacity that breeds deep societal resentment. In sectors as vital as private healthcare, where bureaucratic denials of claims directly touch upon life and death, public frustration is both real and palpable. Critics of the existing economic order argue that traditional avenues of democratic redress—legislative reform, regulatory enforcement, and tort litigation—move at a glacial pace, leaving marginalized citizens feeling structurally powerless. Yet acknowledging systemic failure must never be conflated with legitimizing vigilantism. The deliberate taking of human life outside due process cannot be condoned as political expression.",
+   "History demonstrates that once extrajudicial retribution is normalized, its boundaries invariably expand beyond control. A society that rationalizes murder in pursuit of corporate accountability leaves the definition of legitimate targets to individual whim. Today, an aggrieved citizen targets a health insurance executive; tomorrow, another might assassinate a judge, an engineer, or an elected representative whose decisions displease them. This descent into ideological radicalism mirrors the dangerous pathology of extremist networks and violent fringe cults, which invariably invent self-righteous moral justifications for their terror. Due process is not an obstacle to justice; it is the sole safeguard ensuring that power is exercised without arbitrary cruelty.",
+   "Legal systems must, of course, confront the root causes of public disillusionment by strengthening institutional accountability, ensuring transparent corporate governance, and guaranteeing meaningful legal remedies for systemic harm. However, justice cannot be pursued through the barrel of a gun. The severe federal sentence handed down in this case sends an unmistakable deterrence signal: societal reform cannot be extorted through terror, and retribution will invariably be met with the full, unyielding weight of the criminal law."
+  ],
+  "central_argument": "Vigilante violence and extrajudicial retribution cannot be excused by systemic grievances, as only adherence to the rule of law prevents society from descending into arbitrary terror.",
+  "arguments_for": [
+   "Legitimizing vigilante violence sets a perilous precedent where any aggrieved citizen can arbitrarily designate and assassinate targets.",
+   "Due process is the indispensable pillar of constitutionalism that prevents society from lapsing into anarchy and lawlessness.",
+   "Extremist violence and retribution ultimately undermine genuine systemic reform and mirror the dangerous pathology of radical groups."
+  ],
+  "counterpoints": [
+   "Modern corporate practices often inflict immense harm on citizens while insulated by bureaucratic opacity and slow legal remedies.",
+   "Democratic channels such as legislative reform and regulatory action frequently move too slowly to address life-or-death citizen grievances.",
+   "Public sympathy for vigilantes often stems from widespread, legitimate disillusionment with institutional unaccountability."
+  ],
+  "tone": "Judicious",
+  "key_terms": [
+   "Vigilantism - The act of taking the law into one's own hands without legal authority.",
+   "Constitutionalism - A political philosophy adhering to a system of government restrained by established law.",
+   "Extrajudicial - Performed without the sanction or authorization of a court or legal system.",
+   "Due Process - Fair treatment through the normal judicial system, especially as a citizen's entitlement.",
+   "Tort Litigation - Civil legal proceedings seeking compensation for civil wrongs or injuries."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-19-r1",
+    "question": "What is the primary message conveyed by the author in the passage?",
+    "options": [
+     "Corporate executives deserve legal immunity from public accountability to prevent violence.",
+     "Systemic grievances, however genuine, can never justify extrajudicial violence or vigilantism.",
+     "Federal sentencing guidelines in the United States are disproportionately harsh toward activists.",
+     "Legislative bodies should cede their authority to public tribunals during institutional crises."
+    ],
+    "answer": "B",
+    "explanation": "The passage consistently argues that while public grievances against corporate institutions may be real, vigilante acts and murder completely undermine the rule of law."
+   },
+   {
+    "id": "2026-12-19-r2",
+    "question": "Based on the passage, why is romanticizing vigilante acts particularly perilous for society?",
+    "options": [
+     "It forces corporations to permanently shut down essential life-saving operations.",
+     "It allows individual whim rather than law to determine who deserves retribution.",
+     "It accelerates statutory reforms at the expense of fiscal discipline in the economy.",
+     "It eliminates the distinction between federal jurisdiction and state jurisdiction."
+    ],
+    "answer": "B",
+    "explanation": "Paragraph 3 notes that normalizing extrajudicial retribution leaves the definition of legitimate targets to individual whim, expanding violence beyond control."
+   },
+   {
+    "id": "2026-12-19-r3",
+    "question": "Which of the following best describes the tone of the author throughout the passage?",
+    "options": [
+     "Disdainful and cynical",
+     "Measured and principled",
+     "Passionate and anarchic",
+     "Apathetic and noncommittal"
+    ],
+    "answer": "B",
+    "explanation": "The author takes a measured, balanced, and principled stance, recognizing systemic frustrations while firmly defending the rule of law and due process."
+   },
+   {
+    "id": "2026-12-19-r4",
+    "question": "In the context of paragraph 2, the word 'opacity' most nearly means:",
+    "options": [
+     "Lack of transparency or clarity",
+     "Excessive financial fragility",
+     "Uncompromising physical density",
+     "Swift institutional adaptability"
+    ],
+    "answer": "A",
+    "explanation": "'Opacity' in the context of corporate institutions refers to being non-transparent, secretive, or difficult to understand and scrutinize."
+   },
+   {
+    "id": "2026-12-19-r5",
+    "question": "Which assumption underlies the author's argument regarding the federal sentence in the final paragraph?",
+    "options": [
+     "Strict legal punishment can dissuade future individuals from resorting to violent vigilantism.",
+     "Severe sentences invariably eradicate the underlying systemic grievances in healthcare.",
+     "Federal criminal courts have jurisdiction over all corporate administrative decisions.",
+     "Extremist organizations disband immediately when their members are incarcerated."
+    ],
+    "answer": "A",
+    "explanation": "The author states the severe sentence 'sends an unmistakable deterrence signal', assuming that legal punishment deters people from taking the law into their own hands."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Vigilantism",
+   "meaning": "Law enforcement or retribution undertaken without legal authority by a self-appointed group or individual.",
+   "pos": "noun",
+   "sentence": "The court emphasized that vigilantism cannot be tolerated in a constitutional democracy governed by law.",
+   "synonyms": "retribution, rough justice, taking the law into one's own hands",
+   "antonyms": "due process, legality, institutional justice"
+  },
+  {
+   "word": "Callousness",
+   "meaning": "Insensitive and cruel disregard for others.",
+   "pos": "noun",
+   "sentence": "The public voiced anger over what they perceived as bureaucratic callousness in handling medical claims.",
+   "synonyms": "insensitivity, coldness, ruthlessness, apathy",
+   "antonyms": "compassion, empathy, kindness, benevolence"
+  },
+  {
+   "word": "Extrajudicial",
+   "meaning": "Happening outside the normal course of legal proceedings or court authorization.",
+   "pos": "adjective",
+   "sentence": "Human rights bodies consistently condemn extrajudicial killings by any state or non-state actor.",
+   "synonyms": "unauthorized, illegal, extralegal, summary",
+   "antonyms": "judicial, legal, constitutional, statutory"
+  },
+  {
+   "word": "Pathology",
+   "meaning": "An unhealthy, abnormal, or harmful condition or pattern of behavior.",
+   "pos": "noun",
+   "sentence": "The violent manifesto mirrored the dangerous pathology of violent extremist factions.",
+   "synonyms": "abnormality, affliction, disease, dysfunction",
+   "antonyms": "health, normality, soundness, sanity"
+  },
+  {
+   "word": "Conflate",
+   "meaning": "To combine two or more distinct concepts or ideas into one.",
+   "pos": "verb",
+   "sentence": "One should not conflate legitimate public protest with unlawful acts of violence.",
+   "synonyms": "fuse, blend, merge, confuse",
+   "antonyms": "differentiate, separate, distinguish, isolate"
+  },
+  {
+   "word": "Deterrence",
+   "meaning": "The action of discouraging an action or event through instilling fear of the consequences.",
+   "pos": "noun",
+   "sentence": "Penal theories consider deterrence a primary objective when punishing severe criminal conduct.",
+   "synonyms": "prevention, disincentive, discouragement, warning",
+   "antonyms": "encouragement, incitement, incentive, promotion"
+  },
+  {
+   "word": "Opacity",
+   "meaning": "The state or quality of being obscure, non-transparent, or difficult to understand.",
+   "pos": "noun",
+   "sentence": "Public mistrust deepened due to the persistent opacity surrounding corporate denial algorithms.",
+   "synonyms": "obscurity, murkiness, ambiguity, secrecy",
+   "antonyms": "transparency, clarity, lucidity, openness"
+  },
+  {
+   "word": "Extort",
+   "meaning": "To obtain something by force, threats, or other unfair means.",
+   "pos": "verb",
+   "sentence": "Extremists must realize that social policy changes cannot be extorted through intimidation.",
+   "synonyms": "wrest, extract, coerce, blackmail",
+   "antonyms": "yield, forfeit, surrender, bestow"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-19-q1",
+   "question": "Which group was designated as a foreign terrorist organization by the US Department of State in late 2026?",
+   "options": [
+    "Maniac Murder Cult",
+    "National Action Front",
+    "Order of Nine Angles",
+    "Atomwaffen Brigade"
+   ],
+   "answer": "A",
+   "explanation": "The US Department of State designated the neo-Nazi group Maniac Murder Cult as a foreign terrorist organization.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-19-q2",
+   "question": "Luigi Mangione was sentenced to over 35 years in US federal prison for the murder and stalking of which corporate CEO?",
+   "options": [
+    "David Cordani",
+    "Brian Thompson",
+    "Gail Boudreaux",
+    "Bruce Broussard"
+   ],
+   "answer": "B",
+   "explanation": "Luigi Mangione was sentenced to federal prison for the stalking and murder of UnitedHealthcare CEO Brian Thompson.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-19-q3",
+   "question": "Which authority in the United States officially designates foreign entities as Foreign Terrorist Organizations (FTOs)?",
+   "options": [
+    "Department of Defense",
+    "Federal Bureau of Investigation",
+    "Department of State",
+    "Central Intelligence Agency"
+   ],
+   "answer": "C",
+   "explanation": "Under Section 219 of the Immigration and Nationality Act, the US Secretary of State designates FTOs.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-19-q4",
+   "question": "Besides federal prison sentencing, which jurisdiction brought separate pending state criminal charges against Luigi Mangione?",
+   "options": [
+    "State of New Jersey",
+    "State of Pennsylvania",
+    "State of California",
+    "State of New York"
+   ],
+   "answer": "D",
+   "explanation": "Mangione remains subject to state-level criminal charges brought by prosecutors in the State of New York.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-19-q5",
+   "question": "Under the Constitution of India, which Article guarantees protection against double jeopardy (no person prosecuted twice)?",
+   "options": [
+    "Article 20(2)",
+    "Article 21",
+    "Article 22(1)",
+    "Article 19(1)(a)"
+   ],
+   "answer": "A",
+   "explanation": "Article 20(2) states that no person shall be prosecuted and punished for the same offence more than once.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-19-q6",
+   "question": "Which legal legislation serves as the principal anti-terror statute in India for designating terrorist organisations?",
+   "options": [
+    "National Investigation Agency Act, 2008",
+    "Unlawful Activities (Prevention) Act, 1967",
+    "Armed Forces Special Powers Act, 1958",
+    "Prevention of Money Laundering Act, 2002"
+   ],
+   "answer": "B",
+   "explanation": "The Unlawful Activities (Prevention) Act, 1967 (UAPA) provides the statutory regime for designating terrorist groups and individuals in India.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-19-q7",
+   "question": "Principle: An individual who intentionally causes the death of another commits murder unless acting in lawful private defence.\nFacts: Raman shoots a corrupt manager believing he is saving poor clients. Raman claims self-defence. Is he liable for murder?",
+   "options": [
+    "No, because Raman was motivated by the public interest and protecting vulnerable clients.",
+    "No, because corrupt acts negate the legal right to life of the corporate executive.",
+    "Yes, because self-defence requires an imminent threat of unlawful force, which was absent.",
+    "Yes, but only if the family of the deceased files a private tort claim in a civil court."
+   ],
+   "answer": "C",
+   "explanation": "Private defence requires imminent unlawful harm to person or property. Redressing social grievances through premeditated killing constitutes murder.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-19-q8",
+   "question": "Principle: Under federal dual sovereignty, an act violating both federal and state criminal laws can be prosecuted by both.\nFacts: Dev commits cyber fraud violating federal wire fraud acts and state theft laws. Can Dev face two distinct trials?",
+   "options": [
+    "Yes, because state and federal governments are distinct sovereigns with distinct penal laws.",
+    "No, because doing so violates the fundamental constitutional protection against double jeopardy.",
+    "No, because federal jurisdiction always completely extinguishes any state court prosecution.",
+    "Yes, but only if Dev gives voluntary written consent to be tried in both jurisdictions."
+   ],
+   "answer": "A",
+   "explanation": "Under the dual sovereignty doctrine, federal and state governments are distinct sovereigns, each entitled to punish infractions of their own laws.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-19-q9",
+   "question": "In the sentence 'Online forums began to romanticize the fugitive's motives', what does 'romanticize' most closely mean?",
+   "options": [
+    "To evaluate with objective scrutiny",
+    "To present something as heroic or appealing rather than reality",
+    "To criticize sharply on moral grounds",
+    "To negotiate terms of criminal surrender"
+   ],
+   "answer": "B",
+   "explanation": "'Romanticize' means to view or present something in an unrealistic, idealized, or heroic manner.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-19-q10",
+   "question": "Choose the word most opposite in meaning to 'callousness' as used in discussions of corporate indifference:",
+   "options": [
+    "Ruthlessness",
+    "Insolence",
+    "Compassion",
+    "Obduracy"
+   ],
+   "answer": "C",
+   "explanation": "'Callousness' means unfeeling insensitivity; its direct antonym is 'compassion' or 'empathy'.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Sealed cover-up: on the Court and the 2025 Air India crash investigation",
+   "url": "https://www.thehindu.com/opinion/editorial/sealed-cover-up-on-the-court-and-the-2025-air-india-crash-investigation/article71831607.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Safety undermined: on the Chinakuri mine disaster",
+   "url": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Dead with pollutants: on the Court and Palar river pollution",
+   "url": "https://www.thehindu.com/opinion/editorial/dead-with-pollutants-on-the-court-and-palar-river-pollution/article71827283.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Different tracks: on India’s EU and U.S. trade deals",
+   "url": "https://www.thehindu.com/opinion/editorial/different-tracks-on-indias-eu-and-us-trade-deals/article71827310.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
+   "url": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Will detect, deport every infiltrator from country, delete their names from voter lists: Amit Shah",
+   "url": "https://www.thehindu.com/news/national/will-detect-deport-every-infiltrator-from-country-delete-their-names-from-voter-lists-amit-shah/article71832805.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/541-graduands-receive-degrees-during-73rd-graduation-day-of-am-jain-college/article71831670.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Luigi Mangione sentenced to over 35 years after health exec killing",
+   "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+   "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+   "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
+   "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India halts subsidised rooftop solar applications after reaching target",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYUpybndRMElFMjJoQjBFV0FXb1hFeHJZWkYwbkFmRDJ2NlVhU3hQd1UyWUVSY1F4S2lKakkwRFNvWFpoTDJqYkp2TS1xR2Y1cWF4YmMzX29IQXFkTDJ0NWUwWWRnNE5DXzlFSlk5MVdibHhtWVM2Y1RtcjFXLV9lc0JZbGVJTHc3V3dBeVRKZ2ktblpfdXUtOHYzTzJzaHMwaFdRTGpqSDZoNWxDbGZKeHB3RUVSYnIzWEp4RVlNZWg?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India coal mine rescue resumes despite deadly gases, death toll hits 42",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdW5wcWVuT1BMOEFhSnhOYjFSN29ZOG9fTEVMUURRV3lXVEFHOWdnMnh2alM3VC01a1pqLThTdEVxbnRTUjhFZG1XNVVibkFpOVJMV2ZvbDdOVTRsczVLYWlvTUM0Vlp6SU54RER0ekxzMU90SU5hUlpGUnJKY3pCaHdLelozSG9BWDZ2aWluS0k4MllZX1dHa29HbEVlQzVzaWNBdVgzQTVxTlRWaGRLUndlWElIdzV3UW5IUHBB?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India weighs $3.6 billion plan to get airlines buy locally made smaller jets",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlM3TlduTWIwRUFvN0VxUkRvX3E4eXpmdnBLcjJ0UGpkdmFFNnVROWxQZFpRLVJybjVtWlJyOWtYM2E4QVJISlh1T2UycEFoeGRoNThaYVFwazBGNGowS0ZBQkZDSHY3TFQyRWw1WVpEREk0dm53bGQ1T2trV0xYN3VGX3JKa3ZUa2ItclgzOUlkN2tVbGpPLVEwTmpzLVEwMDlVNzdHOWU0ZTRndF9MbF9hdThvRmFIZklj?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Advent-backed Svatantra Microfin's India IPO fully booked on final day of bidding",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUZjZ0xsQ2lweDR0bjlGaktJZHVscmNHdTM2VkVaZHhuYUJKT0FfRWsyYWNnOFEwX3VzOU9Sb0VmNXZVRnItUnNLdWF4QnBrQXNFUXVRSlpuNHBaR3djV05kMUJpeTdmRkZaS3ZrZFlKVUlzRGVXNFd1U2t6emRjWEloN0dhTUtZdmg5UFM4VDJKTGNFbjgyLXNyQ1FMRklFYTdIWlpyWmxUd2dQTlQ0VlhDWURsTEFXUUhqTUgzbw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Canada to commit $250 billion in India investments under trade deal, minister says",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG9SX1lYVE56T0lFU3U2VWRUSWJfLUVsVXBGUThCTTNLVGtuS294S0FQQU4yNEZ0clhFVkZxRXdqbkVKdEVYckI4U3FzSGpicms5WnlJbW9xM1k1bTgwRll0Qi1NWlpXM0t3a29HWUxYUGVzMVg3cl9MSjBJeUk3aHhHNnZ2bnpHaHBFV3l6SHJORVVYUjhFalYtRGF1MEpaT3E5MFZQSGdCVFlqZUE?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The neo-Nazi Maniac Murder Cult is designated as a foreign terrorist organization by the United States Department of State.",
+  "Luigi Mangione is sentenced to over 35 years in United States federal prison for murder and stalking of UnitedHealthcare CEO Brian Thompson in 2024. Mangione remains subject to additional charges related to the shooting brought by the state of New York."
+ ]
+}
