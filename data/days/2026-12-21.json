@@ -1,0 +1,600 @@
+{
+ "version": 1,
+ "date": "2026-12-21",
+ "summary": "Today's international news focuses heavily on security crises across South Asia and the Middle East. In Bangladesh, authorities deployed 132 Border Guard platoons across nine districts to control violent protests surrounding former Prime Minister Sheikh Hasina's planned return from India, directly engaging India's border and regional interests. In Lebanon, post-protest gunfire in Beirut left one dead and over twenty injured amid deepening internal division. Meanwhile, in Iran, an apparent targeted assassination via car bomb killed nuclear researchers near Tehran, heightening regional proliferation anxieties. Lastly, Jordan carried out executions of nine individuals convicted in deadly terror incidents, including an attack on Sri Lanka's embassy. These developments highlight key legal themes of diplomatic protection, unlawful assembly, and international extradition.",
+ "motivation": "Consistent daily analysis builds the sharp analytical instincts you need for CLAT. Review international treaties and border agreements regularly to turn complex current affairs into high-scoring legal reasoning marks.",
+ "stories": [
+  {
+   "id": "2026-12-21-s1",
+   "headline": "Bangladesh Deploys Paramilitary Forces Across Nine Districts Amid Deadly Protests",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Border Guard Bangladesh deployed 132 platoons across nine districts to curb escalating political unrest.",
+    "The violence erupted over the anticipated return of former Prime Minister Sheikh Hasina, who sought refuge in India.",
+    "Demonstrations turned fatal as rival factions clashed with state security forces across key urban centres.",
+    "India closely monitors the developments due to the 4,096-kilometre-long shared border and bilateral extradition dynamics.",
+    "The situation poses fresh diplomatic and security dilemmas for New Delhi and regional stability within South Asia."
+   ],
+   "why_it_matters": "Crucial for CLAT questions on India's Neighbourhood First policy, cross-border security, and international extradition treaties.",
+   "static_link": "India shares its longest land border with Bangladesh, demarcated historically by the Radcliffe Line and resolved via the 100th Constitutional Amendment Act, 2015.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  },
+  {
+   "id": "2026-12-21-s2",
+   "headline": "Violence Erupts in Beirut Following Hezbollah Protest Amid Middle Eastern Crisis",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A shooting incident in Beirut resulted in one death and 23 injuries following a major anti-government demonstration.",
+    "The protest had been organised by the political and militant faction Hezbollah amid internal political friction.",
+    "The Lebanese Armed Forces swiftly detained a suspect in connection with the fatal firing.",
+    "Lebanon faces compounded crises, including institutional vacancies, severe economic downturn, and spillover from regional hostilities.",
+    "The unrest reflects widening internal rifts over state sovereignty and armed group dominance in Lebanese politics."
+   ],
+   "why_it_matters": "Highlights Middle Eastern geopolitical instability and issues concerning non-state armed groups in international humanitarian law.",
+   "static_link": "Lebanon's political system operates under a confessional power-sharing framework established by the National Pact of 1943 and the Taif Agreement of 1989.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  },
+  {
+   "id": "2026-12-21-s3",
+   "headline": "Targeted Car Bombing Kills Nuclear Researchers in Tehran Province",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Two individuals lost their lives in a targeted car explosion in Safadasht, located in Iran's Tehran province.",
+    "Media reports identified the victims as scientists associated with the Islamic Republic of Iran's nuclear research program.",
+    "The bombing follows a recurring pattern of covert strikes and assassinations targeting Iranian atomic personnel.",
+    "Tensions remain heightened across West Asia regarding nuclear proliferation and non-proliferation treaty obligations.",
+    "No group has officially claimed responsibility, though regional powers exchange accusations over covert sabotage operations."
+   ],
+   "why_it_matters": "Relevant for questions on the Treaty on the Non-Proliferation of Nuclear Weapons (NPT) and international laws governing state-sponsored covert operations.",
+   "static_link": "Iran signed the Joint Comprehensive Plan of Action (JCPOA) in 2015 with the P5+1 nations and the European Union to regulate its nuclear development.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  },
+  {
+   "id": "2026-12-21-s4",
+   "headline": "Jordan Executes Nine Convicted Terrorists Following High-Profile Attacks",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Jordanian authorities executed nine individuals convicted of committing various severe terrorism offences.",
+    "The executed prisoners included the assailant responsible for fatal stabbing at the Sri Lankan embassy in Amman.",
+    "Others put to death included three perpetrators of the Hamoud church shooting and two tied to the 2016 Al-Karak attack.",
+    "Jordan has maintained capital punishment under its penal code, primarily enforcing it for premeditated murder and terror crimes.",
+    "The mass execution underscores Jordan's zero-tolerance security doctrine amidst broader West Asian radicalisation threats."
+   ],
+   "why_it_matters": "Provides a base to examine comparative criminal jurisprudence on capital punishment and global human rights treaties on the right to life.",
+   "static_link": "Article 6 of the International Covenant on Civil and Political Rights (ICCPR) permits death penalty only for the most serious crimes in non-abolitionist states.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "India shares its longest international land border with Bangladesh, spanning approximately 4,096.7 kilometres.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The 100th Constitutional Amendment Act of 2015 operationalised the Land Boundary Agreement between India and Bangladesh.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Border Guard Bangladesh (BGB) functions as the principal paramilitary border security force of Bangladesh.",
+   "type": "Dynamic",
+   "topic": "International",
+   "verify": false
+  },
+  {
+   "fact": "The Taif Agreement of 1989 provided the basis for the end of the Lebanese Civil War and restructured political power sharing.",
+   "type": "Static",
+   "topic": "World History",
+   "verify": false
+  },
+  {
+   "fact": "Beirut serves as the capital and largest city of the Republic of Lebanon.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The International Atomic Energy Agency (IAEA) was established in 1957 as an autonomous international organisation affiliated with the UN.",
+   "type": "Static",
+   "topic": "International Organisations",
+   "verify": false
+  },
+  {
+   "fact": "The headquarters of the International Atomic Energy Agency is located in Vienna, Austria.",
+   "type": "Static",
+   "topic": "International Organisations",
+   "verify": false
+  },
+  {
+   "fact": "The capital of Jordan is Amman, and its official currency is the Jordanian Dinar.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "In the landmark Bachan Singh v. State of Punjab (1980) judgment, the Supreme Court of India formulated the 'rarest of rare cases' doctrine for capital punishment.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "The Vienna Convention on Diplomatic Relations of 1961 codifies the inviolability of foreign diplomatic missions and embassy premises.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-21-l1",
+   "question": "Is Bravos liable under the stated principle for the death of the security guard?",
+   "options": [
+    "Yes, because host states are unconditionally liable for any physical harm that occurs within diplomatic mission boundaries.",
+    "No, because Bravos fulfilled its duty by taking reasonable preventive steps and rapidly apprehending the perpetrator.",
+    "Yes, because the armed police failed to prevent the attacker from physically entering the diplomatic premises.",
+    "No, because diplomatic missions are considered foreign sovereign territory completely outside the host state's jurisdiction."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, the receiving state must take all appropriate steps to protect the mission, but it is not subject to strict or absolute liability for unanticipated criminal acts by private citizens if reasonable measures were taken. Bravos stationed armed personnel and responded immediately, satisfying the requirement of taking reasonable preventive steps.",
+   "title": "Diplomatic Inviolability and State Responsibility",
+   "area": "International Law",
+   "principle": "The receiving State is under a special duty to take all appropriate steps to protect the premises of a diplomatic mission against any intrusion or damage and to prevent any disturbance of the peace of the mission. However, a host state is not strictly liable for unexpected criminal acts of private individuals if it took all reasonable preventive security measures.",
+   "facts": "A violent extremist broke into the Embassy of Arcadia in the host nation of Bravos and stabbed a security guard to death. Bravos had stationed armed police guards outside the perimeter as standard protocol, and their personnel intercepted and arrested the perpetrator within two minutes of the attack. Arcadia sues Bravos before an international tribunal claiming absolute liability for failing to safeguard diplomatic staff.",
+   "context": "Relates to the execution in Jordan of a perpetrator who committed a fatal knife assault at the Sri Lankan embassy in Amman.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  },
+  {
+   "id": "2026-12-21-l2",
+   "question": "Can the nine peaceful participants be held criminally liable for the shooting under the principle of unlawful assembly?",
+   "options": [
+    "Yes, because being part of any demonstration that results in fatal gunfire automatically makes all participants co-conspirators.",
+    "Yes, because an assembly of more than five persons is deemed illegal the moment any crime occurs.",
+    "No, because the common object of the group was peaceful protest, and the shooting was neither part of nor a foreseeable consequence of that object.",
+    "No, because only the leader of an organised assembly bears criminal responsibility for actions during an unauthorized march."
+   ],
+   "answer": "C",
+   "explanation": "For vicarious liability to attach under the principle, the assembly must possess an unlawful common object (such as using criminal force) and the crime must be committed in furtherance of that common object or be reasonably foreseeable. Here, the common object was peaceful demonstration, and the shooting was an isolated, unforeseeable act of an individual.",
+   "title": "Unlawful Assembly and Vicarious Criminal Responsibility",
+   "area": "Criminal Law",
+   "principle": "An assembly of five or more persons is an unlawful assembly if their common object is to overawe by criminal force the government or commit any mischief. Every member of such an assembly is guilty of an offence committed by any member if that offence was committed in prosecution of the common object, or was known to be likely to be committed.",
+   "facts": "Ten political activists gathered to hold a peaceful march demanding policy changes. Halfway through the route, one participant unexpectedly pulled out a concealed pistol and shot at a counter-protester without the prior knowledge or consent of the other nine marchers. The remaining nine members had consistently agreed to maintain non-violent slogans and carry only printed placards.",
+   "context": "Reflects the fatal shooting that broke out following a large-scale political protest rally in Beirut, Lebanon.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Retribution in the Shadow of Terror: The Dilemma of Capital Punishment",
+  "passage": [
+   "The recent execution of nine individuals convicted of terror offences in Jordan brings an enduring jurisprudence conundrum back into sharp focus. Among those sent to the gallows were individuals responsible for fatal embassy and church attacks. Proponents of capital punishment routinely argue that acts of egregious terror demand the ultimate retribution. When mass violence shatters the fundamental contract between citizen and state, capital punishment is seen as a necessary instrument of collective catharsis and a decisive deterrent. In this view, sparing the lives of those who actively seek to dismantle civil society devalues the lives of innocent victims.",
+   "Yet, this punitive calculus rests on precarious assumptions regarding human behaviour and institutional infallibility. Criminological evidence consistently fails to establish a direct causal link between the death penalty and the deterrence of ideologically driven violence. Unlike ordinary offenders calculating personal risk, religious or political zealots frequently court martyrdom. Far from deterring prospective operatives, state executions risk converting extremist perpetrators into revered martyrs, unwittingly providing insurgent groups with potent propaganda for recruitment and retaliatory violence.",
+   "Moreover, the finality of capital punishment clashes fundamentally with modern human rights norms and constitutional commitments to procedural fairness. Even the most robust counter-terrorism tribunals are vulnerable to procedural shortcuts, coerced confessions, and political pressures during times of national distress. While international law does not strictly prohibit capital punishment for the most serious crimes, global consensus has steadily shifted toward abolition. Article 6 of the International Covenant on Civil and Political Rights (ICCPR) treats the death penalty as an exceptional, shrinking measure rather than an ordinary penal resort.",
+   "Ultimately, a state that counters barbaric acts with institutionalized killing risks eroding the moral high ground that distinguishes constitutional governance from lawless insurrection. Justice is not synonymous with state-mandated vengeance. Lasting security cannot be purchased at the expense of intrinsic human dignity and restorative legal ideals. To defeat ideological extremism, democratic states must demonstrate resilience through the unyielding strength of due process, rather than the irreversible machinery of the scaffold."
+  ],
+  "central_argument": "Capital punishment for terror convicts fails as an effective deterrent and undermines constitutional morality by prioritizing state-mandated vengeance over procedural justice.",
+  "arguments_for": [
+   "Capital punishment provides proportionate retribution for heinous attacks that undermine societal stability.",
+   "Executing convicted terrorists prevents them from taking hostages or orchestrating future attacks from behind bars.",
+   "It delivers closure to victims' families and reinforces state sovereignty against violent subversion."
+  ],
+  "counterpoints": [
+   "Ideologically driven extremists often perceive execution as martyrdom, inspiring further recruitment.",
+   "State executions are irreversible and risk institutional errors arising from rushed counter-terror trials.",
+   "Abolition upholds the intrinsic dignity of human life as championed by international human rights treaties."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Jurisprudence - The philosophy and legal theory underlying the administration of law.",
+   "Catharsis - The process of releasing, and thereby providing relief from, strong or repressed emotions.",
+   "Retribution - Punishment inflicted on someone as vengeance for a wrong or criminal act.",
+   "Martyrdom - The suffering of death or persecution on account of one's religious or political beliefs.",
+   "Procedural fairness - The requirement that legal processes must be just, consistent, and free from bias."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-21-r1",
+    "question": "Which of the following best captures the central argument of the passage?",
+    "options": [
+     "Terrorism trials must be streamlined to expedite executions and ensure national safety.",
+     "Capital punishment for terrorists fails to deter extremism and compromises constitutional values.",
+     "International human rights covenants fully prohibit sovereign states from executing criminals.",
+     "Jordan's recent executions successfully dismantled insurgent operations across the region."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that capital punishment fails as a deterrent for ideologically driven crimes and diminishes the moral and constitutional integrity of the state."
+   },
+   {
+    "id": "2026-12-21-r2",
+    "question": "Based on the passage, why is deterrence particularly ineffective against ideologically motivated terrorists?",
+    "options": [
+     "Terrorists typically possess diplomatic immunity shielding them from domestic penal laws.",
+     "Counter-terrorism tribunals lack the legal authority to impose severe custodial sentences.",
+     "Extremists often view death as martyrdom rather than a deterrent, spurring further violence.",
+     "Prisons lack the physical infrastructure required to segregate extremist inmates."
+    ],
+    "answer": "C",
+    "explanation": "The author highlights that zealots court martyrdom; thus, the fear of death does not deter them and executions may even fuel insurgent recruitment."
+   },
+   {
+    "id": "2026-12-21-r3",
+    "question": "The author's tone toward state-sponsored executions of terror convicts is best described as:",
+    "options": [
+     "Vindictive and polemical",
+     "Objective and celebratory",
+     "Critical and circumspect",
+     "Ambivalent and indifferent"
+    ],
+    "answer": "C",
+    "explanation": "The author critically questions the utility and ethics of capital punishment while carefully evaluating the legal, human rights, and practical implications."
+   },
+   {
+    "id": "2026-12-21-r4",
+    "question": "In the context of the passage, what does the phrase 'punitive calculus' most closely refer to?",
+    "options": [
+     "The mathematical formula used to calculate sentences in civil litigation",
+     "The reasoning and justification underlying harsh, retributive criminal punishment",
+     "The monetary compensation distributed to the families of victims of crime",
+     "The statistical likelihood of a convict receiving parole from an appellate court"
+    ],
+    "answer": "B",
+    "explanation": "'Punitive calculus' refers to the underlying logic, assessment, and assumptions justifying the imposition of severe punishments like the death penalty."
+   },
+   {
+    "id": "2026-12-21-r5",
+    "question": "Which of the following is an underlying assumption made by the author in the final paragraph?",
+    "options": [
+     "Constitutional governance derives legitimacy from moral adherence to due process.",
+     "Terrorist organisations always disband when their leaders are sentenced to life imprisonment.",
+     "All international treaties automatically supersede domestic statutory criminal laws.",
+     "Abolishing the death penalty immediately eliminates violent political insurgencies."
+    ],
+    "answer": "A",
+    "explanation": "The author assumes that the moral superiority and legitimacy of a constitutional state depend on maintaining due process rather than adopting vengeance."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Catharsis",
+   "meaning": "The process of releasing strong or repressed emotions to achieve moral relief.",
+   "pos": "noun",
+   "sentence": "Many view capital sentences as a vehicle for societal catharsis after heinous mass attacks.",
+   "synonyms": "purge, relief, purification, release",
+   "antonyms": "suppression, repression, containment"
+  },
+  {
+   "word": "Infallibility",
+   "meaning": "The quality of being completely unable to fail, err, or make mistakes.",
+   "pos": "noun",
+   "sentence": "Legal systems cannot claim infallibility when evaluating evidence in high-stakes terror trials.",
+   "synonyms": "perfection, impeccability, unerringness",
+   "antonyms": "fallibility, imperfection, errancy"
+  },
+  {
+   "word": "Egregious",
+   "meaning": "Outstandingly bad, shocking, or flagrant.",
+   "pos": "adjective",
+   "sentence": "Egregious acts of violence in public squares demand rigorous legal scrutiny.",
+   "synonyms": "heinous, atrocious, flagrant, monstrous",
+   "antonyms": "minor, admirable, trivial, commendable"
+  },
+  {
+   "word": "Precarious",
+   "meaning": "Not securely held or in position; dangerously likely to fall or collapse.",
+   "pos": "adjective",
+   "sentence": "The security situation in Beirut remained precarious following demonstrations by political factions.",
+   "synonyms": "uncertain, perilous, fragile, insecure",
+   "antonyms": "stable, secure, certain, solid"
+  },
+  {
+   "word": "Restorative",
+   "meaning": "Having the ability to restore health, strength, or well-being; focusing on rehabilitation over retribution.",
+   "pos": "adjective",
+   "sentence": "Modern criminal jurisprudence increasingly emphasises restorative over purely punitive measures.",
+   "synonyms": "rehabilitative, reparative, therapeutic, curative",
+   "antonyms": "destructive, punitive, damaging"
+  },
+  {
+   "word": "Zealot",
+   "meaning": "A person who is fanatical and uncompromising in pursuit of their religious, political, or other ideals.",
+   "pos": "noun",
+   "sentence": "The ideology of a political zealot is seldom deterred by standard threats of statutory penalties.",
+   "synonyms": "fanatic, extremist, radical, partisan",
+   "antonyms": "moderate, pragmatist, conformist"
+  },
+  {
+   "word": "Retaliatory",
+   "meaning": "Characterised by a desire for revenge or acting in return for an injury.",
+   "pos": "adjective",
+   "sentence": "Targeted bombings often trigger retaliatory violence that destabilises entire regions.",
+   "synonyms": "reciprocal, retributive, reactive, vindictive",
+   "antonyms": "conciliatory, forgiving, pardoning"
+  },
+  {
+   "word": "Insurrection",
+   "meaning": "A violent uprising or rebellion against an established authority or government.",
+   "pos": "noun",
+   "sentence": "The border forces were deployed across multiple districts to quell an imminent insurrection.",
+   "synonyms": "rebellion, revolt, mutiny, insurgency",
+   "antonyms": "compliance, obedience, peace, submission"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-21-q1",
+   "question": "Which country recently executed nine prisoners convicted of terrorism offenses, including perpetrators of attacks in Hamoud and Al-Karak?",
+   "options": [
+    "Lebanon",
+    "Jordan",
+    "Iran",
+    "Bangladesh"
+   ],
+   "answer": "B",
+   "explanation": "Jordan executed nine individuals convicted of serious terror offenses, including attacks in Hamoud, Al-Karak, and Amman.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-21-q2",
+   "question": "In December 2026, which country deployed 132 platoons of its Border Guard across nine districts amid unrest over a former Prime Minister's return?",
+   "options": [
+    "Bangladesh",
+    "Pakistan",
+    "Sri Lanka",
+    "Nepal"
+   ],
+   "answer": "A",
+   "explanation": "Border Guard Bangladesh deployed 132 platoons across nine districts amid violent protests over Sheikh Hasina's planned return.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-21-q3",
+   "question": "A deadly car bombing targeting nuclear researchers occurred in Safadasht, located in which province of Iran?",
+   "options": [
+    "Isfahan",
+    "Fars",
+    "Tehran",
+    "Khuzestan"
+   ],
+   "answer": "C",
+   "explanation": "The bombing that killed two nuclear researchers took place in Safadasht, located within Tehran province.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-21-q4",
+   "question": "Violent clashes and a fatal shooting erupted in Beirut following a protest organized by which political and militant group?",
+   "options": [
+    "Amal Movement",
+    "Free Patriotic Movement",
+    "Kataeb Party",
+    "Hezbollah"
+   ],
+   "answer": "D",
+   "explanation": "The unrest in Beirut occurred shortly after an anti-government protest organized by Hezbollah.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-21-q5",
+   "question": "Which international human rights treaty protects the inherent right to life and regulates the application of capital punishment under Article 6?",
+   "options": [
+    "International Covenant on Civil and Political Rights",
+    "Universal Declaration of Human Rights",
+    "Geneva Convention IV",
+    "Rome Statute of the ICC"
+   ],
+   "answer": "A",
+   "explanation": "Article 6 of the International Covenant on Civil and Political Rights (ICCPR) specifically governs the right to life and limits capital punishment.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-21-q6",
+   "question": "Under the Indian Constitution, which Article empowers the President to grant pardons and remit death sentences?",
+   "options": [
+    "Article 61",
+    "Article 72",
+    "Article 161",
+    "Article 123"
+   ],
+   "answer": "B",
+   "explanation": "Article 72 gives the President of India pardoning powers, including commuting death sentences. Article 161 applies to Governors.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-21-q7",
+   "question": "Principle: A public authority exercising statutory force must use proportionate means necessary to repel unlawful force.\nFact: Paramilitary units open fire with live ammunition on peaceful sloganeers who refused to disperse.\nIs the force lawful?",
+   "options": [
+    "Yes, because refusing an official order to disperse creates an immediate right to shoot.",
+    "Yes, as border forces have unchallengeable discretion during civil unrest.",
+    "No, because live gunfire against non-violent protesters violates the doctrine of proportionality.",
+    "No, because security forces are strictly forbidden from carrying firearms during rallies."
+   ],
+   "answer": "C",
+   "explanation": "Employing live deadly ammunition against non-violent demonstrators exceeds the minimum necessary force and breaches proportionality.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-21-q8",
+   "question": "Principle: Extradition may be refused if the requesting state is seeking to prosecute the individual primarily for political offences.\nFact: State X seeks extradition of an exiled leader for orchestrating violent party riots. The leader argues it is a political crime.",
+   "options": [
+    "The political offense exception never applies once public violence is involved.",
+    "The requested state must assess if the core nature of the charges is political victimization.",
+    "State X must immediately drop all charges before filing extradition papers.",
+    "Any crime involving an election candidate is automatically classified as political."
+   ],
+   "answer": "B",
+   "explanation": "Extradition law permits refusing extradition if the offense is predominantly political or pursued for political persecution.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-21-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'INEXORABLE':",
+   "options": [
+    "Unyielding",
+    "Relentless",
+    "Pliable",
+    "Ineffable"
+   ],
+   "answer": "C",
+   "explanation": "'Inexorable' means unyielding or impossible to stop. 'Pliable' (flexible/yielding) is its antonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-21-q10",
+   "question": "Choose the option that best expresses the meaning of the word 'PUNITIVE' as used in legal discourse:",
+   "options": [
+    "Intended to evaluate financial solvency",
+    "Relating to or inflicting punishment",
+    "Pertaining to formal treaty negotiations",
+    "Characterized by clemency and pardon"
+   ],
+   "answer": "B",
+   "explanation": "'Punitive' means intended as or inflicting punishment (e.g., punitive damages or punitive sanctions).",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Danger sign: on the law and order downslide in Punjab",
+   "url": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Talent hunt: on the IPL mini-auction in Goa",
+   "url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "AMPRS develops plant-based mosquito-repellent cream",
+   "url": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Haryana Congress holds women’s empowerment, leadership training camp",
+   "url": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Cochin Carnival celebrations kick off",
+   "url": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
+   "url": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
+   "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
+   "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
+   "url": "https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India and Pakistan summon diplomats over border gunfire incident",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pakistan says four nationals killed in Iran",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India coal mine disaster prompts review of private mining contract, safety audits",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEJ2c2lldlVzYTNDamREbjJfUnBYel9pNnQzS3IwdEVpRHptNjhrbjBtTEF6ZVJ4Y21uWXRNTmRFTW96cUdERDh5VzZ3RkdwMkpGQTNEWTdZb3NKT2tlaXY2LVpfQ1NUYXBBUHp4a2FFbUo4Ym5vUF9EWlRwTjlnN0RZVVpBTEN0bHBZdG0xMDB4QU9HT0w4bXF0YW9mVjREQzBFWWlNT2xWeThxOGZxSlp2NkxVbXF2OWx5UVZVc0RWMUE?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Border Guard Bangladesh deploys 132 platoons across nine districts amid deadly protests supporting former prime minister Sheikh Hasina's planned return from India.",
+  "One person is killed and 23 others are injured in a shooting shortly after an Hezbollah-organized anti-government protest in Beirut, Lebanon. A suspect is arrested by the Lebanese Armed Forces.",
+  "Two people are killed in a car bombing in Safadasht, Tehran province, Iran. Iranian and Israeli media have described the bombing as a targeted assassination of researchers related to the nuclear program of Iran.",
+  "Jordan executes nine prisoners convicted of terrorism offenses. They include the perpetrator of a stabbing at the Sri Lankan embassy in Amman that killed one security officer in November, the three perpetrators of a church shooting in Hamoud that killed ten people in October, and two perpetrators in a 2016 attack in Al-Karak that killed ten."
+ ]
+}
