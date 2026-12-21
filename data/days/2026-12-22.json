@@ -1,0 +1,620 @@
+{
+ "version": 1,
+ "date": "2026-12-22",
+ "summary": "Today's international news focuses on major geopolitical friction points and governance transitions. In the Middle East, a lethal drone strike on Highway 6 in Iraq resulted in four deaths, underscoring ongoing sovereignty and regional security concerns. In central and eastern Africa, rebel forces advanced closer to Uvira in DR Congo, while a horrific drone strike on a market and playing field in Nyala, Sudan, claimed over 43 lives, drawing strong condemnation from Médecins Sans Frontières. In governance, Philippine President Ferdinand Marcos Jr nominated Tito Sotto as Vice President following Sara Duterte's impeachment conviction, and Libya's military commander Khalifa Haftar transferred command of the Libyan National Army to his son.",
+ "motivation": "Consistent daily analysis builds legal aptitude effortlessly. Map current global conflicts to relevant principles of International Humanitarian Law to master reading passages.",
+ "stories": [
+  {
+   "id": "2026-12-22-s1",
+   "headline": "Fatal Drone Attack Hits Highway 6 in Iraq Amid Regional Tensions",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "A suspected drone strike hit a vehicle travelling along Highway 6 in Iraq.",
+    "Four people lost their lives in the incident, including two Iranian nationals.",
+    "One additional individual sustained injuries and received medical care.",
+    "The strike is allegedly linked to United States military operations targeting regional actors.",
+    "Highway 6 is a vital transport corridor connecting central and eastern regions of Iraq."
+   ],
+   "why_it_matters": "Understanding extraterritorial strikes and state sovereignty issues is critical for international law questions in CLAT.",
+   "static_link": "Article 2(4) of the UN Charter prohibits the threat or use of force against the territorial integrity or political independence of any state.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  },
+  {
+   "id": "2026-12-22-s2",
+   "headline": "Rebel Offensive Intensifies Near Uvira in Eastern DR Congo",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Rebel fighters from the Front for the Refoundation of the Nation renewed their push toward Uvira.",
+    "The contested area lies in South Kivu province of the Democratic Republic of the Congo.",
+    "Local sources reported that rebel forces were closing in dangerously close to the city center.",
+    "Eastern DRC has faced continuous instability involving groups like M23 and ethnic militias.",
+    "The security crisis has triggered large-scale internal displacement and humanitarian distress."
+   ],
+   "why_it_matters": "CLAT tests major global conflict flashpoints, peacekeeping missions, and central African regional dynamics.",
+   "static_link": "The United Nations Organization Stabilization Mission in the Democratic Republic of the Congo (MONUSCO) is one of the UN's largest ongoing peacekeeping operations.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  },
+  {
+   "id": "2026-12-22-s3",
+   "headline": "Deadly Drone Strike Hits Market and Football Pitch in Nyala, Sudan",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A brutal drone strike targeted a crowded market and football ground in Nyala, South Darfur.",
+    "At least 43 people were killed, including at least 10 children, sparking widespread outrage.",
+    "International medical charity Médecins Sans Frontières (MSF) strongly condemned the attack.",
+    "Nyala is the capital of South Darfur and a focal point in the civil war between the SAF and RSF.",
+    "Humanitarian agencies have repeatedly warned against indiscriminate attacks against civilians."
+   ],
+   "why_it_matters": "Direct attacks on civilian hubs violate International Humanitarian Law, a frequent topic in legal aptitude reading passages.",
+   "static_link": "The Geneva Conventions of 1949 and their Additional Protocols mandate the strict protection of civilians and non-combatants during armed conflicts.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  },
+  {
+   "id": "2026-12-22-s4",
+   "headline": "Bongbong Marcos Nominates Tito Sotto as Philippine Vice President",
+   "category": "Polity",
+   "region": "International",
+   "notes": [
+    "Philippine President Ferdinand Marcos Jr nominated Tito Sotto as the new Vice President.",
+    "Tito Sotto has previously served as the Senate President pro tempore in the Philippines.",
+    "The vacancy arose after Sara Duterte was removed following an impeachment conviction.",
+    "Duterte's impeachment centered on allegations regarding unexplained wealth and misuse of public funds.",
+    "Under the 1987 Philippine Constitution, a vice-presidential vacancy is filled via presidential nomination confirmed by Congress."
+   ],
+   "why_it_matters": "Constitutional processes regarding presidential appointments, impeachment, and succession across democracies are frequently compared in CLAT.",
+   "static_link": "Under Article 61 of the Indian Constitution, the President can be removed from office through impeachment for violation of the Constitution.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  },
+  {
+   "id": "2026-12-22-s5",
+   "headline": "Khalifa Haftar Transfers Leadership of Libyan National Army to Son",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Field Marshal Khalifa Haftar transferred operational leadership of the Libyan National Army.",
+    "His son, Saddam Haftar, has assumed command powers over the eastern-based military force.",
+    "Libya remains politically divided between rival administrations based in Tripoli and Benghazi.",
+    "The Libyan National Army dominates the eastern and southern regions of the North African nation.",
+    "The dynastic succession raises fresh questions regarding UN-backed political unification efforts."
+   ],
+   "why_it_matters": "CLAT frequently assesses geopolitical developments in North Africa and transitions in unrecognised or fragmented governing regimes.",
+   "static_link": "Libya has experienced severe fragmentation and dual governance since the overthrow of Muammar Gaddafi in 2011.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Médecins Sans Frontières (MSF), or Doctors Without Borders, was founded in Paris in 1971 and received the Nobel Peace Prize in 1999.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "Nyala, the second-largest city in Sudan by population, is the capital of the South Darfur state.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Democratic Republic of the Congo was formerly known as Zaire between 1971 and 1997.",
+   "type": "Static",
+   "topic": "World History",
+   "verify": false
+  },
+  {
+   "fact": "Sara Duterte served as the 15th Vice President of the Philippines before her removal through legislative impeachment.",
+   "type": "Dynamic",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "In India, the Vice-President is the ex-officio Chairman of the Rajya Sabha pursuant to Article 64 of the Constitution.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "The 1987 Constitution of the Philippines established a presidential system with a bicameral legislature known as the Congress.",
+   "type": "Static",
+   "topic": "Comparative Constitutions",
+   "verify": false
+  },
+  {
+   "fact": "Benghazi serves as the primary administrative and military stronghold of the Libyan National Army in eastern Libya.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Over 43 civilians, including 10 children, were killed in a drone attack on a market and playing field in Nyala, Sudan.",
+   "type": "Dynamic",
+   "topic": "Armed Conflicts",
+   "verify": false
+  },
+  {
+   "fact": "Article 51 of the UN Charter provides for the inherent right of individual or collective self-defence if an armed attack occurs.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Tito Sotto was nominated by President Bongbong Marcos to fill the vacant office of the Vice President of the Philippines.",
+   "type": "Dynamic",
+   "topic": "Appointments",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-22-l1",
+   "question": "Is the military commander's action legally justified under the principle of distinction?",
+   "options": [
+    "Yes, because the presence of any rebel soldiers instantly converts the entire sports field into a valid military target.",
+    "No, because the commander failed to distinguish between military targets and civilian gatherings, resulting in an unlawful indiscriminate attack.",
+    "Yes, because commanding officers possess absolute discretionary immunity during military operations.",
+    "No, but only because the strike occurred on a sports field rather than a commercial market."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, belligerents are obligated to distinguish between combatants and civilians at all times. Attacking a densely populated civilian gathering where children and families were assembled to target two individuals constitutes a failure of distinction and an unlawful indiscriminate strike.",
+   "title": "Principle of Distinction under International Humanitarian Law",
+   "area": "International Humanitarian Law",
+   "principle": "Parties to an armed conflict must at all times distinguish between civilian populations and combatants, and between civilian objects and military objectives. Attacks may only be directed against military objectives. Launching an indiscriminate attack that strikes military objectives and civilians without distinction, or directly targeting civilian gatherings, constitutes an unlawful act.",
+   "facts": "During an internal armed clash in the country of Al-Zubair, military forces operated a drone armed with high-explosive munitions. The commanding officer noticed two deserting rebel soldiers walking into a crowded community sports field where hundreds of local families and children were watching an afternoon match. Without verifying whether the rebel soldiers posed an active threat or attempting any targeted apprehension, the officer ordered an airstrike on the center of the field, killing 25 civilians and the two rebels.",
+   "context": "Relates to the deadly drone attack in Nyala, Sudan, that struck a market and football pitch, killing dozens of civilians including children.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  },
+  {
+   "id": "2026-12-22-l2",
+   "question": "Is the President's executive decree removing the Vice President legally valid?",
+   "options": [
+    "Yes, because the President holds supreme executive power and can dismiss any subordinate elected official at will.",
+    "Yes, provided the legislature subsequently approves the new replacement candidate nominated by the President.",
+    "No, because an elective constitutional officer can only be removed through the constitutionally prescribed legislative impeachment process.",
+    "No, because unexplained wealth can never be considered a valid ground for impeachment under any constitutional framework."
+   ],
+   "answer": "C",
+   "explanation": "According to the principle, an elective constitutional official can only be removed via the specific constitutional mechanism of legislative impeachment. Because the President bypassed the legislative process entirely and issued a unilateral executive decree, the removal is invalid.",
+   "title": "Legislative Impeachment and Constitutional Due Process",
+   "area": "Constitutional Law",
+   "principle": "A constitutional official holding elective office can only be removed before their term expires through the specific constitutional mechanism of impeachment for proven gross misconduct or constitutional violations. An order of removal is valid only if passed by the competent legislative body following the prescribed trial procedure established by the constitution.",
+   "facts": "In the republic of Pacifica, the Vice President was accused by investigative journalists of possessing assets disproportionate to known sources of income. The President immediately issued an executive decree terminating the Vice President's tenure and nominated a replacement senator to the position, without initiating or awaiting any trial or vote before the national legislature as prescribed in Pacifica's constitution.",
+   "context": "Relates to the Philippine political development where Vice President Sara Duterte was removed through legislative impeachment conviction.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Lethal Illusion of Remote-Controlled Warfare",
+  "passage": [
+   "The modern battlefield is increasingly characterized by the buzz of unmanned aerial vehicles, promising surgical precision while dispensing sudden death from cloudless skies. From alleged unilateral strikes targeting military actors along Iraqi highways to devastating attacks striking markets and civilian recreational grounds in Sudan's Darfur region, remote warfare has become the weapon of choice for both global superpowers and factional warlords. Proponents routinely assert that unmanned strikes minimize risk to friendly personnel and constrain destruction through real-time surveillance. Yet, the empirical reality paints a grimly divergent picture, exposing how remote combat dilutes ethical responsibility, erodes national sovereignty, and inflicts horrific collateral damage upon innocent civilian populations.",
+   "At the core of the drone doctrine lies an intoxicating delusion: the idea that automated intelligence eliminates the fog of war. Military planners frequently claim that loitering munitions and targeted strikes adhere strictly to the tenets of international humanitarian law, particularly the principles of distinction and proportionality. However, clinical operational rhetoric cannot disguise the grim frequency of intelligence failures. When missile salvos strike crowded civilian hubs or contested border corridors, the distance between the operator and the target desensitizes command structures. Removing the immediate human cost for the attacking party fundamentally lowers the geopolitical threshold for initiating lethal violence, rendering sustained cross-border warfare dangerously frictionless.",
+   "Furthermore, the proliferation of targeted killings destabilizes international law by systematically degrading the principle of territorial integrity enshrined under Article 2(4) of the United Nations Charter. When powerful nations or state-backed proxies execute individuals within the borders of third-party sovereign nations without explicit host consent or genuine imminent self-defence triggers, they displace the rule of law in favor of unilateral extrajudicial assassination. Such actions create toxic precedents, inviting rival regimes and non-state militias to deploy similar aerial platforms against their political adversaries under the self-serving guise of pre-emptive deterrence.",
+   "Ultimately, unmanned warfare does not humanize armed conflict; it merely privatizes and sanitizes state violence for domestic audiences while externalizing catastrophic insecurity onto vulnerable foreign populations. Until the international community establishes binding accountability mechanisms and universally enforces stringent criminal culpability for remote aerial casualties, the skies will remain an unregulated theater of impunity. True strategic stability demands rejecting the seductive myth of bloodless technology and confronting the devastating moral cost of remote execution."
+  ],
+  "central_argument": "Remote drone warfare lowers the threshold for lethal violence, erodes national sovereignty, and inflicts grave civilian harm under the false pretense of surgical precision.",
+  "arguments_for": [
+   "Drone strikes allow precise elimination of high-value targets without putting friendly combat troops directly in harm's way.",
+   "High-resolution surveillance allows prolonged observation of targets, theoretically reducing broader collateral destruction compared to conventional carpet bombing.",
+   "Unmanned platforms provide vital deterrence against transnational terror cells and rogue militias in inaccessible terrain."
+  ],
+  "counterpoints": [
+   "Physical detachment from the strike zone desensitizes operators and command structures, heightening reckless decision-making.",
+   "Persistent intelligence failures frequently result in catastrophic civilian casualties in populated areas like markets and public venues.",
+   "Unilateral cross-border strikes erode the foundational international legal norm of sovereign territorial integrity."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Collateral Damage - Unintended civilian casualties or destruction of civilian property resulting from military operations.",
+   "Article 2(4) of the UN Charter - A core provision prohibiting states from threatening or using force against the territorial integrity of any state.",
+   "Proportionality - A principle of international humanitarian law demanding that civilian harm must not be excessive in relation to the concrete military advantage.",
+   "Extrajudicial - Carried out without the sanction of a lawful judicial proceeding or established legal process."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-22-r1",
+    "question": "Which of the following best encapsulates the central thesis advanced by the author in the passage?",
+    "options": [
+     "Unmanned drones should be completely banned under all circumstances by the UN Security Council.",
+     "Remote-controlled warfare sanitizes violence and creates dangerous legal and humanitarian costs.",
+     "Conventional ground warfare is ethically superior and causes far fewer civilian casualties than drones.",
+     "International law has effectively regulated modern aerial warfare to protect innocent non-combatants."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that drone warfare fosters a false sense of precision, weakens sovereign protections, and lowers the barrier to deadly violence, exacting severe humanitarian costs."
+   },
+   {
+    "id": "2026-12-22-r2",
+    "question": "Based on the second paragraph, what effect does remote combat have on military decision-makers?",
+    "options": [
+     "It forces commanders to verify targets through rigorous independent civilian oversight panels.",
+     "It significantly increases the financial expenditure required to wage prolonged defensive campaigns.",
+     "It insulates them from immediate risk, thereby lowering the threshold for launching lethal actions.",
+     "It induces extreme hesitation due to immediate threats of international prosecution at the ICC."
+    ],
+    "answer": "C",
+    "explanation": "The author explicitly notes that removing the human cost for the attacker 'fundamentally lowers the geopolitical threshold for initiating lethal violence.'"
+   },
+   {
+    "id": "2026-12-22-r3",
+    "question": "Which of the following unstated assumptions underlies the author's argument regarding territorial integrity?",
+    "options": [
+     "Cross-border drone operations usually occur with the express authorization of the host state's judiciary.",
+     "State sovereignty should strictly constrain a nation's military recourse beyond its own geographical borders.",
+     "Unilateral military strikes are completely justifiable whenever self-defence is verbally cited.",
+     "International treaties have successfully abolished non-state militia proliferation worldwide."
+    ],
+    "answer": "B",
+    "explanation": "The critique of extrajudicial strikes depends on the underlying assumption that state sovereignty and territorial boundaries must restrict unilateral foreign military interventions."
+   },
+   {
+    "id": "2026-12-22-r4",
+    "question": "The author's description of automated intelligence eliminating the fog of war as an 'intoxicating delusion' serves to convey:",
+    "options": [
+     "Enthusiastic support for technological advancements in battlefield artificial intelligence systems.",
+     "Skeptical rejection of the belief that advanced sensors can remove uncertainty and civilian risk.",
+     "A measured defense of military commanders who must make split-second combat decisions.",
+     "Indifference toward the mechanical nuances of modern sensor systems in counter-terrorism."
+    ],
+    "answer": "B",
+    "explanation": "Calling the promise of eliminating the fog of war a 'delusion' shows sharp skepticism toward the claim that technology renders war clean or mistake-free."
+   },
+   {
+    "id": "2026-12-22-r5",
+    "question": "In the context of the third paragraph, the word 'unilateral' most nearly means:",
+    "options": [
+     "Conducted jointly by an alliance of states.",
+     "Undertaken independently without mutual consent or collective mandate.",
+     "Sanctioned by international tribunals after prolonged review.",
+     "Temporary and subject to subsequent referendum."
+    ],
+    "answer": "B",
+    "explanation": "'Unilateral' in this context refers to actions taken by one party alone, disregarding the consent of the sovereign host country or collective multilateral mandates."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Collateral",
+   "meaning": "Unintentional or secondary damage, especially civilian injury during a military strike.",
+   "pos": "adjective",
+   "sentence": "The devastating drone strike on the crowded Sudanese market caused horrific collateral casualties.",
+   "synonyms": "incidental, secondary, indirect, unintended",
+   "antonyms": "deliberate, intended, direct, primary"
+  },
+  {
+   "word": "Extrajudicial",
+   "meaning": "Done without the permission or process of a court or the established legal framework.",
+   "pos": "adjective",
+   "sentence": "Civil rights advocates argued that targeting leaders across foreign borders amounts to an extrajudicial execution.",
+   "synonyms": "unauthorized, illegal, summary, unlicensed",
+   "antonyms": "judicial, legal, constitutional, lawful"
+  },
+  {
+   "word": "Desensitize",
+   "meaning": "To make someone less likely to feel shock, distress, or sympathy regarding suffering.",
+   "pos": "verb",
+   "sentence": "Operating lethal machinery from thousands of miles away can desensitize personnel to the gravity of war.",
+   "synonyms": "numb, harden, deaden, callous",
+   "antonyms": "sensitize, soften, awaken, humanize"
+  },
+  {
+   "word": "Sanitize",
+   "meaning": "To make something seem more palatable or acceptable by hiding its unpleasant realities.",
+   "pos": "verb",
+   "sentence": "Official military statements often use bureaucratic euphemisms to sanitize the gruesome effects of shelling.",
+   "synonyms": "whitewash, cleanse, bowdlerize, disguise",
+   "antonyms": "expose, reveal, soil, dramatize"
+  },
+  {
+   "word": "Munition",
+   "meaning": "Military weapons, ammunition, and equipment used in combat operations.",
+   "pos": "noun",
+   "sentence": "The militia deployed loitering munitions to strike defensive checkpoints guarding the regional capital.",
+   "synonyms": "weaponry, ordnance, armament, ammunition",
+   "antonyms": "shield, civilian goods, pacifier"
+  },
+  {
+   "word": "Sovereignty",
+   "meaning": "The supreme and independent power or authority of a state to govern its territory.",
+   "pos": "noun",
+   "sentence": "Unapproved foreign drone strikes inside sovereign territory represent an encroachment upon national sovereignty.",
+   "synonyms": "autonomy, independence, dominion, self-rule",
+   "antonyms": "subjugation, dependence, subservience, colony"
+  },
+  {
+   "word": "Impunity",
+   "meaning": "Exemption or freedom from punishment, penalty, or harmful consequences.",
+   "pos": "noun",
+   "sentence": "Without international tribunals enforcing accountability, warlords continue to violate treaties with total impunity.",
+   "synonyms": "immunity, exoneration, dispensation, indemnity",
+   "antonyms": "liability, accountability, vulnerability, retribution"
+  },
+  {
+   "word": "Proliferation",
+   "meaning": "A rapid and extensive increase, spread, or multiplication of something.",
+   "pos": "noun",
+   "sentence": "The proliferation of cheap automated aerial systems has fundamentally altered modern combat.",
+   "synonyms": "expansion, escalation, propagation, mushrooming",
+   "antonyms": "reduction, decrease, containment, limitation"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-22-q1",
+   "question": "Which international humanitarian organisation condemned a deadly December 2026 drone attack in Nyala, South Darfur, Sudan?",
+   "options": [
+    "Amnesty International",
+    "Médecins Sans Frontières",
+    "Human Rights Watch",
+    "The International Committee of the Red Cross"
+   ],
+   "answer": "B",
+   "explanation": "Médecins Sans Frontières (MSF) condemned the drone attack in Nyala, South Darfur, which claimed over 43 lives in a market and football pitch.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-22-q2",
+   "question": "In the Philippines, who did President Bongbong Marcos nominate as Vice President in December 2026 following Sara Duterte's removal?",
+   "options": [
+    "Leni Robredo",
+    "Manny Pacquiao",
+    "Tito Sotto",
+    "Juan Miguel Zubiri"
+   ],
+   "answer": "C",
+   "explanation": "President Bongbong Marcos nominated Senate president pro tempore Tito Sotto to replace Sara Duterte after her impeachment conviction.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-22-q3",
+   "question": "In late 2026, Libyan National Army commander Khalifa Haftar transferred his military leadership powers to which individual?",
+   "options": [
+    "Abdul Hamid Dbeibeh",
+    "Fathi Bashagha",
+    "Aguila Saleh Issa",
+    "Saddam Haftar"
+   ],
+   "answer": "D",
+   "explanation": "Libyan National Army (LNA) commander Khalifa Haftar handed over operational and leadership authority to his son, Saddam Haftar.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-22-q4",
+   "question": "Rebels from the Front for the Refoundation of the Nation renewed an offensive toward which strategic city in South Kivu, DRC, in late 2026?",
+   "options": [
+    "Uvira",
+    "Goma",
+    "Bukavu",
+    "Kindu"
+   ],
+   "answer": "A",
+   "explanation": "Rebel forces renewed their military advance toward Uvira in South Kivu, Democratic Republic of the Congo.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-22-q5",
+   "question": "Under the Constitution of India, which Article details the procedure for the impeachment and removal of the President of India?",
+   "options": [
+    "Article 56",
+    "Article 61",
+    "Article 72",
+    "Article 76"
+   ],
+   "answer": "B",
+   "explanation": "Article 61 of the Indian Constitution provides the specific procedure for impeachment of the President on the grounds of violation of the Constitution.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-22-q6",
+   "question": "The Darfur region, heavily impacted by sustained civil conflict, is situated in which part of Sudan?",
+   "options": [
+    "Southern coastal belt",
+    "Eastern border with Eritrea",
+    "Western Sudan",
+    "Northern border with Egypt"
+   ],
+   "answer": "C",
+   "explanation": "Darfur is an expansive region located in western Sudan, bordered by Chad, the Central African Republic, and South Sudan.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-22-q7",
+   "question": "Principle: A state incurs international liability if it conducts military operations on another state's territory without host consent or lawful self-defence. Country X hits a target in Country Y without permission or an imminent threat. Country X is:",
+   "options": [
+    "Protected under sovereign immunity norms.",
+    "Immune because it struck non-state actors.",
+    "Not liable if its strike achieved its tactical goal.",
+    "Liable for breaching Country Y's territorial sovereignty."
+   ],
+   "answer": "D",
+   "explanation": "Country X acted without host state permission and without demonstrating self-defence, squarely breaching Country Y's territorial sovereignty.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-22-q8",
+   "question": "Principle: An impeachment conviction for constitutional misconduct requires adherence to defined parliamentary supermajorities. If a legislature removes an official without meeting the mandated threshold, the removal is legally void. A VP is ousted by simple majority despite a 2/3 requirement. The ouster is:",
+   "options": [
+    "Valid, because legislatures have unfettered plenary authority.",
+    "Legally void, as mandatory constitutional procedural thresholds were breached.",
+    "Valid, if the underlying charges of corruption are factually proven.",
+    "Subject to executive discretion rather than legislative voting."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, failure to satisfy the prescribed constitutional voting supermajority renders the legislative removal void.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-22-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'SURGICAL' as used in modern military discourse ('surgical strikes'):",
+   "options": [
+    "Indiscriminate",
+    "Incisive",
+    "Accurate",
+    "Clinical"
+   ],
+   "answer": "A",
+   "explanation": "'Surgical' denotes high precision and localized focus; 'indiscriminate' means done haphazardly without distinguishing targets.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-22-q10",
+   "question": "In the statement 'The warlord wielded power with total impunity,' the term 'IMPUNITY' most nearly means:",
+   "options": [
+    "Profound moral regret",
+    "Freedom from adverse consequences or punishment",
+    "Exemplary judicial rectitude",
+    "Secret financial patronage"
+   ],
+   "answer": "B",
+   "explanation": "'Impunity' means exemption or protection from punishment, liability, or disciplinary consequences.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+   "url": "https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Not a molehill: on what constitutes the Aravalli",
+   "url": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Talent hunt: on the IPL mini-auction in Goa",
+   "url": "https://www.thehindu.com/opinion/editorial/talent-hunt-on-the-ipl-mini-auction-in-goa/article71838136.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Danger sign: on the law and order downslide in Punjab",
+   "url": "https://www.thehindu.com/opinion/editorial/danger-sign-on-the-law-and-order-downslide-in-punjab/article71838121.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+   "url": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+   "url": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+   "url": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+   "url": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Desperate families clash with police as India mine rescue drags into ninth day",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Rakesh Gangwal helped build India's IndiGo. Now he may help Adani rival it",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR0RjcDhfcGZHUTZXTlM1R0pKNDlacHlNemN5Y3AwOV9qUTlGYXh4V05pSmowT0djQXlCWEsxMGhHeGU2dFVKMGxHZWJWbTdUN1dlNGhDcGN2dWZCUU5Nb0ZWempBRXpzM2trTlB6WDMxTTdMZ21PRGg1RjFhMTlGeFVpXzAtdkNiREZUTl9xUEJoUFJ0TTE1aUNzTGlFOEFUa1czaGRES3JXZjRVNDBuX0k3VHQ1V1puX2dEdA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0hsU0E2UGtQTXZxejNvU1dtaHlYZ2xCZE9rWFpNOVBoS2hRbkJ3S1BrY1FMVHFraXYxWVg4Q05qdVZNYmtQSi1tQWVTSUFiLUVaVl9lT0EwdDNoaUhQcEdKVXctRDdXZ29FU2txeXl5UlVKYzE0Mk4yT0YzclF0LUx3R3ljM2RDVkQzTkp5YV8wa2pLbmh1ZVU2V0xrQmVzX0w5ajA5cWFqcmRpdjRwOFZySWtjSlZDUlBTOW13?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Four people, including two Iranians, are killed and one was injured in an alleged United States drone strike on a car on Highway 6 in Iraq.",
+  "Front for the Refoundation of the Nation rebels renew their advance toward Uvira, South Kivu, Democratic Republic of the Congo, with local sources saying they are less than from the city.",
+  "The Médecins Sans Frontières condemns a deadly drone attack in Nyala, South Darfur, Sudan, on a crowded market and football pitch that has killed over 43 people, including 10 children.",
+  "Philippine president Bongbong Marcos nominates Senate president pro tempore Tito Sotto as vice president to replace Sara Duterte, who was removed from office after being convicted by impeachment over unexplained wealth.",
+  "Libyan National Army commander Khalifa Haftar transfers leadership powers to his son, Saddam Haftar."
+ ]
+}
