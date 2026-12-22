@@ -1,0 +1,642 @@
+{
+ "version": 1,
+ "date": "2026-12-23",
+ "summary": "Today's developments cover significant financial, geopolitical, aerospace, and regulatory milestones. The IMF approved a two-billion-dollar stabilization loan for Senegal to alleviate fiscal strain following an accounting scandal. In West Africa, Nigeria sealed parts of its northern boundary with Niger after an influx of thousands of displaced nomads escaping regional extremism. In Australia, signals intelligence clarified that recent widespread cyber disruptions were driven by overseas profit-seeking gangs rather than foreign governments. In Israel, political controversy surfaced regarding an aborted strike on Iran deemed manifestly illegal by defense leadership. Meanwhile, SpaceX achieved full rocket recovery on Flight 16 of Starship, and Kenya enacted stiff prison sentences to combat performance-enhancing drug cartels.",
+ "motivation": "Consistent daily study turns complex international affairs into second nature. Review the difference between domestic and extraterritorial jurisdiction today to strengthen your analytical reasoning.",
+ "stories": [
+  {
+   "id": "2026-12-23-s1",
+   "headline": "IMF Approves USD 2 Billion Loan Programme for Senegal",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "The International Monetary Fund approved a 3-year financing package worth 2 billion dollars for Senegal.",
+    "An immediate disbursement of 365.6 million dollars was sanctioned to stabilize the nation's finances.",
+    "The financial assistance follows revelations surrounding a hidden public debt scandal in the West African country.",
+    "The facility aims to restore macroeconomic stability and enhance transparency in Senegal's public accounting.",
+    "Senegal's capital is Dakar, and the nation relies heavily on multilateral support for fiscal restructuring."
+   ],
+   "why_it_matters": "Questions on international financial institutions like the IMF, their lending programs, and African geopolitics frequently feature in CLAT.",
+   "static_link": "The IMF was established in 1944 at the Bretton Woods Conference and is headquartered in Washington, D.C.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-s2",
+   "headline": "Nigeria Shuts Border Sections with Niger Amid Influx of Displaced Nomads",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Nigeria closed designated border crossings along its northern boundary with neighboring Niger.",
+    "The decision came after nearly 13,000 Mahamid Arab nomads crossed into Nigeria's Yobe State.",
+    "The mass displacement was triggered by escalating religious extremism and militant violence in Niger.",
+    "The Sahel region continues to experience deep security crises driven by multiple insurgent factions.",
+    "Nigeria and Niger share an extensive frontier that has historically faced cross-border insurgent incursions."
+   ],
+   "why_it_matters": "Border disputes, refugee flows, and regional security pacts in Africa are tested in international affairs sections.",
+   "static_link": "Nigeria and Niger are both member states of the Economic Community of West African States (ECOWAS).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-s3",
+   "headline": "Australian Cyber Agency Attributes Widespread Cyberattacks to Criminal Gangs",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "The Australian Signals Directorate evaluated major cyberattacks impacting domestic bodies in December 2026.",
+    "The assessment concluded that most attacks originated from overseas criminal syndicates seeking financial gain.",
+    "The intelligence agency noted that state-sponsored foreign actors were not the primary drivers of these incidents.",
+    "Ransomware and extortion tactics have emerged as prominent instruments for transnational digital criminal enterprises.",
+    "Cybersecurity governance is increasingly demanding cross-border intelligence sharing and extradition frameworks."
+   ],
+   "why_it_matters": "Understanding global cyber governance and state versus non-state cyber warfare is vital for technology law awareness.",
+   "static_link": "In India, cyber offenses and electronic governance are regulated under the Information Technology Act, 2000.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-s4",
+   "headline": "Political Debate Erupts in Israel Over Cancelled Pre-Emptive Iran Strike",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Former Israeli PM Benjamin Netanyahu stated he had authorized a military strike on Iran during his tenure.",
+    "Successor leadership under Gadi Eisenkot and Defense Minister Avigdor Lieberman cancelled the strike order.",
+    "Lieberman defended the cancellation by stating the directive was manifestly illegal and hazardous to civilian life.",
+    "The episode highlights constitutional and command authority conflicts regarding national war powers.",
+    "Tensions across West Asia remain a pivotal focus in contemporary international security and warfare law."
+   ],
+   "why_it_matters": "CLAT tests international humanitarian law concepts such as legality of orders, proportionality, and jus ad bellum.",
+   "static_link": "Under Article 51 of the UN Charter, countries retain the inherent right of individual or collective self-defense.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-s5",
+   "headline": "SpaceX Starship Achieves First Fully Recovered Superheavy Rocket Mission",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "SpaceX successfully completed Flight 16 of its Starship vehicle at the Boca Chica spaceport in Texas.",
+    "The booster executed a successful propulsive touchdown caught by the launch tower mechanical arms.",
+    "The accomplishment represents the first time a superheavy launch vehicle achieved complete recovery.",
+    "Reusable rocket architecture is intended to drastically lower orbital launch costs and support lunar exploration.",
+    "SpaceX operates under commercial launch licenses granted by the US Federal Aviation Administration."
+   ],
+   "why_it_matters": "Milestones in commercial aerospace and space exploration frequently appear in the science and technology segment of CLAT.",
+   "static_link": "The 1967 Outer Space Treaty forms the primary international framework governing activities in outer space.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-s6",
+   "headline": "Kenya Tightens Anti-Doping Laws with Severe Criminal Sanctions",
+   "category": "Sports",
+   "region": "International",
+   "notes": [
+    "Kenyan President William Ruto signed decisive amendments to tighten the nation's anti-doping legislation.",
+    "The new law penalizes suppliers of prohibited performance substances with minimum fines of 5 million Kenyan Shillings.",
+    "Offenders also face mandatory prison sentences of at least five years, or both monetary and custodial penalties.",
+    "The move is designed to crack down on supply chains targeting Kenya's world-renowned middle and long-distance runners.",
+    "Kenya has been under heightened scrutiny from the World Athletics Athletics Integrity Unit to clean up sports governance."
+   ],
+   "why_it_matters": "Sports law, anti-doping codes, and regulatory institutions are critical topics in contemporary legal and general knowledge.",
+   "static_link": "The World Anti-Doping Agency (WADA) was established in 1999 and is headquartered in Montreal, Canada.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The International Monetary Fund (IMF) has its headquarters in Washington, D.C., and was established in 1944.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "Senegal's capital is Dakar, which sits on the Cap-Vert peninsula, the westernmost point of the African continent.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Nigeria's administrative capital is Abuja, having replaced Lagos as the official capital city in December 1991.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Australian Signals Directorate (ASD) serves as Australia's statutory foreign signals intelligence and cyber defense agency.",
+   "type": "Dynamic",
+   "topic": "Sci-Tech",
+   "verify": false
+  },
+  {
+   "fact": "The Indian Computer Emergency Response Team (CERT-In) is the national nodal agency for responding to computer security incidents under Section 70B of the IT Act.",
+   "type": "Static",
+   "topic": "Sci-Tech",
+   "verify": false
+  },
+  {
+   "fact": "Article 51 of the United Nations Charter preserves the inherent right of individual or collective self-defense in the event of an armed attack.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "SpaceX's Starship launch complex, known as Starbase, is located near Brownsville at Boca Chica, Texas.",
+   "type": "Dynamic",
+   "topic": "Sci-Tech",
+   "verify": false
+  },
+  {
+   "fact": "The 1967 Outer Space Treaty mandates that outer space shall be the province of all mankind and prohibits stationing nuclear weapons in space.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "The World Anti-Doping Code is harmonized globally by WADA, founded under the initiative of the International Olympic Committee in 1999.",
+   "type": "Static",
+   "topic": "Sports",
+   "verify": false
+  },
+  {
+   "fact": "Under Indian law, anti-doping activities are regulated by the National Anti-Doping Agency (NADA) created under the National Anti-Doping Act, 2022.",
+   "type": "Static",
+   "topic": "Sports Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-23-l1",
+   "question": "Can Major Vikram successfully claim the defense of superior orders?",
+   "options": [
+    "Yes, because military discipline demands strict, unquestioning compliance with all commands given by a commanding general.",
+    "No, because the order to bombard an undefended civilian area was manifestly illegal, depriving him of the defense of superior orders.",
+    "Yes, because only the officer who drafted and issued the directive can be held criminally responsible for its consequences.",
+    "No, because military personnel can never raise the defense of superior orders under any circumstances."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle, superior orders do not constitute a legal defense when the directive is manifestly illegal—that is, so blatantly unlawful that a person of ordinary understanding would identify it as illegal. Shelling an undefended civilian market with no military objective is patently illegal on its face. Therefore, Major Vikram cannot rely on General Roy's order to escape liability.",
+   "title": "Defense of Superior Orders and Manifestly Illegal Directives",
+   "area": "Criminal Law",
+   "principle": "A subordinate is generally bound to obey the lawful commands of a superior officer. However, obedience to a superior order provides no legal defense if the order is manifestly illegal—meaning an order so obviously unlawful that any person of ordinary sense and understanding would recognize it as illegal on its face.",
+   "facts": "General Roy, a military commander, ordered Major Vikram to shell a residential market complex in an unoccupied town where no combatants or military installations were located. Major Vikram recognized that deliberately attacking unarmed civilians without military necessity is forbidden by international conventions and municipal penal law. Nevertheless, Major Vikram carried out the bombardment because General Roy had directly ordered him to do so. Major Vikram is subsequently charged with committing an unlawful military strike.",
+   "context": "Relates to the Israeli political debate where Defense Minister Lieberman justified aborting a strike order on Iran by categorizing it as manifestly illegal.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  },
+  {
+   "id": "2026-12-23-l2",
+   "question": "Does State Y possess valid penal jurisdiction to prosecute Zeta for the cyberattack?",
+   "options": [
+    "No, because sovereign states can exercise penal authority solely over their own citizens when acts occur outside their borders.",
+    "No, because Zeta was physically absent from State Y at the time the code was authored and executed.",
+    "Yes, because the offense directly affected a computer system physically situated within the territory of State Y.",
+    "Yes, but only if Country X formally waives all legal sovereignty and co-signs the indictment."
+   ],
+   "answer": "C",
+   "explanation": "The principle clearly specifies that the penal statute extends to offenses committed outside the state by any person if the act affects a computer system or data located within the state. Because City Hospital's affected computer database was physically situated in State Y, State Y holds valid statutory jurisdiction over Zeta.",
+   "title": "Extraterritorial Jurisdiction over Digital Offenses",
+   "area": "Technology Law",
+   "principle": "The provisions of a penal statute apply to any offense committed outside the territory of the enacting state by any person, irrespective of nationality, if the act involves or affects a computer system, data, or network located physically within the enacting state.",
+   "facts": "Zeta, a foreign national residing entirely in Country X, orchestrated a ransomware attack that targeted and encrypted the central patient database of City Hospital, situated in State Y. The criminal code of State Y contains a provision granting jurisdiction over any cross-border cyber offense that targets a computer system situated inside State Y. State Y initiates criminal proceedings against Zeta.",
+   "context": "Connected to the Australian cyber report indicating widespread financial attacks perpetrated against domestic institutions by overseas criminal syndicates.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Executive Prerogative and the Rule of Law in Times of Transition",
+  "passage": [
+   "The revelation that an outgoing prime minister attempted to unilaterally trigger a major foreign military strike during his government's final days brings the fragile equilibrium of civil-military relations into sharp relief. In modern constitutional democracies, civilian supremacy over the armed forces is an indispensable cornerstone. Yet, this supremacy was never intended to operate as an untrammeled carte blanche for reckless unilateralism or personal political survival. When high command authority is decoupled from institutional consensus, legal necessity, and cabinet oversight, the state faces a harrowing constitutional crisis: unthinking obedience versus principled institutional defiance.",
+   "The doctrine of civilian control presupposes that executive leadership functions strictly within the parameters of statutory mandates and international humanitarian law. However, political transitions represent a notoriously fraught interregnum where institutional guardrails are severely tested. Departing leaders, unburdened by forthcoming electoral accountability, may succumb to the temptation of executing irreversible strategic gambits to secure a legacy or alter domestic political dynamics. Under such circumstances, demanding absolute subservience from defense officials reduces the rule of law to an instrument of executive caprice. Military and defense chiefs swear fealty to the constitution, not to the ephemeral impulses of an individual.",
+   "Defenders of rigid executive primacy invariably argue that permitting military brass or cabinet functionaries to abort a commander-in-chief’s directives invites the specter of praetorianism. They caution that if defense leadership can second-guess military strikes based on subjective assessments of timing or prudence, the chain of command collapses, dangerously paralyzing the state in moments of geopolitical peril. This apprehension is legitimate regarding routine strategic disagreements; foreign policy cannot be subjected to a military veto without destroying democratic accountability.",
+   "Nevertheless, established jurisprudence has long repudiated the defense of blind adherence to manifestly illegal commands. When an offensive directive threatens to inflict catastrophic civilian casualties and trigger wider regional conflagration without collective deliberation or imminent defensive necessity, recalcitrance becomes a legal obligation rather than insubordination. Conflating civilian supremacy with executive autocracy subverts democratic resilience. Robust institutional firewalls must endure precisely during turbulent political transitions, preventing lameduck leaders from imperiling international peace under the guise of prerogative."
+  ],
+  "central_argument": "Civilian supremacy over the military cannot serve as a blanket license for outgoing leaders to issue reckless or manifestly illegal military orders during political transitions.",
+  "arguments_for": [
+   "Constitutional oaths bind defense officials to legal principles and the state rather than individual leaders.",
+   "Manifestly illegal orders that invite widespread civilian death and catastrophe carry a duty of refusal.",
+   "Transitional periods require stringent institutional checks to deter unaccountable unilateral gambits."
+  ],
+  "counterpoints": [
+   "Unchecked refusal by military or defense officials risks creating dangerous praetorianism.",
+   "Subordinating executive command to internal vetos undermines rapid response during national security crises.",
+   "Civilian leadership holds the sole democratic mandate to determine geopolitical strategy and policy."
+  ],
+  "tone": "Judicious",
+  "key_terms": [
+   "Civilian supremacy - The principle that the ultimate authority over the armed forces rests with elected civilian leaders.",
+   "Interregnum - A temporary period between successive governments or regimes where normal rule is interrupted.",
+   "Praetorianism - Undue political influence or intervention by military leadership in civilian state affairs.",
+   "Manifestly illegal order - A command so blatantly contrary to law or fundamental morality that subordinates must refuse it.",
+   "Carte blanche - Full, unconditional freedom and authority to act at one's own discretion."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-23-r1",
+    "question": "Which of the following best expresses the primary objective of the author in the passage?",
+    "options": [
+     "To advocate for complete military autonomy over international security policy decisions",
+     "To argue that civilian authority must remain subject to legal and ethical bounds during transitions",
+     "To justify insubordination by civil servants whenever they disagree with prime ministerial actions",
+     "To demonstrate that military conflicts during political transitions are always unconstitutional"
+    ],
+    "answer": "B",
+    "explanation": "The author argues that while civilian supremacy is essential, it must not become an unchecked autocracy, especially during political transitions when illegal orders arise."
+   },
+   {
+    "id": "2026-12-23-r2",
+    "question": "Based on the passage, the author would most likely agree that the defense of 'superior orders':",
+    "options": [
+     "Shields subordinates from all legal liability if the order came from an elected official",
+     "Cannot be invoked to justify compliance with orders that violate fundamental legal principles",
+     "Is a valid mechanism to maintain discipline during transitions regardless of the directive",
+     "Applies strictly to routine disagreements rather than severe operational mandates"
+    ],
+    "answer": "B",
+    "explanation": "The fourth paragraph states that established jurisprudence has long repudiated blind adherence to manifestly illegal commands, negating superior orders as a blanket defense."
+   },
+   {
+    "id": "2026-12-23-r3",
+    "question": "What is the primary function of the third paragraph in the overall structure of the passage?",
+    "options": [
+     "To provide empirical historical evidence disproving the author's initial assertions",
+     "To dismiss the constitutional importance of the chain of command in national defense",
+     "To present and acknowledge the legitimate risks associated with military insubordination",
+     "To argue that praetorianism is an inevitable outcome of democratic governance"
+    ],
+    "answer": "C",
+    "explanation": "Paragraph three addresses the counterargument: allowing military or cabinet members to cancel orders could invite praetorianism and paralyze command during crises."
+   },
+   {
+    "id": "2026-12-23-r4",
+    "question": "What does the word 'ephemeral' most nearly mean as used in the second paragraph?",
+    "options": [
+     "Everlasting and profound",
+     "Short-lived and transient",
+     "Calculated and deceitful",
+     "Dangerous and aggressive"
+    ],
+    "answer": "B",
+    "explanation": "'Ephemeral' means lasting for a very short time. In context, it contrasts the enduring constitution with the fleeting, temporary impulses of a departing leader."
+   },
+   {
+    "id": "2026-12-23-r5",
+    "question": "Which of the following assumptions underlies the author's argument in the final paragraph?",
+    "options": [
+     "Subordinates possess an objective legal standard to identify manifestly unlawful directives",
+     "Lameduck administrations rarely command the support of international allies during war",
+     "Civilian casualties are strictly illegal under any circumstances in modern armed conflict",
+     "Military officers are inherently better judges of foreign policy than civilian executives"
+    ],
+    "answer": "A",
+    "explanation": "For refusal to be a 'legal obligation rather than insubordination', officers must have an objective legal framework to distinguish manifestly illegal orders from lawful ones."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Interregnum",
+   "meaning": "A period when normal government is suspended, especially between successive regimes.",
+   "pos": "noun",
+   "sentence": "The state was thrust into a turbulent interregnum following the abrupt resignation of the prime minister.",
+   "synonyms": "interval, hiatus, transition, interim",
+   "antonyms": "continuity, perpetuation, stability"
+  },
+  {
+   "word": "Praetorianism",
+   "meaning": "Excessive political influence or intervention by the military in civilian governance.",
+   "pos": "noun",
+   "sentence": "Political theorists cautioned that defying executive directives might inadvertently pave the path toward praetorianism.",
+   "synonyms": "militarism, military rule, juntaism",
+   "antonyms": "civilian control, constitutionalism, democracy"
+  },
+  {
+   "word": "Recalcitrance",
+   "meaning": "An obstinate refusal to obey rules, authority, or orders.",
+   "pos": "noun",
+   "sentence": "The defense minister's recalcitrance prevented the launch of an unauthorized offensive against regional targets.",
+   "synonyms": "defiance, disobedience, insubordination, contumacy",
+   "antonyms": "compliance, obedience, subservience, docility"
+  },
+  {
+   "word": "Fealty",
+   "meaning": "Formal pledge of loyalty, allegiance, or faithfulness to a duty or superior.",
+   "pos": "noun",
+   "sentence": "Constitutional officers owe their solemn fealty to the republic rather than to any ruling political party.",
+   "synonyms": "allegiance, fidelity, loyalty, devotion",
+   "antonyms": "treachery, disloyalty, sedition, perfidy"
+  },
+  {
+   "word": "Untrammeled",
+   "meaning": "Not restricted, deprived of freedom, or hampered by rules.",
+   "pos": "adjective",
+   "sentence": "A prime minister does not enjoy untrammeled executive powers to bypass cabinet authorization for strikes.",
+   "synonyms": "unfettered, unconstrained, unrestricted, uninhibited",
+   "antonyms": "restrained, hampered, constrained, bounded"
+  },
+  {
+   "word": "Caprice",
+   "meaning": "A sudden and unaccountable change of mood or sudden impulse.",
+   "pos": "noun",
+   "sentence": "Strategic military deployments cannot be dictated by the momentary caprice of an embattled head of government.",
+   "synonyms": "whim, vagary, impulse, unpredictability",
+   "antonyms": "consistency, steadfastness, stability, calculation"
+  },
+  {
+   "word": "Repudiate",
+   "meaning": "To refuse to accept, acknowledge, or be associated with something.",
+   "pos": "verb",
+   "sentence": "International courts routinely repudiate claims that soldiers are required to execute unlawful commands.",
+   "synonyms": "reject, renounce, disavow, discard",
+   "antonyms": "endorse, affirm, sanction, accept"
+  },
+  {
+   "word": "Conflagration",
+   "meaning": "An extensive conflict or destructive fire, used metaphorically for severe warfare.",
+   "pos": "noun",
+   "sentence": "The unauthorized border bombardment threatened to engulf neighboring nations in a catastrophic conflagration.",
+   "synonyms": "conflict, inferno, hostilities, warfare",
+   "antonyms": "peace, armistice, harmony, tranquillity"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-23-q1",
+   "question": "Which international financial institution approved a $2 billion loan programme for Senegal to tackle financial difficulties following a hidden debt scandal?",
+   "options": [
+    "International Monetary Fund",
+    "World Bank",
+    "African Development Bank",
+    "Asian Infrastructure Investment Bank"
+   ],
+   "answer": "A",
+   "explanation": "The International Monetary Fund (IMF) approved a $2 billion, three-year loan programme for Senegal, releasing an initial $365.6 million.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-23-q2",
+   "question": "Nigeria recently closed crossings along its northern border with which country after approximately 13,000 Arab nomads entered Yobe State?",
+   "options": [
+    "Chad",
+    "Niger",
+    "Cameroon",
+    "Benin"
+   ],
+   "answer": "B",
+   "explanation": "Nigeria closed border crossings with Niger following the arrival of thousands of Mahamid Arab nomads fleeing extremist violence.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-23-q3",
+   "question": "According to reports by the Australian Signals Directorate, what was the primary motivation behind the cyberattacks against Australian organizations in December 2026?",
+   "options": [
+    "Espionage by hostile foreign states",
+    "Ideological domestic hacktivism",
+    "Overseas criminal groups seeking financial gain",
+    "Testing by international intelligence alliances"
+   ],
+   "answer": "C",
+   "explanation": "The ASD reported that most cyberattacks in December 2026 were conducted by overseas criminal syndicates seeking financial gain rather than state actors.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-23-q4",
+   "question": "Which aerospace manufacturer completed Flight 16 of its Starship vehicle with a successful propulsive landing tower catch in Texas?",
+   "options": [
+    "Blue Origin",
+    "Boeing",
+    "Lockheed Martin",
+    "SpaceX"
+   ],
+   "answer": "D",
+   "explanation": "SpaceX achieved a propulsive landing tower catch of its Starship superheavy system at Boca Chica, Texas.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-23-q5",
+   "question": "Where is the headquarters of the International Monetary Fund (IMF) located?",
+   "options": [
+    "Washington, D.C., United States",
+    "Geneva, Switzerland",
+    "New York City, United States",
+    "London, United Kingdom"
+   ],
+   "answer": "A",
+   "explanation": "The International Monetary Fund, established via the Bretton Woods Conference, is headquartered in Washington, D.C.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-23-q6",
+   "question": "The United Nations Environment Programme (UNEP) is headquartered in which African capital city?",
+   "options": [
+    "Addis Ababa, Ethiopia",
+    "Nairobi, Kenya",
+    "Cairo, Egypt",
+    "Dakar, Senegal"
+   ],
+   "answer": "B",
+   "explanation": "UNEP is headquartered in Nairobi, Kenya, making it one of the major UN agency secretariats based in the Global South.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-23-q7",
+   "question": "Legal Principle: A subordinate is criminally liable for unlawful acts unless acting under an order, provided the order was not manifestly illegal.\n\nFacts: Officer K fires on civilian shelters following a verbal command to 'leave no survivors.' Is K protected?",
+   "options": [
+    "Yes, because military discipline demands unconditional compliance with commanding officers.",
+    "Yes, if Officer K can demonstrate that civilian shelters were inside a conflict zone.",
+    "No, because an order to slaughter civilians is manifestly illegal and must be rejected.",
+    "No, but only because the command was given verbally rather than in written operational form."
+   ],
+   "answer": "C",
+   "explanation": "Under customary international humanitarian law, an order to target civilians is manifestly illegal, and subordinates cannot invoke superior orders as a defense.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-23-q8",
+   "question": "Legal Principle: The principle of 'non-refoulement' forbids states from expelling or returning refugees to territories where their life or freedom would be threatened.\n\nFacts: Country X closes its borders and forces asylum-seekers back into a zone experiencing armed terror.",
+   "options": [
+    "Country X acted legally because sovereign border control supersedes international treaties.",
+    "Country X acted legally if the refugees entered through unofficial border crossings.",
+    "Country X violated international norms only if the refugees were granted domestic citizenship.",
+    "Country X violated the non-refoulement principle by forcing them into violent persecution."
+   ],
+   "answer": "D",
+   "explanation": "Non-refoulement is a fundamental principle of international law prohibiting the return of asylum-seekers to dangerous conditions where life is threatened.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-23-q9",
+   "question": "Choose the word that is most nearly SYNONYMOUS with 'untrammeled' as used in discussions of executive authority:\n\n'The president claimed untrammeled powers under the emergency declaration.'",
+   "options": [
+    "Unfettered",
+    "Contested",
+    "Equivocal",
+    "Circumscribed"
+   ],
+   "answer": "A",
+   "explanation": "'Untrammeled' means not restricted or hampered, making 'unfettered' the closest synonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-23-q10",
+   "question": "Choose the word that is most nearly ANTONYMOUS to 'recalcitrant':\n\n'The recalcitrant minister refused to sign the unsanctioned military directive.'",
+   "options": [
+    "Insubordinate",
+    "Compliant",
+    "Intractable",
+    "Audacious"
+   ],
+   "answer": "B",
+   "explanation": "'Recalcitrant' means stubbornly defiant or disobedient; 'compliant' means disposed to yield or obey, representing its direct antonym.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Weakest link: on banks and the December cyber attacks",
+   "url": "https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "All in a name: on the CBFC and the film Makkal Kavalan",
+   "url": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Selection bias: J&K Assembly and Lieutenant Governor’s nominations",
+   "url": "https://www.thehindu.com/opinion/editorial/selection-bias-jk-assembly-and-lieutenant-governors-nominations/article71841582.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Not a molehill: on what constitutes the Aravalli",
+   "url": "https://www.thehindu.com/opinion/editorial/not-a-molehill-on-what-constitutes-the-aravalli/article71841530.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
+   "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Andhra Pradesh puts total voter count at 3.78 crore after SIR",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
+   "url": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Hegseth summoned to answer for Iran war when Democrats take Senate control",
+   "url": "https://www.aljazeera.com/news/2026/12/22/top-senate-democrat-summons-hegseth-to-face-congress-in-january?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump picks energy official Jarrod Agen as new White House comms director",
+   "url": "https://www.aljazeera.com/news/2026/12/22/trump-picks-energy-official-jarrod-agen-as-new-white-house-comms-director?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US FCC appeals a court ruling in Disney licence renewal dispute",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/us-fcc-appeals-a-court-ruling-in-disney-licence-renewal-dispute?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: WhatsApp hit with India antitrust scrutiny over its blocking of rival AI agents",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQblVwSHZTdWpsVWg1VFg4RUF3YUQ4X1BidHFuaG5xRDNKZjhUbTgwMDQ0YVpKU2REdWI0Tl9JZmprb2s1bzVzRmRWeUlINmZuQV9qUDRTbG1aTjF1UE1RckxGZk1neTBDUE9IaE5pdUY0MklmQTdCZDVqVmVHSFVqeUdtVmw3WnUyLXZEMlFDX1dRZXB5Wi1QbE90dWd6YVZodDRodW1ZdGJKdzFoeXhIcF9oRTN3dURPQWc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's RBI consults banks on rebuilding FX reserves without hurting rupee, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUWx4UTZ4Y042OGw3aXJoeTZiS2hyb1pJSzA2cGFtbFFQQWd6Y2ZnUG1kcGNiZUhndXI1eWRIeHYzSGNDdG5POUMza0g4WmJUMGVzVkF2ZE9haXltbmk1WjI5RnJ4TjdKM3Y3MWhDRm43ZHJkS2preksxX0NCazBzYUp4VklHa3JJMTVzME14eEJ0eVlVTERrUWF4SmFRSW02N2dyb1dQaWFSUDlhMXdKSl9WVXpCcVBTQlV4MjRvWWF3Nm9x?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Grieving families clash with police over mine recovery efforts",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVzNFVjdRZzU3UWtxcnljN3k1d3FBMXk3YnItMkl0U0VaaHVNY0JJWGhRd1liZkxIMmtKcnI5cGJEUEtmSGFrSGlIZjVBbWhxSjdWdEZxWEZJZ2djeFRDZVNDTktLNnRNSVJvd2xJUGVVampEa1hTb2xGRXdPRkhPUzBCVHE3OXpPck5wdTNJVFBUWk83ODJCLVpob2RVd0k4UnZpc1hsVmNQcmRzY1RIZFRlTUI3Zw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Financials lead losses as Indian shares dip to 1-month lows; oil rises above $91",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0FCcVBtUGZZQzYtMWFuOVE5aExKRjhjeG1ZMmFuZXRyeG1PRElLTjhLZldRQUR5bVFPTkpObjB0VV9zUUFXOEtXbFowUHdoVHJNT0U2OU9BREx6UGo3Y3lRbnh1QnpOMUVDVkVoZTdMNGFfWUItNDFxV3VfTkxJZEYzYk9TX3ljYVVZWDlVSHFiLWxGQjVydXBLWVlOaWNmQzdZQUdHYk1oSmFWZk5FZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Desperate families clash with police as India mine rescue drags into ninth day",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbllHM01WNXBlLWhUUzlGbm5ySG9sT2c1WEdfOG5MZTFTQlNHaVdPZFJRUVdwY0VTOVhyM2FrUTItS21pcGZfSC1PUEZ4ZjA0WGY0R1VWMmw5X2ZVVEpHU0JKRl9hdVd2Mmc4cmk2MmlseF9PVlg5SzFHVUE2SXVaV1k2ZGlCTUttS0dFZ1g4cGFEam4wX1dLR0ZTZVRzYU9NajdhRDE0cFZNUm8yY1E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The International Monetary Fund approves a US$2 billion, three-year loan programme for Senegal to address its economic and financial difficulties, authorizing an initial disbursement of $365.6 million.",
+  "The Nigerian government closes some border crossings with Niger after nearly 13,000 Mahamid Arab nomads fled into Yobe State, Nigeria, last month to escape religious extremism.",
+  "The Australian Signals Directorate reports that most cyberattacks affecting Australian organizations in December 2026 were done by overseas criminal groups seeking \"financial gain\" rather than foreign governments.",
+  "Former Israeli prime minister Benjamin Netanyahu confirms that he ordered a new strike on Iran in the final days of his government and accuses his successor Gadi Eisenkot and defense minister Avigdor Lieberman of cancelling the strike. Lieberman says the order was \"manifestly illegal\" and would have \"resulted in the deaths of thousands of civilians and IDF soldiers\" if it had gone ahead.",
+  "SpaceX Starship lands Flight 16 at the Boca Chica spaceport in Texas, United States, successfully by propulsive landing tower catch, marking the first ever fully recovered superheavy rocket mission.",
+  "Kenyan president William Ruto signs amendments to the country's anti-doping law to increase penalties for supplying prohibited substances to athletes to fines of at least KSh 5 million (US$38,300), imprisonment of at least five years, or both."
+ ]
+}
