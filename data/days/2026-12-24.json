@@ -1,0 +1,635 @@
+{
+ "version": 1,
+ "date": "2026-12-24",
+ "summary": "Today's current events feature major international developments including maritime security crises in the Middle East with oil tankers facing naval mines near the Strait of Hormuz and projectile attacks close to the Basra Oil Terminal. In regional conflicts, cross-border airstrikes in Afghanistan resulted in UN-reported civilian casualties. Meanwhile, European airspace security remained vigilant as Finland intercepted an unidentified drone. In bilateral diplomacy, Saudi Arabia extended significant financial assistance to Yemen's government. In domestic politics, the Philippine Congress confirmed Tito Sotto as vice president following the impeachment removal of Sara Duterte. Aspirants should focus on international relations, geopolitical chokepoints, and constitutional mechanisms.",
+ "motivation": "Consistency is the foundation of excellence. Study tip: Review global geographic chokepoints and maritime routes regularly to master international current affairs.",
+ "stories": [
+  {
+   "id": "2026-12-24-s1",
+   "headline": "Oil Tankers Hit Mines Near Strait of Hormuz",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Four oil tankers caught fire after striking naval mines near the vital Strait of Hormuz.",
+    "The incident was reported by the Islamic Revolutionary Guard Corps Navy.",
+    "The event forms part of the ongoing Middle Eastern and regional maritime crisis.",
+    "The Strait of Hormuz is a crucial global chokepoint for petroleum transportation.",
+    "Vessel security and international trade through the Gulf face severe disruptions."
+   ],
+   "why_it_matters": "CLAT aspirants must monitor maritime security issues and critical global trade routes like the Strait of Hormuz.",
+   "static_link": "Strait of Hormuz connects the Persian Gulf with the Gulf of Oman.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-s2",
+   "headline": "Tankers Attacked Near Basra Oil Terminal",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Three oil tankers faced projectile attacks in Iraqi territorial waters.",
+    "The strikes occurred near the critical Basra Oil Terminal.",
+    "The Basra Provincial Council confirmed the assaults did not originate from within Iraq.",
+    "The attacks escalate maritime tensions amidst the wider regional conflict.",
+    "Oil exports and shipping safety in the northern Persian Gulf are severely threatened."
+   ],
+   "why_it_matters": "Understanding regional geopolitics helps in tackling international law and global economy questions in CLAT.",
+   "static_link": "Basra is Iraq's main oil export hub located in the southern part of the country.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-s3",
+   "headline": "Airstrike Casualties Reported in Afghanistan",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A Pakistani airstrike in Afghanistan resulted in civilian casualties.",
+    "The United Nations reported at least eight civilian deaths and nineteen injuries.",
+    "Pakistan maintained the strike was aimed at militant targets.",
+    "The Afghan Taliban government stated that women and children formed the majority of victims.",
+    "The incident highlights the volatile security dynamics along the Afghanistan-Pakistan border."
+   ],
+   "why_it_matters": "Cross-border conflicts and international humanitarian law violations are vital themes for legal and logical reasoning sections.",
+   "static_link": "The Durand Line serves as the international border between Afghanistan and Pakistan.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-s4",
+   "headline": "Finnish Jet Shoots Down Drone in Central Finland",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "A Finnish Air Force F/A-18 Hornet fighter jet intercepted and shot down a drone.",
+    "The drone incursion occurred near the town of Pihtipudas in Central Finland.",
+    "This event is part of a broader series of drone incursions affecting the Baltic states and Finland.",
+    "European airspace security has been on high alert amidst growing regional tensions.",
+    "Authorities are investigating the origin and purpose of the unmanned aerial vehicle."
+   ],
+   "why_it_matters": "Sovereignty of airspace and national security are central concepts in international public law tested in CLAT.",
+   "static_link": "Finland shares a long land border with Russia and joined NATO recently.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-s5",
+   "headline": "Saudi Arabia Provides Financial Aid to Yemen",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Saudi Arabia extended financial assistance worth US$59.6 million to Yemen.",
+    "The funds aim to support economic stability and development initiatives.",
+    "Yemeni president Rashad al-Alimi acknowledged the aid for strengthening state institutions.",
+    "The support is directed toward the internationally recognized government of Yemen.",
+    "Bilateral assistance seeks to ameliorate the prolonged humanitarian crisis in the nation."
+   ],
+   "why_it_matters": "Foreign policy actions and regional diplomacy are key components of current affairs for competitive exams.",
+   "static_link": "Riyadh is the capital of Saudi Arabia, and Sana'a is the constitutional capital of Yemen.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-s6",
+   "headline": "Tito Sotto Confirmed as Philippine Vice President",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Philippine Congress confirmed Senator Tito Sotto as the new vice president.",
+    "He succeeds former vice president Sara Duterte.",
+    "Sara Duterte was removed from office following her conviction by impeachment.",
+    "The legislative confirmation process followed constitutional impeachment provisions.",
+    "The political shift marks a major development in Philippine domestic politics."
+   ],
+   "why_it_matters": "Constitutional processes like impeachment and legislative confirmations are essential concepts for political science and law.",
+   "static_link": "Manila is the capital of the Philippines, operating under a presidential system of government.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Strait of Hormuz is a vital international shipping lane connecting the Persian Gulf and the Gulf of Oman.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Finland joined the North Atlantic Treaty Organization (NATO) as its 31st member state in April 2023.",
+   "type": "Static",
+   "topic": "International Relations",
+   "verify": false
+  },
+  {
+   "fact": "The Durand Line established in 1893 separates Pakistan and Afghanistan.",
+   "type": "Static",
+   "topic": "History & Geography",
+   "verify": false
+  },
+  {
+   "fact": "Impeachment is a formal process by which a legislative body initiates charges against a public official for misconduct.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Basra is located on the Shatt al-Arab waterway and serves as Iraq's primary port city.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Islamic Revolutionary Guard Corps is a major branch of the Iranian Armed Forces.",
+   "type": "Static",
+   "topic": "Defence",
+   "verify": false
+  },
+  {
+   "fact": "Yemen's Presidential Leadership Council was formed in 2022 to manage the internationally recognized government.",
+   "type": "Dynamic",
+   "topic": "International Politics",
+   "verify": false
+  },
+  {
+   "fact": "The F/A-18 Hornet is a twin-engine supersonic all-weather carrier-capable combat jet used by multiple air forces.",
+   "type": "Static",
+   "topic": "Defence",
+   "verify": false
+  },
+  {
+   "fact": "The Philippine Congress consists of a bicameral body featuring the Senate and the House of Representatives.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "United Nations peacekeeping and humanitarian missions operate under the mandate of the UN Charter.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-24-l1",
+   "question": "Is Country X's military action completely immune from accountability under international norms regarding civilian safety?",
+   "options": [
+    "Yes, because state security operations against insurgents override all international humanitarian considerations.",
+    "No, because military necessity does not absolve a state from its obligation to protect civilians and avoid disproportionate harm.",
+    "Yes, as long as Country X claims the target was a militant hideout without requiring any external verification.",
+    "No, but only if Country Y formally declares war within twenty-four hours of the airstrike."
+   ],
+   "answer": "B",
+   "explanation": "International law mandates that states must adhere to the principles of distinction and proportionality during armed conflicts. Claiming self-defense against militants does not grant blanket immunity for civilian casualties if precautions were inadequate. Thus, option B is correct.",
+   "title": "State Responsibility and Cross-Border Airstrikes",
+   "area": "International Law",
+   "principle": "Under international law, a state launching military strikes must ensure proportionality and take all feasible precautions to avoid civilian casualties. Failure to minimize civilian harm resulting from disproportionate use of force entails international legal scrutiny.",
+   "facts": "Country X conducts an airstrike inside Country Y targeting suspected insurgent hideouts. Independent observers and the United Nations report that the strike killed several civilian women and children, while Country X insists the operation was necessary for self-defense against militant elements.",
+   "context": "Relates to Item 2 regarding the civilian casualties from a Pakistani airstrike in Afghanistan and the associated UN reports.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  },
+  {
+   "id": "2026-12-24-l2",
+   "question": "Can Official V lawfully continue to discharge the duties of the office after being convicted and removed by the legislature?",
+   "options": [
+    "Yes, provided Official V appeals the conviction to the supreme court within thirty days.",
+    "No, because a valid conviction via impeachment terminates the official's legal authority to hold office.",
+    "Yes, if the political party of Official V passes a resolution overturning the legislative verdict.",
+    "No, unless the successor voluntarily declines to take the oath of office."
+   ],
+   "answer": "B",
+   "explanation": "Once an impeachment trial concludes with a conviction, the targeted official is legally removed from office and loses all authority, making a successor's appointment valid. Therefore, option B is the correct legal deduction.",
+   "title": "Impeachment and Removal from Public Office",
+   "area": "Constitutional Law",
+   "principle": "An elected or appointed high public official who is convicted through a constitutional impeachment process is lawfully removed from office and ceases to exercise any official executive or legislative powers.",
+   "facts": "Official V holds a high constitutional office in Republic Z. Following allegations of corruption and abuse of power, the national legislature initiates an impeachment proceeding, successfully convicts Official V, and subsequently confirms a successor to take over the office.",
+   "context": "Relates to Item 5 concerning the impeachment conviction of Sara Duterte and the confirmation of Tito Sotto as Philippine vice president.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Straitjacketing Global Energy: The Geopolitical Cost of Maritime Chokepoints",
+  "passage": [
+   "The volatility in global trade routes highlights the alarming vulnerability of modern supply chains, particularly in critical maritime corridors like the Strait of Hormuz. Recent attacks on oil tankers emphasize how geopolitical friction can instantly disrupt energy flows, causing shockwaves across international markets. When strategic straits become militarized zones, the direct casualty is not merely regional stability, but global economic security.",
+   "Energy importing nations find themselves hostage to distant conflicts. Developing economies, which rely heavily on predictable fuel imports to power domestic industrial growth, bear the heaviest brunt of sudden price spikes. While military escalation is often framed as a defensive posture by state actors, the collateral damage inflicted on commercial shipping violates foundational norms of international maritime law and freedom of navigation.",
+   "Conversely, regional powers embroiled in these crises argue that foreign naval presence and economic pressures compel them to take assertive countermeasures to safeguard their sovereign waters. From their perspective, asymmetric warfare is a necessary deterrent against overwhelming conventional threats. Yet, this logic creates a dangerous cycle of escalation where civilian vessels and merchant crews are transformed into unwitting pawns in high-stakes political games.",
+   "Ultimately, the international community must transcend short-term diplomatic posturing and institute robust multilateral frameworks to guarantee safe passage through vital straits. Relying solely on national navies to escort commercial fleets is a temporary bandage over a festering wound. Permanent stability requires neutralizing the root causes of conflict in West Asia and enforcing stringent accountability mechanisms for attacks on non-combatant shipping assets.",
+   "As global interdependence deepens, protecting the arteries of international commerce is an existential imperative. If international bodies fail to secure these passages, recurring energy crises will continue to impoverish developing nations and destabilize the post-war global order. Cooperation, not confrontation, remains the only viable path forward for maritime security."
+  ],
+  "central_argument": "Militarized conflicts in vital maritime chokepoints like the Strait of Hormuz threaten global economic stability, necessitating urgent multilateral frameworks to protect commercial shipping and ensure energy security.",
+  "arguments_for": [
+   "Attacks on commercial oil tankers severely disrupt international energy markets and inflict high costs on developing importing nations. Maritime chokepoints are public goods under international law, and their militarization violates freedom of navigation norms. Relying on temporary naval escorts fails to address the root causes of escalating asymmetric warfare in trade corridors."
+  ],
+  "counterpoints": [
+   "Regional actors view assertive countermeasures as vital deterrents against overwhelming foreign military presence and economic coercion. National sovereignty grants states the right to secure their surrounding territorial waters and respond to perceived threats. Asymmetric tactics are often the only viable defense mechanism for nations facing hostile international alliances."
+  ],
+  "tone": "Alarmed",
+  "key_terms": [
+   "Chokepoint - A narrow, strategic passage prone to blockage or disruption. Asymmetric warfare - Conflict between belligerents of vastly unequal military strength. Freedom of navigation - Principle that ships flying any flag may sail freely on international high seas. Multilateral framework - An agreement involving multiple nations cooperating on a common issue."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-24-r1",
+    "question": "What is the central idea of the passage regarding maritime corridors?",
+    "options": [
+     "Commercial shipping should be banned entirely during wartime.",
+     "Militarization of strategic straits endangers global energy security and requires multilateral protection.",
+     "Developing nations should stop importing oil to avoid price shocks.",
+     "National navies are fully capable of resolving regional conflicts independently."
+    ],
+    "answer": "B",
+    "explanation": "The passage highlights how conflicts in vital straits threaten global stability and argues for robust multilateral frameworks to secure maritime trade."
+   },
+   {
+    "id": "2026-12-24-r2",
+    "question": "Which of the following can be inferred about developing economies from the passage?",
+    "options": [
+     "They are immune to global oil price fluctuations.",
+     "They possess powerful navies to protect merchant vessels.",
+     "They suffer disproportionately from sudden disruptions in fuel imports.",
+     "They control the strategic chokepoints mentioned in the text."
+    ],
+    "answer": "C",
+    "explanation": "The text notes that developing economies rely on predictable fuel imports and bear the heaviest brunt of sudden price spikes."
+   },
+   {
+    "id": "2026-12-24-r3",
+    "question": "What is the author's primary tone in the editorial?",
+    "options": [
+     "Lighthearted and humorous",
+     "Indifferent and detached",
+     "Alarmed and urgent",
+     "Sarcastic and dismissive"
+    ],
+    "answer": "C",
+    "explanation": "The author uses words like alarming, vulnerable, and existential imperative, reflecting an alarmed and urgent tone."
+   },
+   {
+    "id": "2026-12-24-r4",
+    "question": "As used in the passage, what does the term 'chokepoint' mean in context?",
+    "options": [
+     "A diplomatic meeting place",
+     "A restricted, strategic passage crucial for transport",
+     "An industrial manufacturing zone",
+     "A naval military base"
+    ],
+    "answer": "B",
+    "explanation": "In maritime geography and trade, a chokepoint refers to a narrow, vulnerable passage vital for global commerce."
+   },
+   {
+    "id": "2026-12-24-r5",
+    "question": "Which underlying assumption is made by the author about international cooperation?",
+    "options": [
+     "Individual national navies are sufficient to maintain global peace.",
+     "Regional powers will voluntarily surrender their military capabilities.",
+     "Collective multilateral mechanisms are more effective than temporary national escorts.",
+     "Economic sanctions can completely prevent all future naval skirmishes."
+    ],
+    "answer": "C",
+    "explanation": "The author states that relying on national navies is a temporary bandage and that permanent stability requires multilateral frameworks."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Volatility",
+   "meaning": "Liability to change rapidly and unpredictably, especially for the worse.",
+   "pos": "Noun",
+   "sentence": "The volatility in the Strait of Hormuz caused global oil prices to skyrocket.",
+   "synonyms": "Unpredictability, instability, turbulence",
+   "antonyms": "Stability, predictability, constancy"
+  },
+  {
+   "word": "Militarization",
+   "meaning": "The giving of a military character or style to something, or a build-up of military forces.",
+   "pos": "Noun",
+   "sentence": "The militarization of commercial maritime corridors endangers civilian merchant crews.",
+   "synonyms": "Armament, escalation, mobilization",
+   "antonyms": "Demilitarization, disarmament, pacification"
+  },
+  {
+   "word": "Asymmetric",
+   "meaning": "Having parts failing to correspond in shape, size, or arrangement; unevenly balanced.",
+   "pos": "Adjective",
+   "sentence": "Asymmetric warfare in regional waters makes traditional naval defense strategies difficult.",
+   "synonyms": "Uneven, unbalanced, irregular",
+   "antonyms": "Symmetric, balanced, equal"
+  },
+  {
+   "word": "Collateral",
+   "meaning": "Additional but subordinate; secondary or incidental damage.",
+   "pos": "Adjective",
+   "sentence": "Commercial tankers suffered collateral damage during the recent Middle Eastern naval conflict.",
+   "synonyms": "Incidental, secondary, indirect",
+   "antonyms": "Direct, primary, intentional"
+  },
+  {
+   "word": "Multilateral",
+   "meaning": "Agreed upon or participated in by three or more parties, especially governments.",
+   "pos": "Adjective",
+   "sentence": "A multilateral agreement is essential to secure safe passage through critical straits.",
+   "synonyms": "Collective, joint, cooperative",
+   "antonyms": "Unilateral, bilateral, individual"
+  },
+  {
+   "word": "Imperative",
+   "meaning": "Of vital importance; crucial.",
+   "pos": "Adjective",
+   "sentence": "Protecting the arteries of international commerce remains an existential imperative today.",
+   "synonyms": "Crucial, vital, essential",
+   "antonyms": "Optional, trivial, unnecessary"
+  },
+  {
+   "word": "Escalation",
+   "meaning": "A rapid increase or rise; a step-up in conflict intensity.",
+   "pos": "Noun",
+   "sentence": "The sudden escalation of airstrikes in the region shocked international observers.",
+   "synonyms": "Intrusion, intensification, expansion",
+   "antonyms": "De-escalation, reduction, mitigation"
+  },
+  {
+   "word": "Interdependence",
+   "meaning": "The dependence of two or more people or things on each other.",
+   "pos": "Noun",
+   "sentence": "Global economic interdependence means a local crisis quickly affects distant markets.",
+   "synonyms": "Interconnectedness, mutual reliance",
+   "antonyms": "Independence, isolation, autonomy"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-24-q1",
+   "question": "Which naval body reported that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz?",
+   "options": [
+    "Islamic Revolutionary Guard Corps Navy",
+    "United States Fifth Fleet",
+    "Royal Navy Persian Gulf Patrol",
+    "Indian Navy Maritime Security Force"
+   ],
+   "answer": "A",
+   "explanation": "The Islamic Revolutionary Guard Corps Navy stated that four oil tankers caught fire after hitting naval mines.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-24-q2",
+   "question": "Near which terminal in Iraq were three oil tankers attacked by projectiles in Iraqi territorial waters?",
+   "options": [
+    "Al-Faw Oil Terminal",
+    "Basra Oil Terminal",
+    "Khor al-Amaya Terminal",
+    "Umm Qasr Oil Depot"
+   ],
+   "answer": "B",
+   "explanation": "Three oil tankers were attacked by projectiles near the Basra Oil Terminal in Iraqi territorial waters.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-24-q3",
+   "question": "Which country's Air Force shot down an unmanned aerial vehicle near Pihtipudas in Central Finland?",
+   "options": [
+    "Swedish Air Force",
+    "Norwegian Air Force",
+    "Finnish Air Force",
+    "Estonian Air Force"
+   ],
+   "answer": "C",
+   "explanation": "A Finnish Air Force F/A-18 Hornet jet shot down an unmanned aerial vehicle near Pihtipudas.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-24-q4",
+   "question": "Who was confirmed by the Philippine Congress as the new vice president following Sara Duterte's impeachment?",
+   "options": [
+    "Ferdinand Marcos Jr.",
+    "Tito Sotto",
+    "Manny Pacquiao",
+    "Martin Romualdez"
+   ],
+   "answer": "D",
+   "explanation": "The Philippine Congress confirmed senator Tito Sotto as vice president, succeeding Sara Duterte.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-24-q5",
+   "question": "Under the Constitution of India, which Article guarantees protection of life and personal liberty, frequently cited for maritime safety?",
+   "options": [
+    "Article 14",
+    "Article 19",
+    "Article 21",
+    "Article 32"
+   ],
+   "answer": "C",
+   "explanation": "Article 21 guarantees the right to life and personal liberty, forming the bedrock of safety and security rights.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-24-q6",
+   "question": "What geographic name is given to the narrow sea passage connecting the Persian Gulf to the Gulf of Oman?",
+   "options": [
+    "Strait of Malacca",
+    "Strait of Hormuz",
+    "Bab-el-Mandeb",
+    "Bosphorus Strait"
+   ],
+   "answer": "B",
+   "explanation": "The Strait of Hormuz is the vital chokepoint connecting the Persian Gulf and the Gulf of Oman.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-24-q7",
+   "question": "Legal Principle: A state is liable for tortious acts if its agents fail in their duty of care. Apply: If a port authority neglects clear warnings of naval mines and permits ships to dock, resulting in explosions, the authority is:",
+   "options": [
+    "Completely immune under sovereign privilege",
+    "Liable for negligence due to breach of duty of care",
+    "Exempt because the mines originated elsewhere",
+    "Only morally responsible with no legal liability"
+   ],
+   "answer": "B",
+   "explanation": "Failing to act despite warnings constitutes a breach of the duty of care, establishing negligence liability.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-24-q8",
+   "question": "Legal Principle: Acts of war or state-sponsored attacks outside territorial jurisdiction limit ordinary tort claims. Apply: Tankers attacked in international waters by unidentified projectiles face hurdles because:",
+   "options": [
+    "Civil courts lack jurisdiction over international armed conflicts",
+    "Admiralty law automatically covers all wartime damages",
+    "Ship owners are barred from owning insurance",
+    "State immunity completely dissolves all maritime contracts"
+   ],
+   "answer": "A",
+   "explanation": "Acts of war and sovereign hostilities typically fall outside standard domestic tort jurisdiction.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-24-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'volatility' as used in international trade news.",
+   "options": [
+    "Instability",
+    "Stability",
+    "Turbulence",
+    "Fluctuation"
+   ],
+   "answer": "B",
+   "explanation": "Volatility means unpredictability or instability; its direct antonym is stability.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-24-q10",
+   "question": "Choose the word that best defines 'asymmetric' in the context of modern military conflicts.",
+   "options": [
+    "Balanced and equal",
+    "Symmetrically aligned",
+    "Unevenly matched",
+    "Peacefully resolved"
+   ],
+   "answer": "C",
+   "explanation": "Asymmetric warfare refers to conflicts between opposing forces of unequal military strength or tactics.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Address supplies: On November data from the core sectors",
+   "url": "https://www.thehindu.com/opinion/editorial/address-supplies-on-november-data-from-the-core-sectors/article71849121.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Competent care: on the High Court and the Maharashtra homoeopathic (Amendment) Act",
+   "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "All in a name: on the CBFC and the film Makkal Kavalan",
+   "url": "https://www.thehindu.com/opinion/editorial/all-in-a-name-on-the-cbfc-and-the-film-makkal-kavalan/article71845230.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Weakest link: on banks and the December cyber attacks",
+   "url": "https://www.thehindu.com/opinion/editorial/weakest-link-on-banks-and-the-december-cyber-attacks/article71845199.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Naman Dhir fined 15% of match fee for ICC Code of Conduct breach",
+   "url": "https://www.thehindu.com/sport/cricket/naman-dhir-fined-15-of-match-fee-for-icc-code-of-conduct-breach/article71850380.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
+   "url": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
+   "url": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
+   "url": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "International force to deploy to Gaza by February: Board of Peace official",
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+   "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Beirut port blast: Are victims’ families closer to justice?",
+   "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill at least 20 in Kyiv hours before Christmas ceasefire",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Flooded tunnels prolong agony for families after deadly India mine blast",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcTZJZllvSEt6Q3VxMFZiam5BWFgxUTdUU1R5dWxzUExDRmUtdW9VMU9Ec3BiajZ0VHhMOHBPNDYtZC1jT2QyWFpSdEc4VUtSVmY3Q0FIVFcwZ2JSWUp6MDZmOGJ6aTdPc21mSi1sM1VMcmpLU3c4NTNlbS1UMW5yblF0OW15TW1qcUxvLXc5U1RPTWIwYjhEdy1MWmRfd0dhUHIwS3VtX1lNY2JIQXNOVGFRc3NVM0E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Svatantra Microfin valued at $1.1 billion in subdued market debut",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcmlQSHJmTFpOMUwxSzdaWnRvWXlYM0tXRnBqQ2tPMkc4b19pbFVOVzEyM1laSGhMeHktQlBXWTRzSzFKODlWS3pfWGRFbGxoSjBOUmYzQkI4TG1EY045Q2ZfbTlmaTZ4Q2VkUnc4UnFwTDJIb2xNNl81U21qZFBnTU5namhwZlotVEZNZ2p4eFFjX0g3ZTlZU1F1dmlCUFJRZk5XekxtN2xqeVBFUG5iWk9CNA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Entity backed by UAE's Zayed Al Nahyan divests stake in Trump-backed crypto venture, WSJ reports",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY2d3Z0hZZ3pYaE1mRGh2b3lXeE5VdjcyZmJLUGNIcUh5MjFZbUtIak04SGtteEZNT29hN3BKQ2lpMU81b0NTMTRLVjBBcnB4UmJram1sbl9wR1dBeXdfZmNneXYzUzlsTnlHckFuTTd2eVdCUjF3YjNCWGJkVGNWVTlBenpJX0pEMUxOREFQRWdROGdwWHUxOE43VmtpaU5KQWJaOVhHNUVOTGlnb3FhblBwQlFsMUxMQnlkM09xUmY1Q2VERmVEOVVPSVFtdw?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Islamic Revolutionary Guard Corps Navy says that four oil tankers caught fire after hitting naval mines near the Strait of Hormuz.",
+  "Three oil tankers are attacked by projectiles in Iraqi territorial waters near the Basra Oil Terminal. The Basra Provincial Council reports that the attacks did not originate in Iraqi territory.",
+  "At least 8 civilians are killed and 19 are injured, according to the United Nations, by a Pakistani airstrike in Afghanistan, which Pakistan says targeted militants. The Afghan Taliban government says that most of the victims were women and children.",
+  "A Finnish Air Force F/A-18 Hornet jet shoots down an unmanned aerial vehicle near the town of Pihtipudas in Central Finland.",
+  "Saudi Arabia provides US$59.6 million (224 million SAR) in funding to Yemen's internationally-recognized government for economic stability and development in the country, and to strengthen state institutions, according to Yemeni president Rashad al-Alimi.",
+  "The Philippine Congress confirms senator Tito Sotto as vice president, succeeding Sara Duterte who was convicted by impeachment and removed from office."
+ ]
+}
