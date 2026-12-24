@@ -1,0 +1,640 @@
+{
+ "version": 1,
+ "date": "2026-12-25",
+ "summary": "Today's legal and global developments span key questions of international law, corporate criminal liability, and digital privacy. In West Asia, escalating confrontations were highlighted by the Iranian IRGC's reported destruction of an unmanned US naval vessel in the Strait of Hormuz. In Japan, judicial boundaries on diplomatic immunity were reaffirmed through the sentencing of an intruder at the Chinese embassy in Tokyo. Domestically, Indian police arrested corporate executives over the tragic Kulti coal mine disaster, emphasizing corporate negligence standards. In the digital and rights sphere, an Amsterdam court banned Meta smart glasses to protect public privacy against AI training, Singapore grappled with a severe healthcare data breach, and Hong Kong's highest court permitted democracy activists to appeal subversion convictions.",
+ "motivation": "Consistency builds champions. Revise statutory provisions and international conventions systematically today, paying careful attention to how legal principles apply to factual problems without assuming outside facts.",
+ "stories": [
+  {
+   "id": "2026-12-25-s1",
+   "headline": "IRGC Navy Claims Destruction of US Unmanned Vessel in Strait of Hormuz",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "Iran's Islamic Revolutionary Guard Corps Navy reported destroying an American autonomous surface vessel.",
+    "The incident occurred amid heightening security confrontations in the vital Strait of Hormuz.",
+    "Unmanned surface vessels are increasingly used by naval forces for surveillance and tactical operations.",
+    "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and the Arabian Sea.",
+    "Naval security in this corridor remains crucial for international crude oil shipments."
+   ],
+   "why_it_matters": "Understanding choke points and naval conflicts in West Asia is essential for international relations and trade security questions in CLAT.",
+   "static_link": "UNCLOS governs international straits used for navigation, guaranteeing transit passage for merchant and naval vessels under customary international law.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-s2",
+   "headline": "Tokyo Court Sentences Former Soldier for Unlawful Entry into Chinese Embassy",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Tokyo District Court delivered an 18-month suspended sentence to a former Japanese military officer.",
+    "The convict was found guilty of intruding into the Embassy of China in Tokyo and issuing threats to diplomats.",
+    "The sentence has been suspended for four years under Japanese criminal procedure.",
+    "Host states bear strict duties under international treaties to safeguard foreign diplomatic premises from intrusion.",
+    "The case highlights international obligations regarding diplomatic protection and penal liability for trespass."
+   ],
+   "why_it_matters": "Diplomatic immunities and embassy protections under international conventions are recurring themes in international law sections.",
+   "static_link": "Article 22 of the Vienna Convention on Diplomatic Relations (1961) mandates that the premises of a diplomatic mission shall be inviolable.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-s3",
+   "headline": "Two Mining Executives Arrested Over Fatal Kulti Coal Mine Explosion in Bengal",
+   "category": "Judiciary",
+   "region": "India",
+   "notes": [
+    "Police arrested two executives of Innovative Mining Projects following the Chinakuri mine blast in West Bengal.",
+    "The December 13 explosion in Kulti resulted in the deaths of at least 42 mine workers.",
+    "With the recent arrests, the total number of individuals apprehended in the case rose to ten.",
+    "Investigators are probing charges relating to criminal negligence and failure to adhere to mine safety regulations.",
+    "The Directorate General of Mines Safety oversees statutory safety audits and compliance in Indian mining."
+   ],
+   "why_it_matters": "Highlights corporate criminal liability, industrial safety regulations, and environmental-labour safety jurisprudence tested in CLAT.",
+   "static_link": "The Mines Act, 1952 provides statutory regulations regarding health, safety, and working conditions in Indian mines.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-s4",
+   "headline": "Dutch Court Bans Meta Smart Glasses Over Data Privacy and AI Training Violations",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "The District Court in Amsterdam issued an order banning sales of Meta smart glasses within the Netherlands.",
+    "The court held that wearable recording devices infringe upon individuals' right to privacy in public spaces.",
+    "Meta was explicitly barred from utilizing video and audio recordings of Dutch citizens to train its AI models.",
+    "The verdict reinforces strong European regulatory pushbacks under comprehensive data protection frameworks.",
+    "Data collectors must obtain explicit and informed consent before collecting personal data for machine learning."
+   ],
+   "why_it_matters": "Crucial for contemporary discussions on personal data protection, privacy rights, and the legal limits on artificial intelligence training.",
+   "static_link": "The General Data Protection Regulation (GDPR) of the European Union establishes stringent standards for data processing and personal privacy.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-s5",
+   "headline": "Hong Kong Top Court Grants Appeal Rights to Convicted Pro-Democracy Activists",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "The Hong Kong Court of Final Appeal allowed eleven pro-democracy activists to appeal their convictions.",
+    "The activists were convicted in 2024 for conspiracy to commit subversion under the National Security Law.",
+    "The underlying charges stemmed from organising and participating in an unofficial primary election in 2020.",
+    "The National Security Law imposed in 2020 penalises secession, subversion, terrorism, and collusion with foreign forces.",
+    "The appeal will examine the interpretation of subversive conduct within constitutional and political participation rights."
+   ],
+   "why_it_matters": "Offers significant comparative insights into national security statutes versus freedom of speech and political rights.",
+   "static_link": "The Basic Law of Hong Kong acts as the region's mini-constitution under the constitutional principle of 'One Country, Two Systems'.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-s6",
+   "headline": "Massive Cyber Breach in Singapore Hits 1.1 Million NHG Health Records",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "Personal data belonging to around 1.1 million patients of NHG Health was compromised in Singapore.",
+    "Unauthorised parties gained access to patient names, contact numbers, and national identification details.",
+    "The incident marks one of the most substantial health data breaches reported in the island nation.",
+    "Singapore's Personal Data Protection Commission enforces obligations on data fiduciaries regarding security safeguards.",
+    "Compromise of national identity numbers heightens risks of phishing, fraud, and identity theft."
+   ],
+   "why_it_matters": "Directly relevant to privacy jurisprudence and data fiduciary liabilities under modern cyber and privacy laws.",
+   "static_link": "India regulates the processing of digital personal data through the Digital Personal Data Protection Act, 2023.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Strait of Hormuz connects the Persian Gulf to the Gulf of Oman and is bordered by Iran and Oman.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Vienna Convention on Diplomatic Relations was concluded in 1961 to govern international diplomatic missions.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Under Article 21 of the Indian Constitution, the Supreme Court declared privacy a fundamental right in the Puttaswamy case (2017).",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "The Chinakuri coal mine is historically situated in the Raniganj Coalfield area of Paschim Bardhaman, West Bengal.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Directorate General of Mines Safety (DGMS) functions as an attached office under the Union Ministry of Labour and Employment.",
+   "type": "Static",
+   "topic": "Governance",
+   "verify": false
+  },
+  {
+   "fact": "Singapore enforces its data protection regime primarily through the Personal Data Protection Act (PDPA).",
+   "type": "Static",
+   "topic": "Cyber Law",
+   "verify": false
+  },
+  {
+   "fact": "The Court of Final Appeal is the highest appellate court within the judicial system of Hong Kong.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "Innovative Mining Projects executives were arrested following the December 2026 Kulti mining disaster that claimed 42 lives.",
+   "type": "Dynamic",
+   "topic": "Current Affairs",
+   "verify": false
+  },
+  {
+   "fact": "A district court in Amsterdam prohibited Meta from selling smart glasses over non-consensual personal surveillance concerns.",
+   "type": "Dynamic",
+   "topic": "Technology & Law",
+   "verify": false
+  },
+  {
+   "fact": "The Islamic Revolutionary Guard Corps (IRGC) operates an autonomous naval wing separate from regular Iranian armed forces.",
+   "type": "Static",
+   "topic": "Defence",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-25-l1",
+   "question": "Are the managing director and operations chief legally liable for the deaths of the workers under the stated principle?",
+   "options": [
+    "No, because industrial explosions are unforeseen accidents beyond executive supervision.",
+    "No, because the liability rests solely upon the on-duty technicians present during the shift.",
+    "Yes, because their deliberate omission to fix known safety hazards constitutes culpable negligence for which they are accountable.",
+    "Yes, but only civil monetary damages can be claimed as executives cannot face criminal responsibility for workplace accidents."
+   ],
+   "answer": "C",
+   "explanation": "The principle explicitly holds senior corporate managers liable for culpable negligence when they deliberately omit mandatory safety precautions resulting in death. Here, the executives ignored three explicit safety warnings regarding methane buildup to save costs, which directly resulted in the fatal explosion.",
+   "title": "Corporate Negligence and Employer's Duty of Care",
+   "area": "Criminal Law & Torts",
+   "principle": "Whoever operates an enterprise involving hazardous or inherently dangerous activity owes an absolute duty to ensure that no harm results to any person. Senior corporate managers are criminally and civilly liable for culpable negligence if they deliberately omit mandatory safety precautions leading to loss of human life.",
+   "facts": "Zenith Mining Ltd operates a deep underground shaft. Despite three formal internal warnings about dangerous methane gas accumulation, the managing director and operations chief refused to spend funds to repair the ventilation units. Two weeks later, a spark ignited the accumulated methane gas, triggering a massive blast that claimed the lives of thirty miners.",
+   "context": "Relates to the arrest of top mining executives over fatal safety breaches and explosions at the Kulti coal mine in West Bengal.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  },
+  {
+   "id": "2026-12-25-l2",
+   "question": "Can Priya succeed in an action against Nexis Tech under the stated principle?",
+   "options": [
+    "No, because individuals walking on a public street possess no reasonable expectation of privacy against photography.",
+    "Yes, because Nexis Tech processed her visual and biometric data without her free, informed, and prior consent.",
+    "No, because Nexis Tech utilized the recordings purely for technological advancement and artificial intelligence research.",
+    "Yes, but she can only file a complaint against the individual wearer of the glasses and not against Nexis Tech."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, collecting and processing personal visual or biometric data without prior, informed consent is an actionable wrong, and commercial or AI training objectives do not excuse it. Because Nexis Tech collected and processed Priya's visual and biometric data without her consent, Priya will succeed.",
+   "title": "Consent and Breach of Personal Privacy",
+   "area": "Data Privacy & Torts",
+   "principle": "Any entity that collects, stores, or processes personal biometric, audio, or visual data of an individual without their free, informed, and prior consent commits an actionable civil wrong. Commercial utility or artificial intelligence development does not justify processing data gathered without consent.",
+   "facts": "Nexis Tech launched high-definition optical glasses equipped with covert micro-cameras that continuously record passersby in public streets. Nexis Tech uploaded this footage to its cloud servers to train facial recognition algorithms. Priya was walking down a public road when a wearer recorded her face, and her biometric markers were fed into the AI system without her awareness.",
+   "context": "Reflects the Amsterdam court ruling banning Meta smart glasses and forbidding the use of public citizen recordings for AI model training.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Glass Panopticon: Navigating Privacy in the Age of Ambient AI",
+  "passage": [
+   "The judicial prohibition imposed by an Amsterdam court on the commercial sale of Meta smart glasses marks an indispensable inflection point in the modern jurisprudence of digital privacy. In enjoining the distribution of hardware capable of surreptitiously capturing ambient civilian life, and expressly forbidding the ingestion of Dutch residents' data for training artificial intelligence models, European legal institutions are signaling a refusal to capitulate to surveillance capitalism. For years, tech conglomerates have operated under the presumption that public spaces are free-for-all data harvesting grounds where individual consent is rendered obsolete by the sheer ubiquity of consumer hardware.",
+   "Smart wearables equipped with integrated optics and audio sensors fundamentally alter the architecture of daily human interaction. Unlike smartphones, which must be consciously wielded and visibly pointed—thereby providing social signals of recording—smart eyewear dissolves the boundary between passive human vision and automated digital surveillance. The bystander is stripped of any meaningful mechanism to withhold consent or negotiate privacy. When such sensory intake is subsequently channeled into algorithmic pipelines to train proprietary generative models, citizens become involuntary, unpaid data labor, while having their likenesses expropriated into commercial corporate assets without legal recourse.",
+   "Proponents of smart eyewear inevitably invoke techno-optimism and consumer convenience, asserting that contextual computing, hands-free navigation, and real-time accessibility tools represent legitimate leaps forward. They contend that an outright blanket prohibition stifles technological innovation and places jurisdictions at a severe competitive disadvantage relative to laxer regulatory regimes. Furthermore, defenders argue that societal norms have historically adapted to novel imaging technologies—from portable pocket cameras in the nineteenth century to dashboard cams today—without precipitating the total disintegration of personal sphere protections.",
+   "However, this analogy is fundamentally specious because traditional photography lacked the autonomous inferential power of modern algorithmic networks. Today's ambient recordings are not inert mementos; they are ingested, cataloged, and parsed by neural networks to decode behavioral patterns and facial geometry. When technological ubiquity threatens fundamental constitutional liberties, the law cannot remain a quiescent observer. Regulatory stringency does not suffocate genuine technological innovation; rather, it establishes vital guardrails to prevent democracy from devolving into an omnipresent corporate panopticon."
+  ],
+  "central_argument": "Judicial bans on ambient surveillance wearables are necessary interventions to protect individual consent and privacy from unchecked corporate AI harvesting.",
+  "arguments_for": [
+   "Smart eyewear eliminates physical cues of recording, thereby obliterating meaningful bystander consent.",
+   "Unconsented collection of ambient public data transforms private citizens into involuntary training resources for commercial AI.",
+   "Regulatory interventions establish essential constitutional safeguards rather than destroying legitimate innovation."
+  ],
+  "counterpoints": [
+   "Banning innovative wearable technology deprives society of valuable accessibility tools and hands-free computing benefits.",
+   "Categorical prohibitions risk placing domestic markets at a severe competitive disadvantage against less regulated foreign economies.",
+   "Historical privacy norms have routinely adapted to past imaging breakthroughs without causing societal collapse."
+  ],
+  "tone": "Analytical",
+  "key_terms": [
+   "Surveillance Capitalism - An economic model centered on the unconsented extraction and monetisation of human behavioral data.",
+   "Panopticon - An architectural or social system where individuals are subject to ubiquitous and invisible observation.",
+   "Specious - Superficially plausible or attractive, but fundamentally wrong or misleading."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-25-r1",
+    "question": "What is the primary thesis advanced by the author regarding the Dutch court's intervention?",
+    "options": [
+     "It represents an unjustified overreach that cripples economic competitiveness.",
+     "It is a necessary regulatory check against unconsented ambient surveillance and data harvesting.",
+     "It proves that modern society has failed to adapt to historical imaging devices.",
+     "It demonstrates that smart glasses must be replaced by traditional smartphone recording."
+    ],
+    "answer": "B",
+    "explanation": "The author argues that the ban is an indispensable inflection point needed to safeguard privacy against surveillance capitalism."
+   },
+   {
+    "id": "2026-12-25-r2",
+    "question": "According to the passage, why is the comparison between smart glasses and nineteenth-century cameras flawed?",
+    "options": [
+     "Nineteenth-century cameras were far more expensive than modern smart wearables.",
+     "Traditional photography did not integrate neural networks that autonomously parse behavioral patterns.",
+     "Early cameras were prohibited by courts before achieving widespread public acceptance.",
+     "Smart glasses cannot produce high-resolution imagery comparable to physical lenses."
+    ],
+    "answer": "B",
+    "explanation": "The fourth paragraph explicitly states the analogy is specious because traditional photography lacked autonomous inferential power and neural networks."
+   },
+   {
+    "id": "2026-12-25-r3",
+    "question": "Which of the following assumptions underlies the author's critique of smart eyewear?",
+    "options": [
+     "Individuals possess an inherent right to not be recorded without visible notice and consent in public.",
+     "Tech conglomerates will voluntarily dismantle AI models if users lodge formal complaints.",
+     "Smart eyewear provides no discernible accessibility or technological utility to consumers.",
+     "All public spaces must be completely free from municipal closed-circuit security cameras."
+    ],
+    "answer": "A",
+    "explanation": "The critique rests on the foundational assumption that bystanders are entitled to notice and consent, which covert wearables undermine."
+   },
+   {
+    "id": "2026-12-25-r4",
+    "question": "What does the word 'quiescent' mean as used in the final paragraph of the passage?",
+    "options": [
+     "Aggressively confrontational",
+     "Dormant, passive, or inactive",
+     "Excessively punitive",
+     "Openly corrupt"
+    ],
+    "answer": "B",
+    "explanation": "'Quiescent' denotes being in a state of inactivity or rest; the author asserts the law cannot remain passive while liberties are threatened."
+   },
+   {
+    "id": "2026-12-25-r5",
+    "question": "Based on the text, what can be inferred about the author's perspective on regulatory stringency?",
+    "options": [
+     "It inevitably causes terminal stagnation across all sectors of the digital economy.",
+     "It is merely a tool used by protectionist states to avoid technological competition.",
+     "It provides democratic guardrails rather than merely serving to stifle innovation.",
+     "It should be abandoned in favor of voluntary industry codes of conduct."
+    ],
+    "answer": "C",
+    "explanation": "The final sentence highlights that regulatory stringency does not suffocate genuine innovation but erects vital guardrails."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Surreptitiously",
+   "meaning": "In a way that attempts to avoid notice or attention; secretively.",
+   "pos": "Adverb",
+   "sentence": "Devices that surreptitiously capture facial scans in public places provoke serious legal challenges under privacy statutes.",
+   "synonyms": "clandestinely, covertly, stealthily, secretly",
+   "antonyms": "openly, overtly, conspicuously, publicly"
+  },
+  {
+   "word": "Inflection",
+   "meaning": "A turning point or critical juncture where a major change occurs.",
+   "pos": "Noun",
+   "sentence": "The court's injunction represents an inflection point in how international courts govern commercial artificial intelligence.",
+   "synonyms": "turning point, watershed, crossroads, milestone",
+   "antonyms": "continuation, plateau, stagnation, stability"
+  },
+  {
+   "word": "Enjoin",
+   "meaning": "To instruct or urge someone to do something, or legally prohibit a party from performing a specific act.",
+   "pos": "Verb",
+   "sentence": "The judicial bench moved to enjoin the firm from harvesting personal health records without unambiguous user authorization.",
+   "synonyms": "prohibit, restrain, interdict, forbid",
+   "antonyms": "permit, allow, authorize, endorse"
+  },
+  {
+   "word": "Ubiquity",
+   "meaning": "The state or capacity of being present everywhere simultaneously.",
+   "pos": "Noun",
+   "sentence": "The ubiquity of personal handheld devices has made tracking consumer habits remarkably effortless.",
+   "synonyms": "omnipresence, pervasiveness, universality, prevalence",
+   "antonyms": "rarity, scarcity, infrequency, absence"
+  },
+  {
+   "word": "Expropriate",
+   "meaning": "To take away property or rights from its owner, often for public or institutional use without adequate agreement.",
+   "pos": "Verb",
+   "sentence": "Critics argue that generative tech companies expropriate the creative works of writers to enrich proprietary datasets.",
+   "synonyms": "appropriate, seize, commandeer, confiscate",
+   "antonyms": "relinquish, return, restore, surrender"
+  },
+  {
+   "word": "Specious",
+   "meaning": "Superficially plausible, but actually wrong or deceitful.",
+   "pos": "Adjective",
+   "sentence": "The defense presented a specious claim that personal data voluntarily uploaded ceased to have any constitutional protection.",
+   "synonyms": "fallacious, deceptive, misleading, spurious",
+   "antonyms": "valid, sound, genuine, credible"
+  },
+  {
+   "word": "Quiescent",
+   "meaning": "In a state or period of inactivity, stillness, or dormancy.",
+   "pos": "Adjective",
+   "sentence": "Regulatory bodies cannot afford to remain quiescent when automated technologies endanger citizen safety.",
+   "synonyms": "dormant, inactive, latent, inert",
+   "antonyms": "active, vibrant, dynamic, energetic"
+  },
+  {
+   "word": "Subversion",
+   "meaning": "The undermining of the power and authority of an established system, institution, or government.",
+   "pos": "Noun",
+   "sentence": "Several prominent political figures appealed their convictions after being accused of conspiracy to commit subversion.",
+   "synonyms": "insurrection, sedition, sabotage, rebellion",
+   "antonyms": "allegiance, loyalty, compliance, obedience"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-25-q1",
+   "question": "Which tech product was recently prohibited from sale by a district court in Amsterdam over consumer privacy and AI concerns?",
+   "options": [
+    "Apple Vision Pro headsets",
+    "Meta smart glasses",
+    "Google Nest surveillance cameras",
+    "Amazon Echo frames"
+   ],
+   "answer": "B",
+   "explanation": "The Amsterdam district court banned sales of Meta smart glasses and barred using recordings of Dutch citizens for AI training.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-25-q2",
+   "question": "Where is the Chinakuri coal mine situated, where an explosion killed at least 42 miners leading to multiple corporate arrests?",
+   "options": [
+    "Kulti, West Bengal",
+    "Dhanbad, Jharkhand",
+    "Singrauli, Madhya Pradesh",
+    "Korba, Chhattisgarh"
+   ],
+   "answer": "A",
+   "explanation": "The disaster occurred at the Chinakuri coal mine located in Kulti, West Bengal, involving Innovative Mining Projects.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-25-q3",
+   "question": "Which strategic maritime choke point saw an incident where Iranian forces claimed the destruction of a US autonomous unmanned vessel?",
+   "options": [
+    "Bab-el-Mandeb",
+    "Strait of Malacca",
+    "Strait of Hormuz",
+    "Bosphorus Strait"
+   ],
+   "answer": "C",
+   "explanation": "The Islamic Revolutionary Guard Corps Navy reported destroying an unmanned US Navy vessel in the Strait of Hormuz.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-25-q4",
+   "question": "The Hong Kong Court of Final Appeal recently granted leave to appeal to 11 activists convicted under national security laws related to what event?",
+   "options": [
+    "The Umbrella Movement protests in 2014",
+    "An unofficial legislative primary election held in 2020",
+    "The Tiananmen Square annual memorial vigil in 2021",
+    "A maritime blockade protest in Victoria Harbour"
+   ],
+   "answer": "B",
+   "explanation": "The 11 activists had been convicted of subversion in connection with their participation in an unofficial primary election in 2020.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-25-q5",
+   "question": "Under public international law, which treaty codifies the absolute inviolability of foreign diplomatic mission premises?",
+   "options": [
+    "Vienna Convention on Diplomatic Relations, 1961",
+    "Geneva Convention of 1949",
+    "Hague Convention on Civil Procedure, 1954",
+    "Montevideo Convention of 1933"
+   ],
+   "answer": "A",
+   "explanation": "Article 22 of the 1961 Vienna Convention on Diplomatic Relations guarantees that embassy premises are inviolable.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-25-q6",
+   "question": "The Strait of Hormuz, an essential passage for international petroleum shipments, directly links the Persian Gulf to which body of water?",
+   "options": [
+    "The Red Sea",
+    "The Gulf of Oman",
+    "The Gulf of Aden",
+    "The Caspian Sea"
+   ],
+   "answer": "B",
+   "explanation": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman, which then flows into the broader Arabian Sea.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-25-q7",
+   "question": "Principle: An occupier or owner operating a hazardous industrial enterprise is strictly liable for damage caused by escaped dangers.\nFacts: A mine operator uses certified gear, but an underground gas pocket detonates, killing workers. The firm claims it exercised due care.",
+   "options": [
+    "The firm is fully liable because hazardous industrial operations carry non-delegable strict liability.",
+    "The firm escapes liability because subterranean gas explosions are unavoidable acts of God.",
+    "The workers assumed the entire risk of injury when accepting hazardous underground employment.",
+    "Liability attaches solely to state inspectors who approved the mine's safety certifications."
+   ],
+   "answer": "A",
+   "explanation": "Under the principle of absolute/strict liability (as in M.C. Mehta v. UOI), hazardous enterprises cannot plead lack of negligence.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-25-q8",
+   "question": "Principle: Processing personal biometric or behavioral data without informed consent constitutes a tortious violation of privacy.\nFacts: Company X installs cameras at its storefront to anonymously analyze pedestrian foot traffic volume without saving images or names.",
+   "options": [
+    "Company X is liable because all photography of public walkways is per se unlawful.",
+    "Company X is not liable for privacy violation as no personal or biometric identity data was gathered.",
+    "Company X is liable because commercial entities cannot point sensors outward onto public roads.",
+    "Company X is liable unless it secures written consent from every single passerby."
+   ],
+   "answer": "B",
+   "explanation": "The principle requires personal biometric or behavioral data to be processed. Aggregated, anonymous traffic counts do not violate it.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-25-q9",
+   "question": "Select the word that is most nearly OPPOSITE in meaning to the word 'SPECIOUS' as used in legal discourse.",
+   "options": [
+    "Spurious",
+    "Plausible",
+    "Beguiling",
+    "Cogent"
+   ],
+   "answer": "D",
+   "explanation": "'Specious' means seemingly true but fallacious. 'Cogent' means clear, logical, and convincing, making it the antonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-25-q10",
+   "question": "Identify the word most SIMILAR in meaning to 'ENJOIN' when issued in a formal judicial decree against a corporation.",
+   "options": [
+    "Relinquish",
+    "Interdict",
+    "Exonerate",
+    "Substantiate"
+   ],
+   "answer": "B",
+   "explanation": "'Enjoin' legally means to prohibit or prohibitively restrain an action, which matches the definition of 'interdict'.",
+   "section": "English",
+   "difficulty": "Hard"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Silent killer: On the Odisha asphyxiation deaths",
+   "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Lebanon on the brink: On the protests by Hezbollah",
+   "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Competent care: On the High Court and the Maharashtra homoeopathic (Amendment) Act",
+   "url": "https://www.thehindu.com/opinion/editorial/competent-care-on-the-striking-down-of-the-maharashtra-homoeopathic-amendment-act/article71849141.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Address supplies: On November data from the core sectors",
+   "url": "https://www.thehindu.com/opinion/editorial/address-supplies-on-november-data-from-the-core-sectors/article71849121.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+   "url": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+   "url": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Muted Christmas celebrations in West Bengal",
+   "url": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
+   "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+   "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+   "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+   "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India weighs easing pilot, fleet rules for new airlines, sources say",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeG1idHlVVFZBYkJxeGFlanh4R0lYdTM4OUk5WFUtVW9tV0RLNWtUdDBPRVZlcl9SM19CV1NWcnpWSm41c2sxZk1tamktaGw0WTIwTzRyX192SkVQNy13Ujl5YlYtWFR4bDhtdjVvbWJaTHBIemNLcUl4V3h4MXR5QjFLVmplZ0dJWVYzSHRnUnRUbjJRQnpyWVIzUG5kYlhMTW02YVgtcGkyZmpFZHM4?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUzlSVnVYRjFmU0NqeWU5TnBNcHBnRzJQWkM0X3dRWnVyUWNSYXZqbjVhdG1idzVTYTlwMDRnQkRJQWhNdHlSa3pRYVBZckw1aWtlSE9MVThQU3l6cF9pRzBDWHUxeXNIYzBaMS1rQzMwNTJqdlM3cEE5NHpYUkhVaV9SRVVEZ2ZoS1dKRzBTX0MwZ0lqSGJyYm5iYkM5NXZIQTVibzVuOFRseEgyM0tyMG9USGVMejNWdUtZYTVuamJKT2ZtTXJr?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Carlsberg India shares surge on debut, boosting interest in liquor IPOs",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0t0UjFEV01rZGpIV0J4Zjg0QW0zZnpBTTA5WElvQ2I0ajNkd1M4Y19VR1hvbU5XUkFlUks3c0pNUGZjbWtQWkxKZ2JKa0U1TWNqajZkd09CUFoyXzFHV0VkcWh4QlRCamZEVW5seFNOOWFXV1dBT1owUzhaeDU1MmYwYldpMVN1WkVialYxOTJsb1FJZEZYR2lfMjZDRUdLTHhoZDA3NWN0RU5QSDI3UnJaMFU1YU5rVVFMSTE2VQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Sagar Defence Engineering IPO fully booked on final day of bidding",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVVFJZ25LdWUzeVpSXzY1Q292S3EwY2FQcEwxNHJtZHYtNlpDMGVSQk5MVE4zb0F1dXFwVVB1Zjl3Nk9zc0xnWFBydHM3UjZHamEtTG4yZXpyNm5CS2loeUlncWVFWWFkTTIxc0FzRTkxcGVIYXhhYVliYlA1Vk5jbld4VW8wWFpOZ2M2N1JIemlhbWM0ekNfSWFsMFh6N0QyN3FvWFUxeVFJSFVFUWZ1TTVJYVJKZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India presents bill to hike FDI limit in state-run banks to 49%",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Nasscom urges Trump's offshoring review to include broader benefits of global tech operations",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbVFLUzJicTRxMUZVN1ZjR3FHbXVYdkhsd2EwcFMyTDdRNEtHcC1nV2k5MmNYOUlEdHB6MGk5YnNYaTQtTVpnb0ZHdEx4U1R1UlMtYk9aQ3o0YzZhSjQySzBDQ19hNFRVWWRhSy1mZ1c1UkFOcWx5bkJrUmxQbTE1MW9aYnluQUVUQlY0NUdDTGFqSmdtT2FRbGtPYkZwV2hHckZ5UUFCcFppRHFYMGRmNGtEMlpua3lnWjFuckNWcm1mZw?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Islamic Revolutionary Guard Corps Navy says it destroyed a United States Navy autonomous unmanned surface vessel in the Strait of Hormuz.",
+  "The Tokyo District Court in Japan sentences a former army officer to 18 months in prison, suspended for four years, for unlawfully entering the Chinese embassy in Tokyo and threatening its diplomats.",
+  "Indian police arrest two executives of the Innovative Mining Projects over the December 13 explosion at the Chinakuri coal mine in Kulti, West Bengal, which killed at least 42 workers, bringing total arrests to ten.",
+  "The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses in the country over privacy concerns and prohibits the company from using recordings of Dutch residents to train artificial intelligence models.",
+  "The Hong Kong Court of Final Appeal grants eleven pro-democracy activists permission to appeal their 2024 convictions for conspiracy to commit subversion in connection with their involvement in an unofficial primary election in 2020.",
+  "In Singapore, the personal information of 1.1 million NHG Health customers was accessed without authorisation, including their names, contact details, and National Registration Identity Card numbers."
+ ]
+}
