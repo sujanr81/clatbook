@@ -1,0 +1,508 @@
+{
+ "version": 1,
+ "date": "2026-12-26",
+ "summary": "Today's revision module focuses on essential foundational concepts in Indian constitutional law, tort jurisprudence, and administrative law that frequently appear in CLAT UG. We reviewed the pivotal distinction between strict liability and absolute liability established by the Supreme Court of India, which eliminates conventional common-law exceptions for hazardous commercial enterprises. In administrative and contract law, we examined the doctrine of promissory estoppel, ensuring state accountability when citizens alter their position based on clear governmental promises. Master these standard legal doctrines alongside our daily GK facts, noting how statutory protections and constitutional provisions intersect to shape governance, individual rights, and judicial review across the Indian legal landscape.",
+ "motivation": "Consistent revision of core constitutional principles builds the conceptual clarity necessary to tackle complex comprehension passages effortlessly. Dedicate thirty minutes tonight to reviewing landmark writ jurisdiction judgments.",
+ "stories": [],
+ "gk": [
+  {
+   "fact": "The Constitution of India was formally adopted by the Constituent Assembly on 26 November 1949 and came into force on 26 January 1950.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "Article 32 guarantees the right to move the Supreme Court for the enforcement of Fundamental Rights and is called the heart and soul of the Constitution.",
+   "type": "Static",
+   "topic": "Fundamental Rights",
+   "verify": false
+  },
+  {
+   "fact": "The International Court of Justice has its permanent seat at the Peace Palace in The Hague, Netherlands.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "The Directive Principles of State Policy contained in Part IV of the Indian Constitution were borrowed from the Irish Constitution.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "Article 21A was inserted into the Indian Constitution by the 86th Constitutional Amendment Act of 2002 to make elementary education a fundamental right.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "The Ramsar Convention on Wetlands of International Importance was signed in 1971 in the Iranian city of Ramsar.",
+   "type": "Static",
+   "topic": "Environment",
+   "verify": false
+  },
+  {
+   "fact": "The doctrine of the basic structure of the Constitution was established by a landmark thirteen-judge bench in the 1973 Kesavananda Bharati case.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "The Financial Action Task Force was established in 1989 at a Group of Seven summit held in Paris to counter global money laundering.",
+   "type": "Static",
+   "topic": "International Bodies",
+   "verify": false
+  },
+  {
+   "fact": "Article 300A protects the right to property as a constitutional and legal right, following its deletion from Part III by the 44th Amendment in 1978.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "Public Interest Litigation in the Indian judicial system was institutionalised under the judicial leadership of Justice P.N. Bhagwati and Justice V.R. Krishna Iyer.",
+   "type": "Static",
+   "topic": "Judiciary",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-26-l1",
+   "question": "Is Apex Chemicals liable to compensate the injured residents for their harm?",
+   "options": [
+    "No, because an unprecedented storm constitutes an act of God, which is a recognised defence in tort law.",
+    "Yes, because under the rule of absolute liability, an enterprise running a hazardous industry cannot plead act of God or absence of negligence to escape liability.",
+    "No, because the enterprise had exercised all reasonable care and operated standard safety valves.",
+    "Yes, but only if the victims prove that the company's engineers committed willful gross negligence."
+   ],
+   "answer": "B",
+   "explanation": "Applying the stated principle strictly, an enterprise engaged in a hazardous or inherently dangerous industry is subject to an absolute and non-delegable duty. The principle explicitly rules out defences such as absence of negligence or taking all reasonable care. Therefore, Apex Chemicals cannot rely on the storm or its adherence to safety protocols to avoid liability.",
+   "title": "Principle of Absolute Liability and Hazardous Industrial Activity",
+   "area": "Law of Torts",
+   "principle": "An enterprise engaged in a hazardous or inherently dangerous industry owes an absolute and non-delegable duty to ensure that no harm results to anyone from such activity. If damage is caused, the enterprise cannot escape liability by claiming that it had taken all reasonable care or that the escape occurred without its negligence.",
+   "facts": "Apex Chemicals operates a commercial chemical processing plant in an industrial corridor. During an unprecedented flash storm, despite all safety valves functioning properly and standard security measures in place, a toxic gas leak occurred due to structural stress on a storage chamber, hospitalising several nearby residents. Apex Chemicals argued that the storm was an act of God and that it had taken all conceivable precautions.",
+   "context": "This principle originates from the landmark Supreme Court ruling in M.C. Mehta v. Union of India (Oleum Gas Leak case, 1986), evolving Indian tort jurisprudence beyond the English doctrine of strict liability established in Rylands v. Fletcher.",
+   "source": {}
+  },
+  {
+   "id": "2026-12-26-l2",
+   "question": "Can Solis Corp enforce the duty exemption against the State Government?",
+   "options": [
+    "No, because the executive government retains unfettered discretion to alter tax policies regardless of past assurances.",
+    "No, because revenue collection is an essential sovereign function immune from contract law claims.",
+    "Yes, because the Government made a clear promise on which Solis Corp acted by altering its position, and mere ordinary fiscal strain does not amount to overriding public interest.",
+    "Yes, but only if Solis Corp can show that the exemption was enacted through a formal statutory amendment rather than an executive policy."
+   ],
+   "answer": "C",
+   "explanation": "According to the principle, promissory estoppel binds a party that made a clear promise once the other party altered their position in reliance upon it, unless an overwhelming public interest requires departure. Solis Corp invested substantial funds based on the state's explicit representation. Ordinary financial shortfall does not meet the threshold of overriding public interest, so the government is estopped from reneging on its promise.",
+   "title": "Doctrine of Promissory Estoppel in Government Contracts",
+   "area": "Contract Law",
+   "principle": "Where one party has, by words or conduct, made to the other a clear and unequivocal promise intended to create legal relations or affect a legal relationship, and the other party has acted upon it and altered their position, the promising party cannot resile from the promise, unless public interest overwhelmingly demands a withdrawal.",
+   "facts": "A State Government declared an industrial policy offering a five-year complete exemption from electricity duty to new solar equipment manufacturers establishing plants in a designated district. Relying on this representation, Solis Corp invested forty crore rupees and set up its manufacturing plant. Two years later, facing an ordinary state revenue shortfall, the Government issued an executive order cancelling all duty exemptions across the board without demonstrating any overriding public interest.",
+   "context": "This reflects the doctrine formulated in decisions like Motilal Padampat Sugar Mills v. State of Uttar Pradesh, ensuring accountability and fairness in administrative promises made to citizens and corporate investors.",
+   "source": {}
+  }
+ ],
+ "reading": {
+  "title": "Procedural Due Process and the Perils of Investigative Expediency",
+  "passage": [
+   "The modernization of India's statutory criminal architecture represents an ambitious endeavor to cast off colonial-era procedural ossification and adapt justice administration to modern forensic realities. Advocates consistently champion statutory overhauls—most notably expanding the ambit of electronic evidence, widening police custody provisions, and formalizing digital summonses—as indispensable mechanisms to combat sophisticated transnational crime and expedite glacial judicial pendency. In an era where illicit enterprises leverage end-to-end encryption and decentralized networks, an antiquated investigative playbook undeniably hampers law enforcement and deprives victims of timely redress.",
+   "However, statutory efficacy cannot be purchased at the altar of procedural due process. A dispassionate analysis of broadened detention windows reveals troubling constitutional vulnerabilities. Prolonging the window during which an accused may be remanded to police custody attenuates the fundamental safeguards established in landmark jurisprudence like D.K. Basu. The bedrock premise of Indian criminal jurisprudence—the presumption of innocence until proven guilty—risks becoming a rhetorical platitude if coercive state apparatuses are afforded elastic discretion without contemporaneous judicial oversight.",
+   "Furthermore, the uncritical valorization of digital records introduces unprecedented evidentiary perils. While digital forensics ostensibly eliminates human subjectivity, automated systems, geo-location logging, and handheld device seizures are inherently susceptible to algorithmic bias and unauthorized tampering. Mandating civilians to yield biometric identifiers or encryption passcodes under punitive compulsion strikes at the very core of the privilege against self-incrimination enshrined in Article 20(3) of the Constitution, transforming investigatory efficiency into an invasive surveillance regime.",
+   "Proponents counter that procedural bottlenecks historically enabled affluent transgressors to exploit statutory loopholes, perpetually delaying justice and eroding civic faith in the rule of law. From this perspective, equipping magistrates and investigators with expeditious procedural tools rectifies systemic asymmetries. Nevertheless, expediency should never be conflated with justice. When procedural shortcuts become institutionalized, marginalized litigants lacking sophisticated legal representation inevitably bear the brunt of carceral overreach.",
+   "Ultimately, legislative reforms must harmonize statutory vigor with constitutional restraint. A robust democracy requires a justice system that is resolute against criminality yet impeccably deferential to fundamental rights. If investigative agility is not accompanied by rigorous institutional checks, independent audit trails, and unfettered access to legal counsel, legal modernization risks replacing archaic colonial subjugation with modern, technology-enabled authoritarianism."
+  ],
+  "central_argument": "Criminal justice modernization must not sacrifice constitutional due process and civil liberties in the uncritical pursuit of investigative speed.",
+  "arguments_for": [
+   "Modernized digital procedures dismantle colonial bottlenecks to effectively prosecute sophisticated cross-border cybercrimes.",
+   "Streamlined evidentiary processes alleviate crippling judicial delays and restore public confidence in trial mechanisms.",
+   "Standardized forensic protocols curb systemic exploitation of procedural technicalities by affluent offenders."
+  ],
+  "counterpoints": [
+   "Expanding police custody remands dilutes hard-won human rights safeguards against custodial maltreatment.",
+   "Coerced access to personal digital devices directly infringes the constitutional protection against self-incrimination.",
+   "Procedural shortcuts and carceral overreach disproportionately harm indigent undertrials lacking quality legal aid."
+  ],
+  "tone": "Evaluative",
+  "key_terms": [
+   "Due Process - The constitutional guarantee that legal proceedings will be fair, reasonable, and non-arbitrary.",
+   "Presumption of Innocence - The foundational legal principle requiring the state to prove an accused's guilt beyond reasonable doubt.",
+   "Self-Incrimination - The act of exposing oneself to criminal prosecution through forced statements or evidence.",
+   "Custodial Remand - A magistrate's order placing an arrested person into police custody for custodial interrogation."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-26-r1",
+    "question": "Which of the following best expresses the primary claim advanced by the author in the passage?",
+    "options": [
+     "Technological upgrades in criminal investigations are thoroughly incompatible with civil liberties.",
+     "Procedural modernization is necessary but must remain subordinate to constitutional safeguards.",
+     "The Indian criminal justice framework must revert entirely to classical colonial procedures.",
+     "Digital forensics provides infallible evidence that eliminates systemic judicial backlogs."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that while modernizing criminal procedure is legitimate to fight modern crime, it must be balanced with and bound by constitutional restraints like Article 20(3) and 21."
+   },
+   {
+    "id": "2026-12-26-r2",
+    "question": "Based on the passage, the author would most likely agree that the expanded use of digital evidence:",
+    "options": [
+     "Completely removes the danger of arbitrary police coercion during trial proceedings.",
+     "Should completely replace direct eyewitness testimony across all criminal indictments.",
+     "Possesses technical and constitutional vulnerabilities that demand stringent oversight.",
+     "Disproportionately benefits undertrials who cannot afford private legal defense."
+    ],
+    "answer": "C",
+    "explanation": "Paragraph 3 notes that digital forensics is susceptible to algorithmic bias, tampering, and can compromise the privilege against self-incrimination if unmonitored."
+   },
+   {
+    "id": "2026-12-26-r3",
+    "question": "What is the author's primary attitude toward statutory reforms that prioritize investigative expediency?",
+    "options": [
+     "Unconditional endorsement of executive discretion",
+     "Wary and analytical regarding civil liberty risks",
+     "Apathetic toward the plight of criminal undertrials",
+     "Dismissive of modern technological forensic methods"
+    ],
+    "answer": "B",
+    "explanation": "The author systematically examines the dangers of prioritizing expediency over due process, maintaining a cautious, balanced, and critical analytical posture."
+   },
+   {
+    "id": "2026-12-26-r4",
+    "question": "As used in the first paragraph, the word 'ossification' most nearly means:",
+    "options": [
+     "Rigid, unyielding stagnation",
+     "Systematic illegal conduct",
+     "Rapid legislative innovation",
+     "Widespread popular rebellion"
+    ],
+    "answer": "A",
+    "explanation": "'Ossification' literally refers to hardening into bone, and metaphorically means becoming rigid, outdated, or unresponsive to change."
+   },
+   {
+    "id": "2026-12-26-r5",
+    "question": "Which assumption underlies the author's warning regarding procedural shortcuts in paragraph 4?",
+    "options": [
+     "Affluent offenders are always convicted under streamlined statutory frameworks.",
+     "Socioeconomic standing influences an accused individual's capacity to counter state overreach.",
+     "Marginalized litigants prefer protracted trials over speedy judicial resolutions.",
+     "Judicial magistrates inherently collude with investigating agencies against defendants."
+    ],
+    "answer": "B",
+    "explanation": "The author asserts that marginalized litigants bear the brunt of overreach due to lacking sophisticated legal representation, assuming wealth affects one's defense against carceral excess."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Ossification",
+   "meaning": "The process of becoming rigid, fixed, and impervious to change or reform.",
+   "pos": "noun",
+   "sentence": "Legal commentators warned that bureaucratic ossification was choking judicial agility.",
+   "synonyms": "inflexibility, rigidity, stagnation, petrification",
+   "antonyms": "adaptability, flexibility, dynamism, fluidity"
+  },
+  {
+   "word": "Attenuate",
+   "meaning": "To reduce the force, intensity, effect, or value of something.",
+   "pos": "verb",
+   "sentence": "Diluting statutory safeguards tends to attenuate the basic liberties of citizens.",
+   "synonyms": "weaken, diminish, impair, dilute",
+   "antonyms": "strengthen, intensify, bolster, amplify"
+  },
+  {
+   "word": "Platitude",
+   "meaning": "A remark or statement, especially one with a moral content, that has been used too often to be interesting or thoughtful.",
+   "pos": "noun",
+   "sentence": "Without real accountability, constitutional rights become an empty platitude.",
+   "synonyms": "cliché, truism, banality, bromide",
+   "antonyms": "profundity, originality, nuance, insight"
+  },
+  {
+   "word": "Valorization",
+   "meaning": "The act of giving or assigning a high value, merit, or status to something.",
+   "pos": "noun",
+   "sentence": "The uncritical valorization of digital tracing overlooked serious privacy risks.",
+   "synonyms": "exaltation, praise, elevation, lionization",
+   "antonyms": "disparagement, depreciation, condemnation, denigration"
+  },
+  {
+   "word": "Asymmetry",
+   "meaning": "Lack of equality or equivalence between parts or aspects of something; imbalance.",
+   "pos": "noun",
+   "sentence": "The structural asymmetry between the state machinery and an indigent undertrial is stark.",
+   "synonyms": "imbalance, disparity, inequality, disproportionality",
+   "antonyms": "symmetry, balance, equilibrium, parity"
+  },
+  {
+   "word": "Carceral",
+   "meaning": "Relating to or suggesting a jail, prison, or state of incarceration.",
+   "pos": "adjective",
+   "sentence": "Reformers urged lawmakers to reconsider the expansion of harsh carceral powers.",
+   "synonyms": "penal, custodial, correctional, imprisoning",
+   "antonyms": "rehabilitative, emancipatory, non-custodial, liberating"
+  },
+  {
+   "word": "Deferential",
+   "meaning": "Showing respect and high regard towards authority or principles.",
+   "pos": "adjective",
+   "sentence": "State agencies must remain deferential to fundamental constitutional liberties.",
+   "synonyms": "respectful, reverent, obliging, courteous",
+   "antonyms": "disrespectful, contemptuous, insolent, defiant"
+  },
+  {
+   "word": "Subjugation",
+   "meaning": "The action of bringing someone or something under domination or control.",
+   "pos": "noun",
+   "sentence": "The Constitution was designed to guard citizens against executive subjugation.",
+   "synonyms": "oppression, suppression, enslavement, domination",
+   "antonyms": "liberation, emancipation, freedom, independence"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-26-q1",
+   "question": "Veer Bal Diwas is commemorated across India annually on December 26 to honor the martyrdom of which figures?",
+   "options": [
+    "The young freedom fighters of the 1942 Quit India Movement",
+    "The Sahibzades, the young sons of Guru Gobind Singh Ji",
+    "The child soldiers who fought in the 1857 First War of Independence",
+    "The revolutionary youths led by Khudiram Bose in Bengal"
+   ],
+   "answer": "B",
+   "explanation": "Veer Bal Diwas is observed on December 26 to pay homage to the courage of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, sons of the 10th Sikh Guru.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-26-q2",
+   "question": "Good Governance Day is observed annually in India on December 25 to commemorate the birth anniversary of which leader?",
+   "options": [
+    "Atal Bihari Vajpayee",
+    "Sardar Vallabhbhai Patel",
+    "Lal Bahadur Shastri",
+    "Morarji Desai"
+   ],
+   "answer": "A",
+   "explanation": "December 25 is observed as Good Governance Day across India in honor of former Prime Minister Atal Bihari Vajpayee's birth anniversary.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-26-q3",
+   "question": "Under India's overhauled criminal evidence laws, which enactment replaced the Indian Evidence Act of 1872?",
+   "options": [
+    "Bharatiya Nagarik Suraksha Sanhita",
+    "Bharatiya Nyaya Sanhita",
+    "Bharatiya Sakshya Adhiniyam",
+    "Bharatiya Suraksha Vidhi Adhiniyam"
+   ],
+   "answer": "C",
+   "explanation": "The Bharatiya Sakshya Adhiniyam (BSA) repealed and replaced the 1872 Indian Evidence Act to modernize rules concerning electronic and forensic evidence.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-26-q4",
+   "question": "In which landmark ruling did a 9-judge bench of the Supreme Court affirm the Right to Privacy as a fundamental right?",
+   "options": [
+    "Maneka Gandhi v. Union of India",
+    "A.K. Gopalan v. State of Madras",
+    "Navtej Singh Johar v. Union of India",
+    "K.S. Puttaswamy v. Union of India"
+   ],
+   "answer": "D",
+   "explanation": "In Justice K.S. Puttaswamy (Retd.) v. Union of India (2017), the Supreme Court unanimously held that privacy is intrinsic to Article 21.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-26-q5",
+   "question": "Which Constitutional Amendment Act inserted Article 21A, guaranteeing free and compulsory education for children?",
+   "options": [
+    "86th Constitutional Amendment Act, 2002",
+    "44th Constitutional Amendment Act, 1978",
+    "91st Constitutional Amendment Act, 2003",
+    "42nd Constitutional Amendment Act, 1976"
+   ],
+   "answer": "A",
+   "explanation": "The 86th Constitutional Amendment Act of 2002 inserted Article 21A, elevating the right to free and compulsory education (ages 6 to 14) to a fundamental right.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-26-q6",
+   "question": "Which constitutional writ is invoked to safeguard personal liberty against illegal executive or private detention?",
+   "options": [
+    "Quo Warranto",
+    "Habeas Corpus",
+    "Certiorari",
+    "Mandamus"
+   ],
+   "answer": "B",
+   "explanation": "Habeas Corpus literally means 'to have the body' and directs authorities to produce an illegally detained person before the court.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-26-q7",
+   "question": "Principle: Article 20(3) protects an accused from being compelled to be a witness against himself. Which act violates this?",
+   "options": [
+    "Asking an accused to provide DNA samples under court supervision",
+    "Requiring an accused to stand for identification in a test parade",
+    "Forcing an accused under threat of assault to confess where a weapon was hidden",
+    "Taking fingerprints of an accused pursuant to statutory rules"
+   ],
+   "answer": "C",
+   "explanation": "Coercing a confession or testimonial statement through physical threats directly violates the Article 20(3) privilege against self-incrimination.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-26-q8",
+   "question": "Principle: Article 22(2) mandates producing an arrested person before a magistrate within 24 hours, excluding travel time.",
+   "options": [
+    "Detention past 24 hours is valid if the investigating officer signs an internal memo.",
+    "A suspect can be detained for 48 hours over weekends if court registries are closed.",
+    "Police can hold an arrestee indefinitely if the suspect fails to answer questions.",
+    "Detaining an accused for 30 hours without magistrate sanction breaches Article 22(2)."
+   ],
+   "answer": "D",
+   "explanation": "Detention beyond 24 hours without magisterial authorization is an unconstitutional deprivation of liberty under Article 22(2).",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-26-q9",
+   "question": "Select the option that is most nearly SYNONYMOUS with the word 'attenuate' as used in legal discourse:",
+   "options": [
+    "Diminish",
+    "Strengthen",
+    "Ratify",
+    "Exemplify"
+   ],
+   "answer": "A",
+   "explanation": "'Attenuate' means to weaken, reduce, or diminish the strength or value of a right, effect, or substance.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-26-q10",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'deferential':",
+   "options": [
+    "Obsequious",
+    "Contemptuous",
+    "Reverent",
+    "Submissive"
+   ],
+   "answer": "B",
+   "explanation": "'Deferential' means showing high respect or regard; 'contemptuous' means manifesting disdain or complete disrespect.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Ties in turmoil: on India-Bangladesh ties",
+   "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Justice denied: on ‘encounter’ killings in West Bengal",
+   "url": "https://www.thehindu.com/opinion/editorial/justice-denied-on-encounter-killings-in-west-bengal/article71856677.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Silent killer: On the Odisha asphyxiation deaths",
+   "url": "https://www.thehindu.com/opinion/editorial/silent-killer-on-the-odisha-asphyxiation-deaths/article71853150.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Lebanon on the brink: On the protests by Hezbollah",
+   "url": "https://www.thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "India, Nepal committed to taking ties to new heights: Modi",
+   "url": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "How is Iran exporting oil despite the US naval blockade?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Stampede at Nigeria Christmas charity event kills 19",
+   "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India extends order for Tata Power's Mundra plant to run at full capacity until May 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2pRUUR4Vk84eE84NF96NGJnUEZKamhWVUdSVkJtLWdhV0VBLVVaNFZBN2xJZkVYSkFLVWJhUzhhaXNldm1SR1FEWk51a0I2SHlYMjJNX3Rxbk5YU2JlSmJRdlY5U1BhYUlwN19KTVc4V3Z3ZVR6TW1HSjRqN1RKa0FEd0hzYzJ5WUEybkVmWWo1UGJ5ZXU3UEtzSGVZaWtjTDIxald3MF9ldmJtcXlIV29mRklaT2JpYlNCVGh2MlZmT3FTUXU3Mw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+  }
+ ],
+ "source_titles": []
+}
