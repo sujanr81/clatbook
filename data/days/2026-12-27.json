@@ -1,0 +1,620 @@
+{
+ "version": 1,
+ "date": "2026-12-27",
+ "summary": "Today's international news highlights significant geopolitical friction, environmental hazards, and ongoing civil unrest across multiple continents. In the Middle East, cross-border hostility deepened as an Israeli air strike targeted Beirut, while intercepted Houthi missile debris caused civilian casualties in Riyadh, Saudi Arabia. In South Asia, over 15,000 Awami League supporters mobilised across southwestern Bangladesh near the Indian border, demonstrating heightened instability following Sheikh Hasina's exile. Simultaneously, Pakistan enforced strict censorship by shuttering Al Jazeera's Islamabad bureau over investigative reporting in Balochistan. In South America, climate disruptions associated with the El Nino phenomenon forced Paraguay to organise mass evacuations in Alberdi due to surging river waters threatening local infrastructure.",
+ "motivation": "Stay consistent with your daily revision even when legal concepts seem complex. Dedicate 15 focused minutes today to revising the reasonable restrictions under Article 19(2) of our Constitution.",
+ "stories": [
+  {
+   "id": "2026-12-27-s1",
+   "headline": "Israeli Air Force Targets Beirut Striking Senior Hezbollah Figure",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "The Israeli Air Force conducted targeted aerial strikes within the Lebanese capital of Beirut.",
+    "A senior commander of the Hezbollah militant organisation was killed during the targeted operation.",
+    "The military action marks a serious escalation in cross-border tensions between Israel and Lebanon.",
+    "Urban strikes in Beirut heighten regional security alarms across the wider Middle Eastern corridor.",
+    "International diplomatic bodies continue calling for restraint to avoid full-scale regional confrontation."
+   ],
+   "why_it_matters": "Understanding regional armed conflicts and international humanitarian law principles is vital for international relations sections in CLAT.",
+   "static_link": "United Nations Security Council Resolution 1701 was adopted in 2006 to resolve the Lebanon-Israel conflict and establish a demilitarised zone.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  },
+  {
+   "id": "2026-12-27-s2",
+   "headline": "Intercepted Houthi Missile Debris Causes Casualties in Riyadh",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Saudi air defence units intercepted a ballistic missile fired by Yemen-based Houthi forces targeting Riyadh.",
+    "Falling shrapnel and debris resulted in two fatalities involving an Egyptian national and a Syrian national.",
+    "At least twenty-four other civilians sustained injuries due to the falling fragments across urban areas.",
+    "The cross-border missile attack reflects ongoing hostilities within the protracted Yemeni civil war framework.",
+    "Civilian infrastructure targeting highlights rising regional security risks across the Arabian Peninsula."
+   ],
+   "why_it_matters": "Cross-border security threats in West Asia influence global oil transit and energy security, which frequently feature in CLAT GK.",
+   "static_link": "The Houthis, officially called Ansar Allah, are a Zaydi Shia movement in Yemen engaged in conflict against the Saudi-led coalition since 2015.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  },
+  {
+   "id": "2026-12-27-s3",
+   "headline": "Mass Awami League Protests Erupt Across Southwestern Bangladesh",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Over 15,000 Awami League demonstrators held rallies and blocked critical transit corridors across Bangladesh.",
+    "Protests concentrated along south-central and southwestern arteries ahead of ousted Prime Minister Sheikh Hasina's planned return.",
+    "Bangladesh security forces heightened deployment near the Benapole-Petrapole integrated land border crossing.",
+    "Sheikh Hasina had fled to India following intense student-led mass uprisings in August 2024.",
+    "Cross-border movement and bilateral trade between India and Bangladesh face severe disruption from political unrest."
+   ],
+   "why_it_matters": "Neighbouring political developments directly affect India's border security, foreign trade, and bilateral ties, a core CLAT subject.",
+   "static_link": "Petrapole in West Bengal is the largest land port in South Asia, handling vital bilateral cargo with Bangladesh's Benapole checkpost.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  },
+  {
+   "id": "2026-12-27-s4",
+   "headline": "Paraguay Orders Evacuation of Alberdi Town Amid El Nino Flooding",
+   "category": "Environment",
+   "region": "International",
+   "notes": [
+    "The government of Paraguay launched a voluntary evacuation for all 7,500 residents of the town of Alberdi.",
+    "The riverside municipality in the Neembucu Department faces immediate isolation due to rising Paraguay River levels.",
+    "Heavy downpours linked to the ongoing 2026-2027 El Nino climate phenomenon caused severe water surges.",
+    "Floodwaters threaten to submerge the sole overland highway connecting Alberdi to the rest of the country.",
+    "El Nino events typically bring heightened rainfall and flooding hazards to central and south-eastern South America."
+   ],
+   "why_it_matters": "Climate phenomena like El Nino and extreme weather disruptions feature routinely in contemporary environmental and geography sections.",
+   "static_link": "El Nino is the warm phase of the El Nino-Southern Oscillation (ENSO) involving anomalous sea surface warming in the central-eastern equatorial Pacific.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  },
+  {
+   "id": "2026-12-27-s5",
+   "headline": "Pakistan Closes Al Jazeera Bureau in Islamabad Over Reporting Ban",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Pakistani state authorities shut down the Islamabad bureau office of international news agency Al Jazeera.",
+    "The closure followed a government directive proscribing the network's broadcast and journalistic operations.",
+    "The punitive measure stemmed from state anger over network coverage of militant assaults on a Balochistan mining venture.",
+    "Media freedom advocacy groups raised strong concerns regarding shrinking journalistic space and censorship in Pakistan.",
+    "Balochistan remains deeply unstable due to separatist insurgencies targeting domestic and foreign infrastructure assets."
+   ],
+   "why_it_matters": "Press freedom restrictions and state sovereignty disputes provide critical parallels for constitutional questions on freedom of speech.",
+   "static_link": "Freedom of speech and press in India is protected under Article 19(1)(a) of the Constitution, subject to reasonable restrictions under Article 19(2).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Benapole-Petrapole border checkpoint is the busiest integrated land transit post operating between India and Bangladesh.",
+   "type": "Static",
+   "topic": "Geography & Trade",
+   "verify": false
+  },
+  {
+   "fact": "El Nino leads to abnormal warming of Pacific waters, often disrupting normal monsoon patterns across South Asia.",
+   "type": "Static",
+   "topic": "Environment",
+   "verify": false
+  },
+  {
+   "fact": "Al Jazeera is a major state-funded international news network headquartered in Doha, Qatar, established in 1996.",
+   "type": "Static",
+   "topic": "Media & General Knowledge",
+   "verify": false
+  },
+  {
+   "fact": "Article 19(1)(a) of the Indian Constitution guarantees freedom of speech and expression, including freedom of the press.",
+   "type": "Static",
+   "topic": "Indian Polity",
+   "verify": false
+  },
+  {
+   "fact": "Hezbollah is an armed political party and militant group based primarily in southern Lebanon and Beirut's southern suburbs.",
+   "type": "Static",
+   "topic": "International Affairs",
+   "verify": false
+  },
+  {
+   "fact": "The Houthi movement emerged in northern Yemen and exercises de facto administrative control over the capital city of Sanaa.",
+   "type": "Static",
+   "topic": "International Affairs",
+   "verify": false
+  },
+  {
+   "fact": "The Paraguay River is one of the principal rivers of the Rio de la Plata basin in South America.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Balochistan is geographically the largest province of Pakistan, rich in natural mineral and gas reserves.",
+   "type": "Static",
+   "topic": "Geography & Geopolitics",
+   "verify": false
+  },
+  {
+   "fact": "Debris from an intercepted Houthi missile over Riyadh caused civilian deaths and wounded over twenty people in December 2026.",
+   "type": "Dynamic",
+   "topic": "Current Affairs",
+   "verify": false
+  },
+  {
+   "fact": "In December 2026, thousands of Awami League cadres blocked key transit routes across south-central Bangladesh.",
+   "type": "Dynamic",
+   "topic": "Current Affairs",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-27-l1",
+   "question": "Is the government's order shutting down Horizon News and prohibiting its operations legally sustainable under the stated principle?",
+   "options": [
+    "Yes, because the executive has absolute discretion to ban media outlets that negatively impact foreign investment.",
+    "No, because reporting on attacks without incitement does not justify a blanket ban, as economic embarrassment does not equate to a threat to public order or national security.",
+    "Yes, because broadcasting reports on sensitive industrial regions automatically amounts to an unlawful challenge to state sovereignty.",
+    "No, because the government can never restrict freedom of speech under any circumstance whatsoever."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, free speech restrictions must be grounded in preserving public order, sovereignty, or national security. The facts show the ban was triggered by concerns over national image and investment. Factual coverage of civil unrest does not justify a complete ban, making the order unsustainable.",
+   "title": "State Sovereignty and Prior Restraint on Press Freedom",
+   "area": "Constitutional Law",
+   "principle": "The right to free speech and press freedom may only be restricted by the State if the restriction is authorised by a valid law and is strictly necessary to preserve public order, sovereignty, or national security. Mere criticism or factual reporting of civil unrest cannot justify a blanket prohibition on news broadcasting.",
+   "facts": "A private television news channel, Horizon News, broadcast an in-depth investigative report detailing ongoing armed attacks on major industrial mines in Region X. The central government issued an immediate executive order shutting down Horizon News's regional bureau and completely banning its nationwide broadcasting, claiming the report harmed the nation's public image and discouraged foreign investors.",
+   "context": "Relates to Item 4, concerning Pakistan shutting down Al Jazeera's Islamabad bureau over its reporting on attacks on a Balochistan mining venture.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  },
+  {
+   "id": "2026-12-27-l2",
+   "question": "Can Manoj hold the municipal administration liable for damages for the loss of his vehicle?",
+   "options": [
+    "Yes, because the municipal administration is strictly liable to protect every citizen's personal property during flood emergencies.",
+    "No, because the municipal authority discharged its duty of care by providing timely warnings and evacuation mechanisms, and the property loss was caused by a natural event.",
+    "Yes, because the municipal authority failed to build permanent flood barriers around the village road before the rains began.",
+    "No, because government entities enjoy sovereign immunity against all civil claims regardless of whether reasonable care was exercised."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, the authority satisfies its duty of care by providing timely warnings and accessible means for voluntary evacuation, and cannot be held liable for property loss caused purely by acts of God. The municipality provided warnings and free transit, fulfilling its duty, so Manoj cannot recover damages for his lost vehicle.",
+   "title": "State Duty of Care and Disaster Evacuations",
+   "area": "Administrative & Tort Law",
+   "principle": "A municipal authority has a legal duty to exercise reasonable care to safeguard human life when faced with an imminent natural disaster. Where a danger is foreseeable, the authority satisfies its duty by issuing timely warnings and providing accessible means for voluntary evacuation; it is not liable for property losses resulting solely from natural acts of God.",
+   "facts": "Due to unprecedented seasonal rains, the water levels of Lake Varna rose dangerously, threatening to submerge the single access roadway to Riverside Village within 48 hours. The municipal administration immediately alerted all village residents, established temporary relief shelters, and arranged free emergency transport. Resident Manoj refused to evacuate, and his vehicle parked near the rising waterline was swept away by the flood.",
+   "context": "Relates to Item 3, regarding the Paraguayan government's emergency voluntary evacuation of Alberdi residents as river waters threaten road connections.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Muffling the Messenger: The Perils of National Security Censorship",
+  "passage": [
+   "The recent closure of Al Jazeera’s bureau in Islamabad by Pakistani security authorities underscores an alarming, recurrent reflex among fragile democracies: muzzling the fourth estate under the nebulous pretext of national security. When journalistic scrutiny regarding insurgent strikes on extraction projects in Balochistan is treated as an intolerable threat rather than a critical reflection of ground realities, the state unwittingly confesses its own administrative precarity. Silencing foreign correspondents and domestic newsrooms rarely extinguishes the underlying socio-political crises; instead, it merely deepens the information vacuum, allowing unverified propaganda and unrest to fester in the shadows.",
+   "Proponents of state intervention invariably argue that in volatile peripheries torn by separatism, unrestrained reportage can compromise tactical operations and inadvertently offer publicity to outlawed militant groups. Under standard tenets of sovereign preservation, a government has an intrinsic prerogative to insulate its borders, critical mineral infrastructure, and citizenry from coordinated disinformation campaigns. When asymmetric warfare threatens foreign direct investment and vital economic lifelines, authorities often view independent reporting not as neutral observation, but as an adversarial force that inflames local passions and undermines public order.",
+   "Yet, this security-centric rationale rests on a tenuous foundation that fundamentally conflates uncomfortable factual disclosure with sedition. The core function of journalism is to hold authority accountable, expose systemic inequities, and illuminate regions obscured by official opacity. When coverage of insurgent attacks is criminalised, local communities are denied a peaceful conduit for their grievances, while the broader public is fed sanitized narratives that obfuscate the genuine scale of structural discontent. Far from stabilizing an afflicted region, such coercive blackout measures systematically erode public confidence in domestic institutions.",
+   "Ultimately, a state that perceives investigative reporting as an existential peril is one that has conceded the intellectual high ground to its detractors. If democratic legitimacy is to be preserved, governments must recalibrate their posture from knee-jerk proscription to institutional transparency. True resilience does not stem from shuttered newsrooms and expelled reporters, but from possessing the political maturity to confront uncomfortable truths exposed by an uncensored press."
+  ],
+  "central_argument": "Invoking national security to censor journalism regarding regional conflict erodes democratic legitimacy, deepens civil discontent, and conceals structural administrative failures.",
+  "arguments_for": [
+   "Independent journalism serves as an indispensable check on authority by illuminating grievances in volatile peripheries.",
+   "Muzzling media houses creates an information vacuum that breeds rumor, panic, and radicalization.",
+   "Sovereign resilience requires political maturity and transparency rather than coercive blackouts."
+  ],
+  "counterpoints": [
+   "Unfettered media coverage during ongoing insurgencies can compromise tactical security operations and personnel.",
+   "Publicizing violent attacks by insurgent groups grants them unwarranted propaganda and legitimacy.",
+   "Governments have a sovereign responsibility to protect critical economic infrastructure and public order from incendiary reportage."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Fourth estate - The press and news media viewed as an influential institutional force.",
+   "Nebulous - Vague, ill-defined, or lacking clear boundaries.",
+   "Asymmetric warfare - Conflict between belligerents whose relative military power differs significantly.",
+   "Obfuscate - To deliberately make something obscure, unclear, or unintelligible."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-27-r1",
+    "question": "Which of the following best encapsulates the central thesis of the passage?",
+    "options": [
+     "Militant attacks on critical economic projects justify the immediate suspension of civil liberties.",
+     "Censoring media under national security pretexts damages democratic accountability and exacerbates unrest.",
+     "Foreign media organizations should refrain from covering sensitive extraction disputes in developing states.",
+     "Sovereign governments must prioritize economic lifelines over constitutional freedoms during insurgencies."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that muzzling the press over sensitive conflicts conceals structural failures and weakens democratic legitimacy rather than resolving unrest."
+   },
+   {
+    "id": "2026-12-27-r2",
+    "question": "Based on the passage, what consequence does the author argue arises from shutting down critical journalism?",
+    "options": [
+     "It permanently deters militant outfits from orchestrating future assaults on infrastructure.",
+     "It enhances foreign direct investment by projecting an image of stability and command.",
+     "It denies marginalized groups a peaceful grievance channel and creates an unverified information vacuum.",
+     "It enables security personnel to negotiate political settlements without international interference."
+    ],
+    "answer": "C",
+    "explanation": "Paragraphs 1 and 3 state that silencing journalism leaves communities without a conduit for grievances and creates an information vacuum where propaganda festers."
+   },
+   {
+    "id": "2026-12-27-r3",
+    "question": "The author's attitude towards the state's use of national security grounds to ban news media can be best described as:",
+    "options": [
+     "Laudatory and uncritical",
+     "Ambivalent and detached",
+     "Disapproving and analytical",
+     "Deferential and submissive"
+    ],
+    "answer": "C",
+    "explanation": "The author consistently critiques state censorship as a reflex of administrative precarity while systematically analyzing and dismantling the state's security justifications."
+   },
+   {
+    "id": "2026-12-27-r4",
+    "question": "In the context of the third paragraph, what does the word 'obfuscate' most nearly mean?",
+    "options": [
+     "To clarify and elucidate",
+     "To obscure and confuse",
+     "To validate and prove",
+     "To endorse and champion"
+    ],
+    "answer": "B",
+    "explanation": "'Obfuscate' means to make unclear, dim, or bewildering. In context, sanitized narratives obfuscate (hide or obscure) the true scale of discontent."
+   },
+   {
+    "id": "2026-12-27-r5",
+    "question": "Which of the following is an unstated assumption underlying the author's final paragraph?",
+    "options": [
+     "Totalitarian governments are more economically efficient than fragile democratic regimes.",
+     "A legitimate democratic system relies on an informed populace capable of evaluating state actions.",
+     "Security forces are invariably corrupt and incompetent when managing regional conflicts.",
+     "Economic investments in mining are inherently detrimental to local sovereign interests."
+    ],
+    "answer": "B",
+    "explanation": "The author assumes democratic legitimacy requires institutional transparency and public awareness, which in turn depends on an informed citizenry aided by an uncensored press."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Muzzle",
+   "meaning": "To prevent someone or a group from expressing their opinions freely.",
+   "pos": "Verb",
+   "sentence": "Authorities attempted to muzzle independent reporting following militant attacks in Balochistan.",
+   "synonyms": "censor, suppress, stifle, gag",
+   "antonyms": "amplify, voice, liberate, promote"
+  },
+  {
+   "word": "Nebulous",
+   "meaning": "Vague, ill-defined, or indistinct in concept or form.",
+   "pos": "Adjective",
+   "sentence": "The government relied on nebulous definitions of public order to justify the broadcaster's ban.",
+   "synonyms": "vague, murky, ambiguous, imprecise",
+   "antonyms": "precise, distinct, clear, definite"
+  },
+  {
+   "word": "Precarity",
+   "meaning": "A state of persistent insecurity, instability, or vulnerability.",
+   "pos": "Noun",
+   "sentence": "The state's aggressive retaliation against reporters revealed its internal administrative precarity.",
+   "synonyms": "instability, insecurity, fragility, uncertainty",
+   "antonyms": "solidity, stability, security, certainty"
+  },
+  {
+   "word": "Prerogative",
+   "meaning": "A right or privilege exclusive to a particular individual or class.",
+   "pos": "Noun",
+   "sentence": "National leaders often claim sovereign prerogative when restricting cross-border media operations.",
+   "synonyms": "privilege, right, entitlement, perquisite",
+   "antonyms": "obligation, duty, prohibition, liability"
+  },
+  {
+   "word": "Conflate",
+   "meaning": "To combine or blend two or more distinct ideas or concepts into one.",
+   "pos": "Verb",
+   "sentence": "Officials frequently conflate legitimate public interest journalism with active sedition.",
+   "synonyms": "fuse, merge, confound, blend",
+   "antonyms": "differentiate, distinguish, separate, isolate"
+  },
+  {
+   "word": "Obfuscate",
+   "meaning": "To render obscure, unclear, or unintelligible.",
+   "pos": "Verb",
+   "sentence": "Official press briefings tended to obfuscate the real economic damage inflicted by insurgent forces.",
+   "synonyms": "blur, cloud, confuse, muddle",
+   "antonyms": "clarify, illuminate, explain, simplify"
+  },
+  {
+   "word": "Proscription",
+   "meaning": "The action of forbidding or banning something by official order.",
+   "pos": "Noun",
+   "sentence": "The abrupt proscription of foreign journalists drew widespread international criticism.",
+   "synonyms": "ban, prohibition, interdict, embargo",
+   "antonyms": "permission, sanction, allowance, authorization"
+  },
+  {
+   "word": "Asymmetric",
+   "meaning": "Having parts that fail to correspond to one another; unequal in power or capability.",
+   "pos": "Adjective",
+   "sentence": "Security forces faced asymmetric warfare tactics from decentralized militant networks.",
+   "synonyms": "unequal, disproportionate, unbalanced, skewed",
+   "antonyms": "symmetric, balanced, equivalent, even"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-27-q1",
+   "question": "Which international news broadcaster had its bureau shut down in Islamabad following a dispute over coverage of militant strikes in Balochistan?",
+   "options": [
+    "BBC News",
+    "Al Jazeera",
+    "CNN International",
+    "Deutsche Welle"
+   ],
+   "answer": "B",
+   "explanation": "Pakistani security personnel closed Al Jazeera's Islamabad bureau following an official government ban stemming from reporting on Balochistan mining projects.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-27-q2",
+   "question": "Where did falling debris from an intercepted Houthi missile cause casualties and widespread injuries in December 2026?",
+   "options": [
+    "Riyadh, Saudi Arabia",
+    "Abu Dhabi, United Arab Emirates",
+    "Manama, Bahrain",
+    "Doha, Qatar"
+   ],
+   "answer": "A",
+   "explanation": "Debris from an intercepted Houthi missile landed in Riyadh, Saudi Arabia, tragically killing two women and injuring 24 others.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-27-q3",
+   "question": "Supporters of which political party organized massive highway blockades in Bangladesh ahead of Sheikh Hasina's planned return?",
+   "options": [
+    "Bangladesh Nationalist Party",
+    "Jatiya Party",
+    "Jamaat-e-Islami",
+    "Awami League"
+   ],
+   "answer": "D",
+   "explanation": "Around 15,000 Awami League supporters staged rallies across southwestern and south-central Bangladesh ahead of ousted leader Sheikh Hasina's return.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-27-q4",
+   "question": "Authorities in Paraguay ordered the evacuation of which border town due to rising Paraguay River floodwaters linked to the El Niño phenomenon?",
+   "options": [
+    "Encarnación",
+    "Ciudad del Este",
+    "Alberdi",
+    "Concepción"
+   ],
+   "answer": "C",
+   "explanation": "Paraguay evacuated 7,500 residents of Alberdi in the Ñeembucú Department as severe El Niño rainfall threatened to submerge its sole road connection.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-27-q5",
+   "question": "The Benapole–Petrapole land port represents the most crucial commercial and passenger crossing point along the border of India and which nation?",
+   "options": [
+    "Nepal",
+    "Myanmar",
+    "Bangladesh",
+    "Bhutan"
+   ],
+   "answer": "C",
+   "explanation": "Petrapole (West Bengal, India) and Benapole (Bangladesh) constitute the primary and busiest integrated checkpost between India and Bangladesh.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-27-q6",
+   "question": "The climatic phenomenon 'El Niño', which causes anomalous warming of equatorial sea surface waters, originates primarily in which body of water?",
+   "options": [
+    "Indian Ocean",
+    "Pacific Ocean",
+    "Atlantic Ocean",
+    "Arctic Ocean"
+   ],
+   "answer": "B",
+   "explanation": "El Niño is characterized by the periodic warming of central and eastern tropical Pacific waters, dramatically disrupting worldwide weather systems.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-27-q7",
+   "question": "Principle: Reasonable restrictions on speech must be narrowly tailored and maintain a direct nexus to sovereign security. Facts: A state bans an outlet for reporting factual mine casualties. The ban is:",
+   "options": [
+    "Valid, because sovereign discretion over national security matters is absolute and immune from judicial review.",
+    "Invalid, as factual reportage cannot be suppressed unless directly shown to incite proximate violent disorder.",
+    "Valid, because commercial mining interests automatically qualify as sovereign defense assets.",
+    "Invalid, because the state has no legal authority to govern international broadcasting networks within its borders."
+   ],
+   "answer": "B",
+   "explanation": "Constitutional jurisprudence requires a direct and proximate nexus between speech and public disorder; suppressing inconvenient facts fails proportionality scrutiny.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-27-q8",
+   "question": "Principle: Sovereign states may deport or bar non-citizens, but natural justice dictates reasons must be furnished if legitimate expectations are violated. The Pakistani closure of Al Jazeera lacks written reasons:",
+   "options": [
+    "Valid, as foreign legal entities have no procedural natural justice guarantees in administrative actions.",
+    "Invalid, because all foreign journalists enjoy absolute diplomatic immunity under customary international law.",
+    "Invalid, if unilateral arbitrary closure without procedural hearing violates fair administrative procedure.",
+    "Valid, because foreign news corporations are constitutionally deemed sovereign enemy combatants."
+   ],
+   "answer": "C",
+   "explanation": "Under administrative law doctrines, administrative actions depriving established entities of licenses without procedural fairness or reasons violate natural justice.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-27-q9",
+   "question": "Choose the word most nearly opposite in meaning to 'OBFUSCATE' as used in discussions of state transparency:",
+   "options": [
+    "Elucidate",
+    "Confound",
+    "Complicate",
+    "Supplant"
+   ],
+   "answer": "A",
+   "explanation": "'Obfuscate' means to make obscure or difficult to understand; its direct antonym is 'elucidate', which means to make clear or explain.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-27-q10",
+   "question": "Select the option that best reflects the synonym of 'PRECARITY' in the sentence: 'The state's response revealed its underlying precarity.'",
+   "options": [
+    "Dominance",
+    "Fragility",
+    "Equanimity",
+    "Prosperity"
+   ],
+   "answer": "B",
+   "explanation": "'Precarity' refers to a state of vulnerability, uncertainty, or instability, making 'fragility' the closest synonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Justice denied: on ‘encounter’ killings in West Bengal",
+   "url": "https://www.thehindu.com/opinion/editorial/justice-denied-on-encounter-killings-in-west-bengal/article71856677.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Ties in turmoil: on India-Bangladesh ties",
+   "url": "https://www.thehindu.com/opinion/editorial/ties-in-turmoil-on-india-bangladesh-ties/article71856690.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Man, daughter drown in Wayanad river",
+   "url": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Rare newspaper archives to go online by Ugadi",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
+   "url": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
+   "url": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "TVK’s new office-bearers list features deceased leader and an office-bearer from rival party",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thambi Durai proposes a dam at Hogenakkal instead of Mekedatu",
+   "url": "https://www.thehindu.com/news/national/tamil-nadu/thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedatu/article71859308.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSFUwM2ZMdXNmdGxPNV9JTk5EQ0VwV1dOeGlZRU1UMnMxNEFOSHI0MWNNRU9ZdFcxSk9TTzBDME1RanJiZjZmZ1V5a3ZDXy1QOXZBMVpQSEMtaElqRjZtZ1N4SU9WNDBHMGM1SllRT2UtbEwtbzJPQUtmMUpCak04ZGYzTlVET0hnZmVzVWdPNWU0Y0MtMXlndmtSRzZ2V1pxZ2prdlNBRU5JYTExdkpTblZ2cmlFZU56cGZlUzFSX0FwSmxvc09pdQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Israeli Air Force carries out a strike in Beirut. A prominent Hezbollah figure is killed.",
+  "Debris from an intercepted Houthi missile killed two women, an Egyptian and a Syrian, and injures 24 other people in Riyadh, Saudi Arabia.",
+  "Around 15,000 Awami League supporters stage rallies and block major highways across southwestern and south-central Bangladesh ahead of ousted Prime Minister Sheikh Hasina's planned return from exile in India, as security forces deploy near the Benapole–Petrapole border crossing.",
+  "The Paraguayan government announces the voluntary evacuation of all 7,500 residents of Alberdi, Ñeembucú Department, as rising Paraguay River levels, caused by rainfall associated with El Niño, threaten to flood the town's only road connection.",
+  "Pakistani security personnel closes an Al Jazeera office in Islamabad following the government's order two days prior to ban its operations in the country amid a dispute over its coverage of an attack by militants on a mining project in Balochistan."
+ ]
+}
