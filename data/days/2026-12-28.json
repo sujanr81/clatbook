@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "date": "2026-12-28",
+ "summary": "Today's international affairs highlight high-stakes political developments across Asia, Europe, and the Caribbean. In South Asia, Bangladesh's chief prosecutor declared that former Prime Minister Sheikh Hasina will face immediate arrest if she returns from her Indian exile, following her 2025 conviction in absentia. In Malaysia, constitutional diplomacy took centre stage as the King instructed Barisan Nasional ministers to remain in Prime Minister Anwar Ibrahim's cabinet despite their earlier withdrawal of support. Meanwhile, Serbia conducted its presidential election featuring a notable youth-led contender against established party figures. Finally, Haiti's electoral council advanced transition plans for 2027, clearing nineteen candidates while disqualifying multiple former heads of state.",
+ "motivation": "Mastering legal and international concepts requires steady daily reflection rather than last-minute cramming. Review extradition principles and constitutional powers today, and test your understanding with two quick reasoning problems before bed.",
+ "stories": [
+  {
+   "id": "2026-12-28-s1",
+   "headline": "Bangladesh prosecutor warns exiled former PM Sheikh Hasina faces arrest upon return",
+   "category": "International",
+   "region": "India",
+   "notes": [
+    "Chief prosecutor Aminul Islam announced that law enforcement will arrest Sheikh Hasina if she returns to Bangladesh.",
+    "Sheikh Hasina has been residing in exile in India following political upheaval and her ouster.",
+    "A Bangladeshi tribunal handed her a death penalty in absentia in 2025 on charges of crimes against humanity.",
+    "The declaration underscores ongoing diplomatic tensions between Dhaka and New Delhi regarding her presence in India.",
+    "Extradition requests and bilateral relations remain complicated under the India-Bangladesh Extradition Treaty framework."
+   ],
+   "why_it_matters": "Essential for international relations questions concerning India's neighbourhood policy, extradition treaties, and cross-border asylum issues.",
+   "static_link": "Under public international law and India's Extradition Act, 1962, political offences are generally excluded from mandatory extradition obligations.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  },
+  {
+   "id": "2026-12-28-s2",
+   "headline": "Serbia conducts presidential election featuring three key contenders",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Voters across Serbia cast their ballots to elect their next constitutional head of state.",
+    "The presidential ballot features three candidates contesting the top executive post.",
+    "Student List candidate Radomir Saicic is challenging two established political figures.",
+    "The other contenders include Socialist Party leader Ivica Dacic and Strength of Serbia leader Bogoljub Karic.",
+    "The election is seen as a key barometer for domestic democratic participation and foreign policy alignment in the Balkans."
+   ],
+   "why_it_matters": "Relevant for comparative constitutional law, electoral systems, and current geopolitical developments in Eastern Europe.",
+   "static_link": "Serbia is a parliamentary republic with a directly elected president; Belgrade is its capital, and the Danube is a major geographical feature.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  },
+  {
+   "id": "2026-12-28-s3",
+   "headline": "Haitian electoral body approves nineteen candidates for 2027 presidential poll",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Haiti's provisional electoral authority cleared 19 out of 33 applicants for the scheduled 2027 presidential race.",
+    "Prominent political figures were disqualified from the preliminary candidate list.",
+    "Excluded applicants include former presidents Michel Martelly and Jocelerme Privert.",
+    "Former first lady Martine Moise was also barred by the electoral commission.",
+    "Former acting prime minister Claude Joseph was among those denied clearance to contest."
+   ],
+   "why_it_matters": "Important for tracking democratic transitions, institutional stability, and rule of law in conflict-affected Caribbean nations.",
+   "static_link": "Haiti, located on the island of Hispaniola, became the world's first independent Black-led republic in 1804 following a successful anti-slavery revolt.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  },
+  {
+   "id": "2026-12-28-s4",
+   "headline": "Malaysian coalition ministers retain cabinet posts following royal intervention",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Barisan Nasional ministers and deputy ministers will stay in Prime Minister Anwar Ibrahim's federal cabinet.",
+    "The decision was announced by Barisan Nasional chairperson Ahmad Zahid Hamidi.",
+    "The move follows an explicit directive issued by Malaysia's monarch, King Ibrahim Iskandar.",
+    "Barisan Nasional had previously announced a formal withdrawal of political support on December 21.",
+    "The royal directive aims to maintain executive continuity and prevent parliamentary instability."
+   ],
+   "why_it_matters": "Useful for comparative constitutional law modules regarding constitutional monarchies, Westminster systems, and hung parliaments.",
+   "static_link": "Malaysia operates a unique rotating constitutional monarchy where nine hereditary rulers elect the Yang di-Pertuan Agong for a five-year term.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "India and Bangladesh signed a revised bilateral Extradition Treaty in 2016 facilitating extradition of fugitives.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Former Bangladeshi Prime Minister Sheikh Hasina was sentenced to death in absentia by a domestic tribunal in 2025.",
+   "type": "Dynamic",
+   "topic": "International Affairs",
+   "verify": false
+  },
+  {
+   "fact": "The capital city of Serbia is Belgrade, located at the confluence of the Sava and Danube rivers.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Radomir Saicic contested the 2026 Serbian presidential election representing the Student List.",
+   "type": "Dynamic",
+   "topic": "World Politics",
+   "verify": false
+  },
+  {
+   "fact": "Haiti shares the island of Hispaniola in the Greater Antilles archipelago with the Dominican Republic.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Haiti's electoral commission cleared 19 out of 33 presidential aspirants for the 2027 national elections.",
+   "type": "Dynamic",
+   "topic": "International Affairs",
+   "verify": false
+  },
+  {
+   "fact": "Under the Westminster system, a prime minister must command the confidence of the lower house of parliament.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "Sultan Ibrahim Iskandar serves as the Yang di-Pertuan Agong, the constitutional monarch of Malaysia.",
+   "type": "Dynamic",
+   "topic": "World Governance",
+   "verify": false
+  },
+  {
+   "fact": "The doctrine of trial in absentia allows criminal proceedings to occur without the physical presence of the accused.",
+   "type": "Static",
+   "topic": "Criminal Jurisprudence",
+   "verify": false
+  },
+  {
+   "fact": "Barisan Nasional is one of the oldest political coalitions in Malaysia, led by Ahmad Zahid Hamidi.",
+   "type": "Dynamic",
+   "topic": "World Politics",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-28-l1",
+   "question": "Can State Y legally refuse the request to extradite Citizen Z under the stated principle?",
+   "options": [
+    "No, because any offence resulting in loss of civilian life automatically falls outside the scope of international protection.",
+    "Yes, because State Y has substantial grounds to believe that the prosecution of Citizen Z is motivated by political animus.",
+    "No, because bilateral obligations between nations override considerations of personal motivation in criminal trials.",
+    "Yes, but only if Citizen Z agrees to surrender all assets located in State X to State Y's treasury."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle directly, a requested state is not bound to extradite if it has substantial grounds to believe that the prosecution is motivated by political animus. Because State Y established that the proceedings were pursued exclusively to eliminate a political rival, refusal to extradite is legally valid.",
+   "title": "Extradition and the Political Offence Exception",
+   "area": "Public International Law",
+   "principle": "A requested state is not bound to extradite an accused person to a requesting state if the offence for which extradition is sought is of a purely political character, or if the requested state has substantial grounds to believe that the prosecution is motivated by political animus.",
+   "facts": "State X requests the extradition of Citizen Z from State Y. Citizen Z, a deposed head of government, was tried in absentia and convicted by State X's military tribunal for leading a political demonstration that ended in civilian clashes. State Y examines the trial records and finds clear evidence that the prosecution was pursued solely to eliminate Citizen Z as an opposition rival.",
+   "context": "Reflects the international legal issues surrounding Bangladesh's prosecution of Sheikh Hasina and her ongoing presence in India.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  },
+  {
+   "id": "2026-12-28-l2",
+   "question": "Is King K's directive legally permissible under the stated constitutional principle?",
+   "options": [
+    "No, because the head of state must dismiss the prime minister instantly the moment any coalition party declares withdrawal of support.",
+    "No, because ministers can only be directed by the prime minister and never by any constitutional head of state.",
+    "Yes, because the head of state holds reserve powers to counsel and direct ministers to ensure administrative continuity amid pending parliamentary testing.",
+    "Yes, because monarchies are absolute and the King's oral decrees supersede all statutory and parliamentary mechanisms."
+   ],
+   "answer": "C",
+   "explanation": "The principle explicitly provides that in situations of acute instability before a formal parliamentary vote of confidence, the constitutional head of state may exercise limited reserve powers to counsel or direct coalition partners to maintain interim governance. King K's directive falls squarely within these permissible reserve powers.",
+   "title": "Constitutional Discretion of the Head of State",
+   "area": "Constitutional Law",
+   "principle": "In a parliamentary democracy, executive authority is ordinarily exercised on the aid and advice of the Council of Ministers. However, where a government loses parliamentary support or faces acute instability, the constitutional head of state may exercise limited reserve powers to counsel, encourage, or direct coalition partners to maintain interim administration until a formal legislative vote of confidence takes place.",
+   "facts": "In Country M, Party Alpha withdraws support from Prime Minister B's coalition, threatening to bring down the administration. Before Parliament convenes to test Prime Minister B's legislative majority, King K directs the ministers from Party Alpha to remain in their posts to avert sudden administrative breakdown. Party Alpha's leadership complies with the royal advice.",
+   "context": "Relates to the Malaysian King directing Barisan Nasional ministers to remain in Prime Minister Anwar Ibrahim's cabinet.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Justice in Absentia: The Perils of Retributive Politics in South Asia",
+  "passage": [
+   "The announcement by Bangladesh's chief prosecutor that former Prime Minister Sheikh Hasina will face immediate arrest if she returns from exile highlights the unresolved friction between accountability and political retribution. Having been sentenced to death in absentia for alleged crimes against humanity, Hasina's predicament places neighboring India in an acutely delicate diplomatic corner. While international law recognizes a state's sovereign prerogative to hold perpetrators of grave human rights violations to account, the legitimacy of such judicial proceedings relies entirely on adherence to substantive due process. When transitional authorities resort to summary expedited trials conducted without the physical presence of the accused, the moral imperative of justice risks degenerating into political vengeance.",
+   "Proponents of the special tribunal assert that exceptional atrocities necessitate unyielding measures, especially when former despots seek sanctuary abroad. For months, victims of state-sponsored violence during the mass uprisings of 2024 demanded accountability. To grant immunity or stall proceedings indefinitely due to a fugitive's flight would deliver an unbearable blow to the victims' families and erode the foundational rule of law. From Dhaka's perspective, demanding Hasina's repatriation is not merely a legal recourse under bilateral extradition treaties, but a necessary cleansing of an autocratic legacy. A nascent administration cannot build democratic credibility while allowing former rulers to evade scrutiny.",
+   "Yet, trials conducted in absentia are inherently fraught with systemic infirmities. Decades of jurisprudence from international human rights bodies have reiterated that the right to a fair trial under the International Covenant on Civil and Political Rights (ICCPR) presupposes an accused person's right to mount an effective defense, examine prosecution witnesses, and present exculpatory evidence. Handing down capital punishment without satisfying these foundational tenets strips the process of its universal legitimacy. Instead of fostering national reconciliation, capital verdicts reached in empty courtrooms inevitably alienate political factions and heighten domestic volatility, casting long shadows over the institutional integrity of the judiciary.",
+   "For New Delhi, the dilemma is both legal and geopolitical. India shares a comprehensive extradition treaty with Bangladesh, but treaties universally incorporate exceptions for offenses of a political character and situations where the accused faces irreparable due process violations or death sentences. Handing over Hasina would severely compromise India's reputation as a stable regional sanctuary and rupture strategic ties with historic allies. Conversely, harboring a convicted fugitive strains bilateral ties with Dhaka's new leadership. True justice must bridge societal cleavages rather than deepen them; absentia convictions offer only transient satisfaction while deferring genuine national healing."
+  ],
+  "central_argument": "Trials conducted in absentia and capital sentences awarded without rigorous due process undermine transitional justice and complicate regional diplomacy.",
+  "arguments_for": [
+   "Accountability is essential for national healing after mass state-sponsored atrocities.",
+   "Allowing exiled autocrats to evade trial undermines the rule of law and public trust.",
+   "Bilateral extradition treaties exist precisely to prevent fugitives from escaping domestic justice."
+  ],
+  "counterpoints": [
+   "Trials in absentia deny the accused the fundamental human right to a fair defense.",
+   "Awarding capital punishment without substantive due process turns justice into political vengeance.",
+   "Extradition exceptions validly protect individuals from politically motivated prosecutions and execution."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "In absentia - In the absence of the person concerned or without their presence.",
+   "Transitional justice - Judicial and non-judicial measures implemented to redress human rights abuses.",
+   "Substantive due process - Principle ensuring laws and procedures protect fundamental constitutional rights.",
+   "Exculpatory evidence - Evidence favorable to the defendant that tends to establish their innocence."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-28-r1",
+    "question": "Which of the following best captures the central thesis of the author's argument?",
+    "options": [
+     "India should immediately extradite Sheikh Hasina to uphold its bilateral treaty obligations.",
+     "Capital convictions rendered in absentia compromise the legitimacy of transitional justice.",
+     "Transitional regimes lack the legitimate sovereign authority to prosecute former prime ministers.",
+     "International human rights covenants fully prohibit the domestic prosecution of exiled autocrats."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that delivering capital verdicts in absentia undermines due process, turning transitional justice into a partisan exercise and creating diplomatic dilemmas."
+   },
+   {
+    "id": "2026-12-28-r2",
+    "question": "According to the passage, why is India hesitant to execute the extradition request from Bangladesh?",
+    "options": [
+     "India does not have any formal bilateral extradition treaty signed with Bangladesh.",
+     "Extradition frameworks typically exclude political offenses and procedures lacking due process.",
+     "Sheikh Hasina was officially granted full diplomatic immunity by the United Nations.",
+     "Dhaka has completely severed all formal diplomatic relations with New Delhi."
+    ],
+    "answer": "B",
+    "explanation": "The fourth paragraph explains that treaties universally incorporate exceptions for political offenses and situations involving severe due process violations or death penalties."
+   },
+   {
+    "id": "2026-12-28-r3",
+    "question": "What primary flaw of trials conducted 'in absentia' is highlighted in the third paragraph?",
+    "options": [
+     "They cannot enforce monetary penalties on the convicted individuals.",
+     "They fail to allow the accused to mount a defense and examine prosecution witnesses.",
+     "They are strictly banned under every existing domestic criminal procedure code.",
+     "They require the mandatory involvement of international military peacekeepers."
+    ],
+    "answer": "B",
+    "explanation": "The third paragraph notes that fair trial rights under the ICCPR require the accused to be present to mount an effective defense, examine witnesses, and present exculpatory evidence."
+   },
+   {
+    "id": "2026-12-28-r4",
+    "question": "What is the meaning of the word 'exculpatory' as used in the passage?",
+    "options": [
+     "Pertaining to severe financial liabilities and civil damages.",
+     "Serving to clear someone from guilt, fault, or criminal liability.",
+     "Fabricated by state prosecutors to secure a swift conviction.",
+     "Derived exclusively from hearsay testimony of anonymous witnesses."
+    ],
+    "answer": "B",
+    "explanation": "In legal terminology, 'exculpatory evidence' refers to evidence that proves or tends to prove the innocence of an accused person."
+   },
+   {
+    "id": "2026-12-28-r5",
+    "question": "What underlying assumption does the author make regarding sustainable national reconciliation?",
+    "options": [
+     "Reconciliation depends upon the absolute pardoning of all past dictatorial leaders.",
+     "Legitimate judicial processes require adherence to procedural fairness over speedy retribution.",
+     "Bilateral extradition treaties must always override domestic human rights standards.",
+     "International tribunals are the only courts authorized to award capital punishment."
+    ],
+    "answer": "B",
+    "explanation": "The author assumes that true justice and healing cannot be attained through summary, retributive convictions, but require meticulous adherence to due process and fairness."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Predicament",
+   "meaning": "A difficult, unpleasant, or embarrassing situation from which it is hard to extricate oneself.",
+   "pos": "noun",
+   "sentence": "Sheikh Hasina's exile in India has created an intricate diplomatic predicament for New Delhi.",
+   "synonyms": "quandary, dilemma, plight, jam",
+   "antonyms": "solution, resolution, advantage, blessing"
+  },
+  {
+   "word": "Retribution",
+   "meaning": "Punishment inflicted on someone as vengeance for a wrong or criminal act.",
+   "pos": "noun",
+   "sentence": "Critics argue that swift capital trials often resemble state retribution rather than justice.",
+   "synonyms": "vengeance, payback, retaliation, reckoning",
+   "antonyms": "forgiveness, pardon, clemency, grace"
+  },
+  {
+   "word": "Prerogative",
+   "meaning": "A right or privilege exclusive to a particular individual or institution.",
+   "pos": "noun",
+   "sentence": "Holding human rights abusers accountable is an established sovereign prerogative of nations.",
+   "synonyms": "entitlement, privilege, right, authority",
+   "antonyms": "obligation, prohibition, duty, restriction"
+  },
+  {
+   "word": "Degenerate",
+   "meaning": "To decline or deteriorate physically, mentally, or morally into an inferior state.",
+   "pos": "verb",
+   "sentence": "Without procedural safeguards, judicial oversight can degenerate into political theater.",
+   "synonyms": "deteriorate, decay, regress, lapse",
+   "antonyms": "improve, ameliorate, develop, advance"
+  },
+  {
+   "word": "Nascent",
+   "meaning": "Just coming into existence and beginning to display signs of future potential.",
+   "pos": "adjective",
+   "sentence": "The nascent transitional government seeks to legitimize its rule through accountability.",
+   "synonyms": "emerging, incipient, budding, developing",
+   "antonyms": "dying, mature, seasoned, defunct"
+  },
+  {
+   "word": "Infirmity",
+   "meaning": "A weakness, flaw, or failing in a system, argument, or physical condition.",
+   "pos": "noun",
+   "sentence": "The lack of cross-examination represents a severe institutional infirmity in absentia trials.",
+   "synonyms": "frailty, defect, deficiency, shortcoming",
+   "antonyms": "strength, robustness, soundness, perfection"
+  },
+  {
+   "word": "Alienate",
+   "meaning": "To make someone feel isolated, estranged, or hostile toward a group or cause.",
+   "pos": "verb",
+   "sentence": "Biased legal verdicts inevitably alienate significant segments of the domestic population.",
+   "synonyms": "estrange, distance, detach, isolate",
+   "antonyms": "unite, reconcile, integrate, harmonize"
+  },
+  {
+   "word": "Cleavage",
+   "meaning": "A sharp division or split between people, factions, or opinions.",
+   "pos": "noun",
+   "sentence": "The polarizing trial widened existing ideological cleavages within the troubled republic.",
+   "synonyms": "rift, fracture, schism, discord",
+   "antonyms": "union, harmony, accord, cohesion"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-28-q1",
+   "question": "Which former South Asian head of government was sentenced to death in absentia for crimes against humanity?",
+   "options": [
+    "Sheikh Hasina",
+    "Khaleda Zia",
+    "Nawaz Sharif",
+    "Mahinda Rajapaksa"
+   ],
+   "answer": "A",
+   "explanation": "Bangladeshi prosecutors confirmed that former Prime Minister Sheikh Hasina was sentenced to death in absentia for crimes against humanity.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-28-q2",
+   "question": "In December 2026, which country held its presidential election featuring candidates Radomir Saicic and Ivica Dacic?",
+   "options": [
+    "Croatia",
+    "Serbia",
+    "Slovenia",
+    "North Macedonia"
+   ],
+   "answer": "B",
+   "explanation": "Serbians went to the polls in the 2026 presidential election featuring Radomir Saicic, Ivica Dacic, and Bogoljub Karic.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-28-q3",
+   "question": "The Barisan Nasional (BN) coalition agreed to remain in Prime Minister Anwar Ibrahim's cabinet in which nation?",
+   "options": [
+    "Singapore",
+    "Indonesia",
+    "Malaysia",
+    "Thailand"
+   ],
+   "answer": "C",
+   "explanation": "Barisan Nasional chairperson Ahmad Zahid Hamidi announced its ministers will remain in Malaysian Prime Minister Anwar Ibrahim's cabinet.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-28-q4",
+   "question": "Ahead of its 2027 presidential poll, which nation's electoral body excluded Michel Martelly and Martine Moise?",
+   "options": [
+    "Cuba",
+    "Guatemala",
+    "Dominican Republic",
+    "Haiti"
+   ],
+   "answer": "D",
+   "explanation": "Haiti's electoral commission approved 19 applicants while excluding prominent figures including Michel Martelly and Martine Moise.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-28-q5",
+   "question": "Under the Indian Constitution, which Article guarantees protection of life and personal liberty, establishing due process?",
+   "options": [
+    "Article 21",
+    "Article 19",
+    "Article 14",
+    "Article 32"
+   ],
+   "answer": "A",
+   "explanation": "Article 21 guarantees that no person shall be deprived of their life or personal liberty except according to procedure established by law.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-28-q6",
+   "question": "Which international human rights treaty formally enshrines fair trial standards under its Article 14 provisions?",
+   "options": [
+    "Rome Statute",
+    "International Covenant on Civil and Political Rights",
+    "Geneva Convention IV",
+    "Universal Copyright Convention"
+   ],
+   "answer": "B",
+   "explanation": "Article 14 of the ICCPR explicitly protects the right to a fair and public hearing by a competent, independent, and impartial tribunal.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-28-q7",
+   "question": "Principle: Extradition cannot be granted for offenses categorized under international law as purely political crimes.\nFacts: Country X requests the return of leader Y for organizing anti-government rallies. Can Country Z refuse extradition?",
+   "options": [
+    "Yes, as political protests fall under the political offense exception.",
+    "No, treaties mandate unconditional surrender of all requested persons.",
+    "Yes, but only if leader Y belongs to Country Z's governing coalition.",
+    "No, because sovereign states lack the authority to question charges."
+   ],
+   "answer": "A",
+   "explanation": "Applying the principle, since organizing anti-government rallies constitutes a political crime, Country Z is entitled to refuse extradition.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-28-q8",
+   "question": "Principle: A judgment delivered without granting the defendant a reasonable opportunity to be heard violates natural justice.\nFacts: Tribunal Q sentences Z to prison while Z is abroad, having provided Z no notice or counsel. Is the verdict valid?",
+   "options": [
+    "Yes, national security emergencies invalidate audi alteram partem.",
+    "No, the complete lack of notice and hearing violates natural justice.",
+    "Yes, if the tribunal consists of qualified appellate court judges.",
+    "No, but only if the sentence involves capital punishment."
+   ],
+   "answer": "B",
+   "explanation": "The principle strictly mandates an opportunity to be heard (audi alteram partem). Sentencing Z without notice or counsel violates natural justice.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-28-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'exculpatory' as used in criminal jurisprudence.",
+   "options": [
+    "Vindicatory",
+    "Absolving",
+    "Incriminating",
+    "Corroborative"
+   ],
+   "answer": "C",
+   "explanation": "Exculpatory means tending to clear from guilt; incriminating means demonstrating or suggesting involvement in a crime, which is its direct antonym.",
+   "section": "English",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-28-q10",
+   "question": "What is the closest synonym for the word 'in absentia' in legal terminology?",
+   "options": [
+    "Without jurisdiction",
+    "In the defendant's absence",
+    "Under diplomatic custody",
+    "Beyond reasonable doubt"
+   ],
+   "answer": "B",
+   "explanation": "'In absentia' is a Latin legal phrase meaning 'in the absence' or conducted without the presence of the person concerned.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "False flag: On the restrictions on OCI cardholders",
+   "url": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Hazardous dive: On safety regulations in mines in India",
+   "url": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
+   "url": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "BJP says it will defy Minister’s directive on Vande Mataram",
+   "url": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
+   "url": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
+   "url": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "K. Jayakumar wore many hats with elan",
+   "url": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
+   "url": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Serbia’s student-backed Saicic projected to win presidential election",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Ebola cases soar to 14,000 in DR Congo",
+   "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "China completes US trade barrier probes, holds back findings",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQN29Tc2ZMN0cxSkU5VC1WYWg1MlUyeHdDOW52UGVCMGg4ZFhTclV5eTc4WVBNNmNQbDhDOWFzeE9oUk9LSjZoMktLdkJjMzF6c2FFZi1JZFdIb2xkSUxybk5QakYyLUFiLWN2aXZTUm1DLTJPcW5JbjNKdFRlQUVXSkVQemZCUktfSkpTWTVHSWRqUzFfenVCUnprOElFdjVRTlRjY2Jqbm4xYndQOFdFczZjb3poVVRiV0E?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Bangladeshi chief prosecutor Aminul Islam says authorities will arrest former prime minister Sheikh Hasina if she returns from exile in India. Hasina received a death sentence in absentia for crimes against humanity in 2025.",
+  "Serbians vote to elect a president. There are three candidates on the ballot, with the Student List candidate Radomir Saičić facing both Socialist leader Ivica Dačić and Strength of Serbia leader Bogoljub Karić.",
+  "The Haitian electoral commission approves 19 of 33 applicants for the 2027 presidential election, excluding former presidents Michel Martelly and Jocelerme Privert, former first lady Martine Moïse, and former acting prime minister Claude Joseph from its preliminary list.",
+  "Barisan Nasional (BN) chairperson Ahmad Zahid Hamidi announces that BN's ministers and deputy ministers will remain in Malaysian prime minister Anwar Ibrahim's cabinet in compliance with King Ibrahim Iskandar's directive, following BN's December 21 withdrawal of support."
+ ]
+}
