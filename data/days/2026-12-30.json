@@ -1,0 +1,641 @@
+{
+ "version": 1,
+ "date": "2026-12-30",
+ "summary": "Today's current affairs cover major international developments, environmental crises, and legislative changes. In international news, the Ivory Coast deployed troops to Haiti for a UN force, Northern Cyprus elected a reunification-supporting prime minister, and Mongolia enthroned the 10th Jebtsundamba amidst diplomatic friction. Environmentally, severe weather driven by El Nino caused deadly avalanches in Jammu and Kashmir and triggered a drought emergency across Tamil Nadu. In law and crime, Kyrgyzstan moved to criminalize foreign surrogacy with heavy prison sentences. These events highlight critical themes in global security, climate vulnerability, and comparative administrative governance.",
+ "motivation": "Stay focused on your goals; every legal precedent and current affair you master today builds the foundation of your future success. Study tip: Connect daily news items directly to constitutional articles or statutory provisions.",
+ "stories": [
+  {
+   "id": "2026-12-30-s1",
+   "headline": "Ivory Coast Deploys Troops to Haiti for UN Gang Suppression Force",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The Ivory Coast has sent 750 military personnel to Haiti.",
+    "They are joining the United Nations Gang Suppression Force.",
+    "This is the first time Ivory Coast has deployed troops outside of Africa.",
+    "The deployment comes in response to the ongoing security and humanitarian crisis in Haiti.",
+    "International peacekeeping efforts in Haiti have faced severe challenges from local armed gangs."
+   ],
+   "why_it_matters": "CLAT aspirants must track global security interventions, international organizations, and changing diplomatic footprints of African nations.",
+   "static_link": "United Nations Peacekeeping missions derive authority from UN Charter Chapter VII.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-s2",
+   "headline": "Avalanches in Jammu and Kashmir Cause Fatalities Amid El Nino",
+   "category": "Environment",
+   "region": "India",
+   "notes": [
+    "A record-breaking 75-hour continuous snowfall struck Jammu and Kashmir.",
+    "Multiple snow avalanches and a rockslide resulted in at least 23 deaths.",
+    "The extreme weather event is linked to the active 2026-2027 El Nino phenomenon.",
+    "Rescue operations were hampered by continuous bad weather conditions.",
+    "Local disaster management authorities were put on high alert."
+   ],
+   "why_it_matters": "Important for questions regarding climate change impacts, weather anomalies like El Nino, and disaster management laws in India.",
+   "static_link": "National Disaster Management Authority (NDMA) operates under the Disaster Management Act of 2005.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-s3",
+   "headline": "Tamil Nadu Declares Drought Emergency and Allocates Relief Fund",
+   "category": "Environment",
+   "region": "India",
+   "notes": [
+    "Tamil Nadu, with a population of 77.6 million, declared a state-wide drought emergency.",
+    "The emergency covers all 38 districts of the state.",
+    "The state government allocated Rs 6,000 crore for relief and mitigation efforts.",
+    "The crisis is connected to extreme climate variations under the 2026-2027 El Nino event.",
+    "Funds will be used for drinking water supply, agriculture support, and livelihood protection."
+   ],
+   "why_it_matters": "Tests knowledge of federal financial allocations, state disaster response funds, and climate-induced humanitarian crises in India.",
+   "static_link": "State Disaster Response Fund (SDRF) is constituted under Section 48 of the Disaster Management Act, 2005.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-s4",
+   "headline": "Kyrgyzstan Moves to Ban Foreign Surrogacy with Heavy Prison Terms",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "A Kyrgyz parliamentary committee advanced a bill prohibiting surrogacy for foreign nationals.",
+    "Violations of the proposed law would attract prison sentences ranging from eight to 20 years.",
+    "The legislative move follows the discovery of 22 surrogacy-born infants in a Bishkek residence.",
+    "The case has highlighted unregulated reproductive technologies and child welfare concerns.",
+    "Central Asian legal frameworks are increasingly tightening restrictions on transnational reproductive services."
+   ],
+   "why_it_matters": "Relevant for legal reasoning questions concerning bioethics, reproductive rights, international comparative law, and statutory penalties.",
+   "static_link": "Comparative constitutional law often balances individual autonomy against public policy and state regulation.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-s5",
+   "headline": "Sıla Usar İncirli Becomes Prime Minister of Northern Cyprus",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Sila Usar Incirli took office as the prime minister of Northern Cyprus.",
+    "She leads a coalition of the Republican Turkish Party and the Communal Democracy Party.",
+    "This administration is the territory's first government since 2019 to support Cyprus reunification.",
+    "The appointment follows the 2026 Northern Cypriot parliamentary election.",
+    "Reunification talks have long remained a central geopolitical issue in the Eastern Mediterranean."
+   ],
+   "why_it_matters": "Helps students understand complex geopolitical disputes, unrecognized states, and leadership changes impacting international diplomacy.",
+   "static_link": "The Cyprus dispute involves decades of division between the Republic of Cyprus and Northern Cyprus.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-s6",
+   "headline": "10th Jebtsundamba Enthroned in Mongolia Amid Chinese Warning",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The 10th Jebtsundamba Khutuktu was formally enthroned at Gandantegchinlen Monastery in Ulaanbaatar.",
+    "He is recognized as the reincarnation in Mongolian Buddhism.",
+    "The government of China urged Mongolia to reject the influence of the 14th Dalai Lama.",
+    "The succession of high-ranking Buddhist figures remains a sensitive diplomatic point involving China.",
+    "Mongolia maintains close historical and religious ties with Tibetan Buddhism."
+   ],
+   "why_it_matters": "Useful for questions regarding religious geopolitics in Asia, Sino-Mongolian relations, and soft power dynamics.",
+   "static_link": "Buddhism has deep historical roots in Mongolia, closely tied to Tibetan religious traditions.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "El Nino is characterized by the warming of sea surface temperatures in the central and eastern tropical Pacific Ocean.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The National Disaster Management Authority (NDMA) in India is headed by the Prime Minister as its chairperson.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Ivory Coast, officially known as Cote d'Ivoire, has Yamoussoukro as its political capital and Abidjan as its economic hub.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Bishkek is the capital and largest city of Kyrgyzstan.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Ulaanbaatar is the capital city of Mongolia, known for hosting major Buddhist monastic institutions.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "Article 21 of the Indian Constitution encompasses the right to a clean environment and health.",
+   "type": "Static",
+   "topic": "Constitution",
+   "verify": false
+  },
+  {
+   "fact": "Northern Cyprus is recognized diplomatically only by Turkey.",
+   "type": "Static",
+   "topic": "International Relations",
+   "verify": false
+  },
+  {
+   "fact": "Surrogacy regulations in India are governed under the Surrogacy (Regulation) Act, 2021.",
+   "type": "Dynamic",
+   "topic": "Law",
+   "verify": false
+  },
+  {
+   "fact": "The United Nations Security Council authorizes international peacekeeping forces under Chapter VII of the UN Charter.",
+   "type": "Static",
+   "topic": "International Organizations",
+   "verify": false
+  },
+  {
+   "fact": "Tamil Nadu spans 38 districts following administrative reorganizations over recent years.",
+   "type": "Static",
+   "topic": "Indian Geography",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-30-l1",
+   "question": "Is the state government's declaration of a drought emergency and allocation of funds legally tenable under administrative law principles?",
+   "options": [
+    "No, because states cannot allocate funds without prior parliamentary approval.",
+    "Yes, because disaster management statutes empower the executive to take necessary emergency and fiscal measures during calamities.",
+    "No, because natural disasters can only be declared emergencies by the President of India.",
+    "Yes, provided the funds are spent exclusively on international peacekeeping operations."
+   ],
+   "answer": "B",
+   "explanation": "Statutes such as the Disaster Management Act empower state executives to mobilize resources, declare emergencies, and disburse relief funds to protect citizens during severe environmental crises.",
+   "title": "State Emergency Powers and Executive Action",
+   "area": "Administrative Law",
+   "principle": "The executive government of a state possesses inherent administrative powers under statutory disaster management frameworks to declare emergencies and allocate funds for public welfare during extreme natural calamities.",
+   "facts": "Following a record-breaking continuous snowfall and severe drought conditions across its districts, the government of Tamil Nadu declared a state-wide drought emergency and allocated Rs 6,000 crore for relief operations under the Disaster Management Act.",
+   "context": "Relates to the Tamil Nadu government declaring a drought emergency and allocating relief funds amidst El Nino impacts.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  },
+  {
+   "id": "2026-12-30-l2",
+   "question": "Does the enactment of strict penal provisions against foreign surrogacy by a national legislature fall within valid legislative competence?",
+   "options": [
+    "No, because reproductive rights are absolute fundamental freedoms guaranteed by international customary law.",
+    "Yes, because the state has sovereign police power to regulate medical practices and penalize unauthorized commercial activities within its borders.",
+    "No, because national parliaments have no jurisdiction over matters involving family law and contracts.",
+    "Yes, but only if the United Nations General Assembly approves the penal code first."
+   ],
+   "answer": "B",
+   "explanation": "Sovereign states hold the legislative power to regulate commercial and medical practices within their jurisdiction, including placing criminal sanctions on surrogate arrangements to prevent abuse.",
+   "title": "Regulation of Reproductive Technology and Territorial Jurisdiction",
+   "area": "Criminal and Legislative Law",
+   "principle": "A sovereign legislature possesses the competence to enact criminal laws restricting commercial practices such as surrogacy for foreign nationals within its territory to prevent exploitation and safeguard public order.",
+   "facts": "A parliamentary committee in Kyrgyzstan advanced a bill to completely prohibit surrogacy for foreign nationals, prescribing prison sentences ranging from eight to 20 years for individuals violating the new statutory prohibitions.",
+   "context": "Relates to the Kyrgyz parliamentary committee advancing a bill to ban foreign surrogacy with severe prison sentences.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Perils of Reproductive Tourism: Beyond Reactionary Bans",
+  "passage": [
+   "The recent discovery of twenty-two infants warehoused in a residential quarter of Bishkek, prompting Kyrgyz lawmakers to propose sweeping prohibitions and severe custodial sentences for transnational commercial surrogacy, lays bare an unsettling global reality. Developing economies, often grappling with socioeconomic precarity, have repeatedly evolved into deregulated nurseries for wealthy international couples. What proponents term an act of mutual altruism or reproductive choice frequently degenerates into cross-border commodification, leaving surrogate mothers vulnerable and legal parenthood dangerously nebulous.",
+   "Prohibiting surrogacy for foreign nationals is an understandable, and perhaps urgent, regulatory impulse. When reproductive services become lucrative commercial exports, the risk of coercion skyrockets. Desperate economic circumstances undermine meaningful informed consent, reducing the constitutional dignity of women to instrumental incubators. Moreover, the legal ambiguity surrounding stateless or abandoned surrogate offspring—particularly when intended parents renege due to developmental impairments or geopolitical turmoil—demands aggressive state intervention. Total domestic criminalisation acts as a defensive shield against predatory global syndicates.",
+   "Nevertheless, blunt legislative bans rarely dismantle clandestine networks; instead, they invariably push desperate individuals into deeper subterranean conduits. Commercial surrogacy thrives precisely because demand in restrictive developed nations remains acute while safe, legal avenues are scarce. A punitive regime imposing Draconian prison terms—ranging up to twenty years—may deter legitimate medical oversight without eradicating illicit baby-broker enterprises. Furthermore, an outright ban ignores the genuine plight of childless couples and deprives local women of regulated, fair compensation in an environment where alternative livelihood opportunities remain profoundly stunted.",
+   "Ultimately, a sustainable solution lies not in reactionary prohibitionism, but in an exhaustive, harmonised international framework akin to the Hague Adoption Convention. Domestic legal architectures must establish stringent ethical parameters: mandating independent legal representation for surrogates, institutional vetting of intended parents, and comprehensive post-natal health coverage. Until the international community curbs transnational regulatory arbitrage, piecemeal national bans will simply displace exploitation across adjoining borders, solving nothing while leaving human dignity in perpetual peril."
+  ],
+  "central_argument": "Wholesale criminalisation of foreign surrogacy is an inadequate, reactive panacea that drives reproductive exploitation underground rather than resolving cross-border regulatory arbitrage through structured international safeguards.",
+  "arguments_for": [
+   "Protects economically vulnerable women in developing nations from systemic coercion and bodily commodification.",
+   "Mitigates the legal nightmare of abandoned, stateless infants arising from ambiguous cross-border agreements.",
+   "Deters transnational human trafficking cartels exploiting lax domestic regulatory frameworks."
+  ],
+  "counterpoints": [
+   "Outright bans drive reproductive practices underground, elevating safety hazards for surrogates and children.",
+   "Criminalising commercial arrangements restricts reproductive autonomy and avenues for infertile intended parents.",
+   "Blanket prohibitions eliminate legitimate financial agency for women without providing viable economic alternatives."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Reproductive tourism - Travelling to another jurisdiction to access assisted reproductive technology or surrogacy.",
+   "Regulatory arbitrage - Exploiting discrepancies and loopholes across different legal systems to evade stricter domestic laws.",
+   "Informed consent - Voluntary agreement given by an individual fully cognizant of potential risks, rights, and legal consequences.",
+   "Commodification - Treating a human being, bodily service, or child purely as a marketable commodity."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-30-r1",
+    "question": "Which of the following best expresses the central thesis of the author's argument?",
+    "options": [
+     "Complete criminalisation of foreign surrogacy is necessary to eradicate commercial human exploitation.",
+     "Surrogacy should be deregulated across all developing nations to empower economically vulnerable women.",
+     "Severe criminal penalties will successfully dismantle global syndicates involved in reproductive tourism.",
+     "Prohibition alone fails to resolve the abuses of commercial surrogacy and instead pushes exploitation underground."
+    ],
+    "answer": "D",
+    "explanation": "The passage argues that while the impulse to ban surrogacy is understandable, blunt bans drive networks underground, necessitating structured international regulation instead."
+   },
+   {
+    "id": "2026-12-30-r2",
+    "question": "Based on the passage, the author would most likely agree that imposing up to twenty years of imprisonment:",
+    "options": [
+     "Will conclusively terminate all clandestine surrogacy operations within national borders.",
+     "Risks suppressing transparent medical supervision without eliminating corrupt middle-tier brokers.",
+     "Is an unnecessary overreaction because commercial surrogacy is universally benign and empowering.",
+     "Directly aligns with the administrative provisions outlined in the Hague Adoption Convention."
+    ],
+    "answer": "B",
+    "explanation": "Paragraph 3 explicitly states that draconian prison terms 'may deter legitimate medical oversight without eradicating illicit baby-broker enterprises'."
+   },
+   {
+    "id": "2026-12-30-r3",
+    "question": "Which of the following best reflects the tone of the author throughout the passage?",
+    "options": [
+     "Analytical and cautionary",
+     "Dismissive and cynical",
+     "Unconditionally celebratory",
+     "Ambivalent and indifferent"
+    ],
+    "answer": "A",
+    "explanation": "The author systematically examines the dangers of both unregulated surrogacy and blunt prohibitions, cautioning against reactive bans while proposing legal remedies."
+   },
+   {
+    "id": "2026-12-30-r4",
+    "question": "As used in the final paragraph, what does the term 'regulatory arbitrage' most closely denote?",
+    "options": [
+     "The legal resolution of disputes through commercial arbitration panels.",
+     "The strict enforcement of uniform penal standards across national borders.",
+     "The strategic exploitation of legal differences between jurisdictions to bypass restrictions.",
+     "The direct financial investment made by foreign governments into domestic healthcare."
+    ],
+    "answer": "C",
+    "explanation": "'Regulatory arbitrage' refers to taking advantage of varying regulatory systems and loopholes across jurisdictions to evade strict domestic oversight."
+   },
+   {
+    "id": "2026-12-30-r5",
+    "question": "What crucial assumption underlies the author's proposal for an international framework akin to the Hague Adoption Convention?",
+    "options": [
+     "Surrogacy can only be regulated if intended parents and surrogates reside in the same sovereign nation.",
+     "Individual national bans cannot prevent the relocation of surrogacy activities across open or neighboring borders.",
+     "Criminal law has proven entirely useless in combating any form of cross-border human trafficking.",
+     "All countries share an identical cultural and constitutional perception of reproductive dignity."
+    ],
+    "answer": "B",
+    "explanation": "The author notes that piecemeal bans 'displace exploitation across adjoining borders,' assuming that cross-border displacement will persist without collective multilateral rules."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Precarity",
+   "meaning": "A state of persistent insecurity, vulnerability, or instability in livelihood.",
+   "pos": "noun",
+   "sentence": "Socioeconomic precarity often forces women in impoverished areas to consider exploitative commercial contracts.",
+   "synonyms": "insecurity, instability, vulnerability, hazard",
+   "antonyms": "security, stability, certainty, affluence"
+  },
+  {
+   "word": "Commodification",
+   "meaning": "The transformation of human beings, bodily functions, or relationships into commercial goods.",
+   "pos": "noun",
+   "sentence": "Critics argue that unchecked surrogacy arrangements risk the commodification of newborn infants.",
+   "synonyms": "commercialisation, objectification, monetization, barter",
+   "antonyms": "humanisation, sanctification, de-commercialisation"
+  },
+  {
+   "word": "Conduits",
+   "meaning": "Channels or means through which things, information, or people are moved or conveyed.",
+   "pos": "noun",
+   "sentence": "Punitive bans frequently drive commercial arrangements into untraceable underground conduits.",
+   "synonyms": "channels, avenues, ducts, passages",
+   "antonyms": "barriers, blockades, obstacles, impediments"
+  },
+  {
+   "word": "Arbitrage",
+   "meaning": "Taking advantage of differences in prices or regulatory environments between two or more markets.",
+   "pos": "noun",
+   "sentence": "Transnational brokers profit from regulatory arbitrage by routing clients to countries with lenient oversight.",
+   "synonyms": "exploitation, hedging, capitalizing, maneuvering",
+   "antonyms": "standardization, uniformity, equalization"
+  },
+  {
+   "word": "Clandestine",
+   "meaning": "Conducted in secrecy or concealed, typically because it is illicit or unauthorized.",
+   "pos": "adjective",
+   "sentence": "Authorities discovered a clandestine facility housing dozens of surrogate infants in the capital city.",
+   "synonyms": "covert, surreptitious, secretive, illicit",
+   "antonyms": "overt, public, open, unconcealed"
+  },
+  {
+   "word": "Altruism",
+   "meaning": "Disinterested and selfless concern for the well-being of others.",
+   "pos": "noun",
+   "sentence": "Lawmakers must distinguish between authentic altruism and covertly commercialized arrangements.",
+   "synonyms": "benevolence, selflessness, philanthropy, generosity",
+   "antonyms": "selfishness, self-interest, egoism, greed"
+  },
+  {
+   "word": "Draconian",
+   "meaning": "Extremely severe, harsh, or oppressive, especially regarding laws or penalties.",
+   "pos": "adjective",
+   "sentence": "Imposing twenty-year prison terms represents a draconian response that may not deter organized cartels.",
+   "synonyms": "harsh, stringent, oppressive, authoritarian",
+   "antonyms": "lenient, mild, compassionate, forgiving"
+  },
+  {
+   "word": "Renege",
+   "meaning": "To go back on a promise, undertaking, or contract.",
+   "pos": "verb",
+   "sentence": "Surrogacy laws must protect infants when commissioning parents renege on their initial agreement.",
+   "synonyms": "default, backtrack, retract, welsh",
+   "antonyms": "honour, fulfill, uphold, adhere"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-30-q1",
+   "question": "Which West African country made its first military deployment outside of Africa in December 2026 by dispatching 750 troops to Haiti under a UN mission?",
+   "options": [
+    "Ivory Coast",
+    "Ghana",
+    "Nigeria",
+    "Senegal"
+   ],
+   "answer": "A",
+   "explanation": "Ivory Coast deployed 750 personnel to Haiti to join the UN Gang Suppression Force, representing the country's maiden military deployment beyond the African continent.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-30-q2",
+   "question": "In December 2026, which Indian state declared a state of emergency across all 38 districts due to severe drought induced by El Niño, allocating Rs 6,000 crore for relief?",
+   "options": [
+    "Karnataka",
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Maharashtra"
+   ],
+   "answer": "B",
+   "explanation": "Tamil Nadu declared a state of emergency across all its 38 districts due to unprecedented drought triggered by the 2026–2027 El Niño event, allocating Rs 6,000 crore.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-30-q3",
+   "question": "A record-breaking 75-hour continuous snowfall triggered fatal snow avalanches and a rockslide in December 2026 in which Indian region amid the El Niño event?",
+   "options": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Jammu and Kashmir",
+    "Ladakh"
+   ],
+   "answer": "C",
+   "explanation": "At least 23 people lost their lives when a record 75-hour snowfall caused devastating avalanches and rockslides across Jammu and Kashmir during the 2026–2027 El Niño.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-30-q4",
+   "question": "Who took office in December 2026 as the prime minister of Northern Cyprus, heading a coalition that supports the reunification of Cyprus for the first time since 2019?",
+   "options": [
+    "Ersin Tatar",
+    "Tufan Erhürman",
+    "Kudret Özersay",
+    "Sıla Usar İncirli"
+   ],
+   "answer": "D",
+   "explanation": "Sıla Usar İncirli became the prime minister of Northern Cyprus leading a coalition between the Republican Turkish Party and Communal Democracy Party favouring reunification.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-30-q5",
+   "question": "The El Niño climate phenomenon, which disrupted Indian weather patterns in 2026, is fundamentally characterized by abnormal warming of surface waters in which ocean?",
+   "options": [
+    "Central and eastern Pacific Ocean",
+    "Southern Indian Ocean",
+    "Northern Atlantic Ocean",
+    "Arctic Ocean"
+   ],
+   "answer": "A",
+   "explanation": "El Niño involves periodic warming of sea surface temperatures across the central and east-central equatorial Pacific Ocean, affecting monsoon patterns and weather globally.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-30-q6",
+   "question": "Following the enthronement of the 10th Jebtsundamba Khutuktu in Ulaanbaatar, China reiterated opposition to the 14th Dalai Lama. In which tradition is the Jebtsundamba recognized?",
+   "options": [
+    "Theravada Buddhism",
+    "Tibetan Buddhism in Mongolia",
+    "Zen Buddhism",
+    "Pure Land Buddhism"
+   ],
+   "answer": "B",
+   "explanation": "The Jebtsundamba Khutuktu is the spiritual head of the Gelug lineage of Tibetan Buddhism in Mongolia, historically ranked as the third most prominent lama after the Dalai and Panchen Lamas.",
+   "section": "GK",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-30-q7",
+   "question": "Under India's Surrogacy (Regulation) Act, 2021, which form of surrogacy is permitted, contrasting with the commercial surrogacy controversy recently addressed in Kyrgyzstan?",
+   "options": [
+    "Unrestricted commercial surrogacy",
+    "Overseas commercial surrogacy",
+    "Altruistic surrogacy for eligible couples",
+    "For-profit agency-led surrogacy"
+   ],
+   "answer": "C",
+   "explanation": "India's Surrogacy (Regulation) Act, 2021 strictly bans commercial surrogacy, allowing only altruistic surrogacy where surrogate mothers receive no monetary remuneration except medical costs.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-30-q8",
+   "question": "Under the Disaster Management Act, 2005, which statutory authority is primarily vested with the executive power to manage relief and declare disaster-affected areas within an Indian state?",
+   "options": [
+    "National Crisis Management Committee",
+    "Union Ministry of Home Affairs",
+    "Inter-State Council",
+    "State Disaster Management Authority"
+   ],
+   "answer": "D",
+   "explanation": "The State Disaster Management Authority (SDMA), headed by the Chief Minister, is statutorily empowered under the Disaster Management Act, 2005 to plan and coordinate state-level disaster relief.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-30-q9",
+   "question": "In the context of transnational surrogacy debates, what is the closest synonym for the word 'precarity'?",
+   "options": [
+    "Vulnerability",
+    "Stability",
+    "Affluence",
+    "Equilibrium"
+   ],
+   "answer": "A",
+   "explanation": "'Precarity' refers to a state of persistent insecurity, instability, or vulnerability, especially regarding livelihood and socioeconomic conditions.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-30-q10",
+   "question": "Which of the following words is the most direct antonym of 'clandestine' as used in discussions of illicit surrogacy networks?",
+   "options": [
+    "Covert",
+    "Surreptitious",
+    "Overt",
+    "Furtive"
+   ],
+   "answer": "C",
+   "explanation": "'Clandestine' means kept secret or done illicitly. Its direct antonym is 'overt', which means open, unconcealed, and evident.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
+   "url": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Coming of age: on the three GST amendment Bills",
+   "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Taken by storm: On Jammu and Kashmir and climate change",
+   "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Imperial arrogance: On the U.S. strikes on Cuba",
+   "url": "https://www.thehindu.com/opinion/editorial/imperial-arrogance-on-the-us-strikes-on-cuba/article71865323.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "2027-28 Telangana Budget preparation exercise kicks off",
+   "url": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+   "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+   "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+   "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "MSF suspends South Sudan clinics after staff attacks",
+   "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UN Security Council members spar over US strike on Cuba, international law",
+   "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israel joining UNICEF board despite killing over 20,000 children",
+   "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "Sheikh Hasina's failed return threatens India's Bangladesh reset",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWFiNHpKRW9VZ3JXSHBVY05JQ0dYRlJLaDhINXpQWmNQRGF1eHIya0JSS0xBWnlqcDFFZFVBUlFMVEllSFd1d0dwdmVyM1p3WmdsMGJDSFp5aGg4clZnWjNqMWJ2WEZOM0ZUT2JIUW9ycXBIZ0RBQkdac3RRbWRIYkxkQlFDUjdxZW4wODExZS1YRVdHcHV2VmJpZktSRS12cEJsY0prcEQxSG5jbTFF?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's SpiceJet extends flight suspension for third time as it scrambles for cash",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZkF2SGpJdkdhcmpNZGlJWGc3RUJ1aWVrZTRrdjZGaXVWY3ZyaEk3UlV0c200RXBqXzA4aC1NNWdlMEN4SkhNYzVnYjhPWkpnQjhnc24ydWRyMmx4ZFhLZEtSMWp2TzY3ei1zMkFEb1RNSnlVdG5sSTU5OWM1YWI2ZFBqdzdjckRtdmRDbjJSRE1MTjJrUlF2czlUdXM5TGthdmlRaURXWEhvaFdZVjl1OVhTcW8ydlNhbGV5cmNrc0VzZw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Bangladesh's ex-PM Hasina wants to return voluntarily, India says",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVJtUG1NdHpTYzVnaUFFbHIwb2VfUHItdjhuemdCbWdMcnByanhkNmExcTRMZVBobEhsZ3d1UVJMWGVCMVY4dVc5RFhKT2NSdFdvRHI1N2kycjNlb1FaeUtTRnVrQ1M3NXBvemd2MXNaV3FPdlAzbV9aZUZpa3dXWlduaVlyVzBUNVZLRFJVZkpLQl9kWE1NTFlrRDVWa08wYTV1SWMzZ1o0UVU5VHZzMjlsQWE1Zw?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Drone attack kills Indian seafarer in Strait of Hormuz",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTJDYmFNWUNmS1o4dWhxNWd2cWR5S1pwb0lmZGdjdzZmVGdUMXg5QXJlbU9tUXBDdTFGRGY3TDM2NEk3NTZtOVk2SmpGeTlXUkZoYm1nNFlFWE1pZlhtTEZQVzQ5TmQzUm01UHlIQVNDSWp2VDVFWDhPUkNtdkY2VDJiaHJTY2FDOEpLZWZmMExNSU5uLXZFYlhPaUpLRy1HVjkxcXE1TXM3UkE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDNLc1k4QmkxMjZOQ2xtRHZCakRzcFNyRmxzRG5PWHZ2am9SWURFai1HVXJKQThzQjhDak14V3BNV2lWbDdQSFJ2T1VpQkhfdVdZWHdZdGdabjNlcXhqdEUxZmQyWDRTckNrcUFJQUYwSTRmUHcyb1BMbndPY0x4Q0g1MEJSMndhRWhMYU50dFJXangzdzZBRHNuTWpnaWx1c0dMaWZQZ1JZSVFlU2JSZXpCaEVCbm8?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's high FX hedging costs weigh on overseas borrowing, foreign inflows",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRU9LZFNNYTlDa0FIVWNqR1lBbmJqVlVCQ3cweHlRbkJDbGJKZWVLNjNnM2o3WVRwU2w3cnBRT1ZBck1KeFg5WFprbkNTSU15Z3A4U0FSR3JWNXUtRHlWa3UxNFF0ZVU2OV9wdHBjWkR2b1V5aXhQQUNXWFFvNzB1Q19tb0hZbjlacjhYY3ZHSTVGSjFqbThkRmItVE1kNVlNM3NDeFlCN0JqMEJsSlhsWUtRZ09qV0d4?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Ivory Coast deploys 750 military personnel to Haiti to join the United Nations Gang Suppression Force, marking the country's first military deployment outside of Africa.",
+  "At least 23 people are killed when a record-breaking 75-hour continuous snowfall causes multiple snow avalanches and a rockslide in Jammu and Kashmir, India.",
+  "The government of Tamil Nadu, India, which has a population of 77.6 million people, declares a state of emergency across all 38 districts due to widespread drought, and allocates Rs 6,000 crore (US$640.7 million) for relief efforts.",
+  "A Kyrgyz parliamentary committee advances a bill to prohibit surrogacy for foreign nationals and impose prison sentences of eight to 20 years for violations, following the discovery of 22 infants born through surrogacy at a residence in Bishkek.",
+  "Sıla Usar İncirli becomes the prime minister of Northern Cyprus, leading a coalition comprising the Republican Turkish Party and the Communal Democracy Party, the territory's first government since 2019 to support the reunification of Cyprus.",
+  "The 10th Jebtsundamba Khutuktu is formally enthroned as the reincarnation of the Jebtsundamba Khutuktu during a ceremony at Gandantegchinlen Monastery in Ulaanbaatar, Mongolia. In response, the government of China calls on the government of Mongolia to oppose the influence of the 14th Dalai Lama in the country."
+ ]
+}
