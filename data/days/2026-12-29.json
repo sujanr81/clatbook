@@ -1,0 +1,622 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "summary": "Today's updates cover major global developments including US military strikes on Havana Harbor and Cuba's subsequent severance of diplomatic ties. In legal and political news, Japan carried out capital punishment on two convicted murderers, including the perpetrator of the Sagamihara attack. Meanwhile, former Bangladeshi Prime Minister Sheikh Hasina was denied entry at the Indian border post of Petrapole while facing capital charges at home. In Libya, Saddam Haftar took oath as the new military commander, succeeding his father. Aspirants should focus heavily on the legal principles of state sovereignty, diplomatic immunities, extradition frameworks, and international humanitarian laws for upcoming CLAT examinations.",
+ "motivation": "Consistency is the silent engine that drives exceptional legal aptitude. Read newspapers daily to build an instinctive grasp of current affairs.",
+ "stories": [
+  {
+   "id": "2026-12-29-s1",
+   "headline": "US Launches Attack on Havana Harbor in Cuba",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The United States military launched an attack targeting Havana Harbor in Havana, Cuba.",
+    "The strike formed part of broader operations including Operation Southern Spear and a fuel blockade.",
+    "The military action caused widespread international concern and sharp global condemnation.",
+    "At least one person sustained injuries as a result of the military strikes.",
+    "The attack escalated long-standing geopolitical tensions between Washington and Havana."
+   ],
+   "why_it_matters": "Crucial for CLAT candidates tracking international law, sovereign immunity, and modern geopolitical conflicts.",
+   "static_link": "United Nations Charter Article 2(4) regarding the prohibition of the use of force against territorial integrity.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  },
+  {
+   "id": "2026-12-29-s2",
+   "headline": "Cuba Severs Diplomatic Ties With United States",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Cuba officially severed all diplomatic relations with the United States following military attacks.",
+    "The Cuban government expelled American diplomatic personnel from its territory immediately.",
+    "Havana also suspended ongoing deportation flights between the two countries.",
+    "This diplomatic rupture marks a severe regression in bilateral ties after brief thaws in past years.",
+    "Global leaders called for restraint to prevent further escalation in the Caribbean region."
+   ],
+   "why_it_matters": "Tests understanding of diplomatic law, Vienna Convention on Diplomatic Relations, and state recognition.",
+   "static_link": "Vienna Convention on Diplomatic Relations, 1961 - rules governing severance of diplomatic ties.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  },
+  {
+   "id": "2026-12-29-s3",
+   "headline": "Japan Executes Two Convicted Prisoners Including Uematsu",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Japan carried out the execution of Satoshi Uematsu, convicted for the 2016 Sagamihara facility mass stabbing.",
+    "Uematsu was convicted on 19 counts of murder in an assisted living facility attack.",
+    "Japan also executed Shozo Nishiyama, who was convicted of murdering a woman during a 1992 robbery.",
+    "Japan remains one of the few developed democracies that continues to retain and use capital punishment.",
+    "Executions in Japan are typically carried out by hanging and are kept secret until the day they occur."
+   ],
+   "why_it_matters": "Important for comparative public law and global debates on human rights versus retributive justice.",
+   "static_link": "International Covenant on Civil and Political Rights (ICCPR) Second Optional Protocol on abolition of death penalty.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  },
+  {
+   "id": "2026-12-29-s4",
+   "headline": "Ex-Bangladesh PM Sheikh Hasina Reaches India Border",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Petrapole border crossing in West Bengal.",
+    "She addressed the media for the first time publicly since her ousting from power in 2024.",
+    "She attempted to enter Bangladesh but was denied entry at the immigration check post.",
+    "She currently faces legal proceedings and a death sentence in Bangladesh related to the July massacre.",
+    "Following the denial of entry, she announced her return to New Delhi."
+   ],
+   "why_it_matters": "Key for understanding extradition laws, political asylum, and bilateral relations between India and Bangladesh.",
+   "static_link": "Extradition Act, 1962 (India) and bilateral extradition treaties.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  },
+  {
+   "id": "2026-12-29-s5",
+   "headline": "Saddam Haftar Sworn In as Libyan Military Commander",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Saddam Haftar was officially sworn in as the new commander-in-chief of the Libyan Arab Armed Forces.",
+    "He succeeds his father, Khalifa Haftar, taking over leadership of the Government of National Stability.",
+    "The transition cements familial and military control over significant portions of eastern and southern Libya.",
+    "Libya has struggled with civil war and fractured governance since the fall of Muammar Gaddafi in 2011.",
+    "International observers are monitoring how the leadership change impacts ongoing UN-led peace efforts."
+   ],
+   "why_it_matters": "Helps aspirants understand state failure, civil wars, and international recognition of de facto governments.",
+   "static_link": "Montevideo Convention on the Rights and Duties of States, 1933 - criteria for statehood and effective government.",
+   "verify": true,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The capital of Cuba is Havana, which is situated on the island's northern coast along the Strait of Florida.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Petrapole, located in West Bengal, is the largest land border crossing and trade checkpoint between India and Bangladesh.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Japan implements capital punishment exclusively by hanging, and prisoners are often notified of their execution only hours prior.",
+   "type": "Static",
+   "topic": "Law",
+   "verify": false
+  },
+  {
+   "fact": "The Vienna Convention on Diplomatic Relations was adopted in the year 1961 and came into force in 1964.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Libya's political crisis intensified following the overthrow and death of long-time leader Muammar Gaddafi in 2011.",
+   "type": "Static",
+   "topic": "History",
+   "verify": false
+  },
+  {
+   "fact": "Saddam Haftar assumed the role of commander-in-chief of the Libyan Arab Armed Forces in December 2026.",
+   "type": "Dynamic",
+   "topic": "Current Affairs",
+   "verify": true
+  },
+  {
+   "fact": "Sheikh Hasina served as the longest-serving Prime Minister in the history of Bangladesh before her ousting in 2024.",
+   "type": "Static",
+   "topic": "Political Science",
+   "verify": false
+  },
+  {
+   "fact": "The International Court of Justice (ICJ), the principal judicial organ of the UN, is seated at The Peace Palace in The Hague.",
+   "type": "Static",
+   "topic": "International Bodies",
+   "verify": false
+  },
+  {
+   "fact": "Under Indian constitutional law, foreign nationals do not possess absolute rights to enter or reside in India under Article 19.",
+   "type": "Static",
+   "topic": "Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "Operation Southern Spear was referenced in connection with recent military operations targeting Cuban infrastructure.",
+   "type": "Dynamic",
+   "topic": "Defence",
+   "verify": true
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-29-l1",
+   "question": "Is the action taken by Country Y to expel Country X's diplomats legally permissible under international law?",
+   "options": [
+    "Yes, because a sovereign state retains the absolute right to sever diplomatic relations and expel foreign diplomatic agents at any time.",
+    "No, because diplomatic immunity protects diplomats from expulsion under all circumstances, even during armed conflict.",
+    "Yes, but only if the United Nations Security Council passes a resolution approving the severance first.",
+    "No, because expelling diplomatic staff requires a mandatory three-month notice period under the UN Charter."
+   ],
+   "answer": "A",
+   "explanation": "The principle of sovereign equality allows states to establish or terminate diplomatic relations voluntarily. The Vienna Convention recognizes that diplomatic missions can be ended unilaterally by severance of ties, requiring the receiving state to grant facilities for staff to depart.",
+   "title": "Diplomatic Immunity and Severance",
+   "area": "International Law",
+   "principle": "Under customary international law and the Vienna Convention, a sovereign state has the inherent right to sever diplomatic relations and expel foreign diplomatic personnel from its sovereign territory without needing to prove fault, provided basic humanitarian norms regarding safe departure are respected.",
+   "facts": "Following a sudden military escalation and naval strikes by Country X on its main harbor, Country Y issues an immediate decree severing all diplomatic ties with Country X. Country Y orders all accredited diplomats and embassy staff of Country X to vacate its territory within forty-eight hours, suspending all consular processing and deportation pacts.",
+   "context": "Relates to Cuba severing diplomatic relations with the United States and expelling U.S. personnel following attacks.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  },
+  {
+   "id": "2026-12-29-l2",
+   "question": "Did the immigration authorities act within legal bounds by denying entry to Leader A?",
+   "options": [
+    "No, because any person fleeing a death sentence has an inviolable universal right to immediate entry into any neighboring country.",
+    "Yes, because sovereign nations possess sovereign discretion to regulate entry and deny admission at border checkpoints based on domestic laws and foreign policy.",
+    "No, because a former head of government enjoys lifetime diplomatic immunity from border immigration checks worldwide.",
+    "Yes, but only if the International Criminal Court issues an arrest warrant beforehand."
+   ],
+   "answer": "B",
+   "explanation": "State sovereignty includes the exclusive right to control national borders and regulate who enters the country. Unless bound by a specific asylum treaty or domestic statute, a state is not legally compelled to admit foreign nationals or exiles.",
+   "title": "Right of Entry and Extradition Requests",
+   "area": "Constitutional and Criminal Law",
+   "principle": "A sovereign nation is under no automatic international obligation to admit foreign citizens or its own exiled former leaders across its borders if immigration laws, national security protocols, or valid extradition requests dictate otherwise, nor does holding a foreign death sentence automatically grant right of sanctuary.",
+   "facts": "Leader A, who was ousted from neighboring Country B and faces a domestic death sentence for grave criminal charges, arrives at an international border checkpoint seeking entry into Country C to address media. Immigration authorities at the border refuse entry based on national security guidelines and diplomatic protocols, prompting Leader A to remain stranded at the border post.",
+   "context": "Relates to former Bangladeshi PM Sheikh Hasina being denied entry at the Petrapole border check post despite facing legal charges.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Geopolitical Flashpoints and the Erosion of Sovereign Diplomacy",
+  "passage": [
+   "The recent military escalation by the United States in Havana Harbor, coupled with the total severance of diplomatic ties by Cuba, marks a dangerous nadir in contemporary international relations. Actions like Operation Southern Spear and aggressive fuel blockades do little to foster democratic transitions; instead, they harden domestic resolve and give authoritarian regimes a pretext to clamp down further on civil liberties. When major superpowers bypass multilateral institutions and resort to direct kinetic strikes, the entire architecture of global peace established over the past century is severely undermined. Diplomacy must remain the primary tool of statecraft, even when bilateral relations are fraught with historical animosity and ideological divergence.",
+   "Simultaneously, events in South Asia highlight the complex interplay between domestic political upheavals and international borders. The plight of former Bangladeshi prime minister Sheikh Hasina, arriving at the Petrapole border after her ousting and subsequent death sentence, illustrates the immense pressure placed on neighboring nations. India finds itself navigating a delicate diplomatic tightrope, balancing humanitarian concerns, international legal expectations, and strategic bilateral stability. Denying entry at the border while accommodating her presence in New Delhi underscores the pragmatic realities governing modern state responses to exiled leaders.",
+   "Critics of this restraint argue that nations have a moral obligation to project power decisively against perceived threats and human rights abusers, whether through targeted military operations or strict border enforcements. From this perspective, half-measures and traditional diplomacy only embolden rogue actors and prolong regional instability. Proponents of this interventionist model maintain that global security demands proactive measures, including naval blockades and decisive enforcement of international warrants, regardless of the immediate diplomatic fallout or sovereignty concerns raised by affected states.",
+   "However, such unilateralism frequently precipitates unintended humanitarian crises and deepens anti-foreign sentiments among local populations, ultimately defeating its own long-term objectives. Sustainable global order relies heavily on adherence to international law and the peaceful resolution of disputes through recognized diplomatic channels. As global powers increasingly lean toward muscular unilateralism, the international community must reaffirm its commitment to multilateral frameworks, ensuring that military might does not entirely replace dialogue, empathy, and respect for sovereign integrity.",
+   "Ultimately, whether dealing with longstanding Caribbean blockades or turbulent South Asian political transitions, the world stands at a critical juncture. Leaders must realize that short-term tactical displays of dominance inevitably yield long-term strategic vulnerabilities. By prioritizing transparent diplomacy and adhering strictly to international norms, nations can prevent localized friction from spiraling into uncontrollable global conflicts."
+  ],
+  "central_argument": "Unilateral military aggression and the abandonment of diplomacy destabilize global peace, whereas sustainable international order requires strict adherence to multilateral frameworks and peaceful dialogue.",
+  "arguments_for": [
+   "Unilateral actions project decisive power against rogue actors.",
+   "Interventionist measures can halt severe human rights abuses effectively.",
+   "Proactive security strategies prevent long-term regional instability."
+  ],
+  "counterpoints": [
+   "Military strikes violate sovereign integrity and international law.",
+   "Aggression deepens anti-foreign sentiment and harms innocent populations.",
+   "Unilateralism bypasses multilateral institutions meant for conflict resolution."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "Unilateralism - Action taken by a single nation without the agreement of other nations.",
+   "Sovereignty - The authority of a state to govern itself or another state.",
+   "Multilateralism - Alliance of multiple countries pursuing a common goal.",
+   "Diplomacy - The professional management of international relations by negotiations.",
+   "Geopolitical - Relating to politics, especially international relations, as influenced by geographical factors."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-29-r1",
+    "question": "What is the central theme of the passage regarding international relations?",
+    "options": [
+     "The absolute necessity of unilateral military strikes to solve disputes",
+     "The vital importance of diplomacy and multilateralism over aggressive unilateralism",
+     "The inevitability of global conflict due to geographic proximity",
+     "The economic benefits of naval blockades and fuel restrictions"
+    ],
+    "answer": "B",
+    "explanation": "The passage repeatedly emphasizes that diplomacy and multilateral frameworks must take precedence over unilateral military actions."
+   },
+   {
+    "id": "2026-12-29-r2",
+    "question": "Which of the following can be inferred about the author's view on military blockades?",
+    "options": [
+     "They successfully encourage immediate democratic transitions.",
+     "They harden domestic resolve and fail to achieve long-term peace.",
+     "They are universally supported by neighboring nations.",
+     "They eliminate the need for any future diplomatic engagement."
+    ],
+    "answer": "B",
+    "explanation": "The author notes that blockades do little to foster democracy and instead harden domestic resolve and give regimes a pretext to crack down."
+   },
+   {
+    "id": "2026-12-29-r3",
+    "question": "What best describes the tone of the passage toward muscular unilateralism?",
+    "options": [
+     "Celebratory and enthusiastic",
+     "Cautiously optimistic",
+     "Deeply critical and cautionary",
+     "Neutral and objective"
+    ],
+    "answer": "C",
+    "explanation": "The author warns against the dangers of unilateralism, describing it as dangerous and undermining global peace, establishing a critical tone."
+   },
+   {
+    "id": "2026-12-29-r4",
+    "question": "As used in the passage, what does the word 'nadir' most nearly mean?",
+    "options": [
+     "The highest peak or zenith of success",
+     "A transitional and peaceful phase",
+     "The lowest and most unsuccessful point",
+     "A neutral baseline measurement"
+    ],
+    "answer": "C",
+    "explanation": "Nadir refers to the lowest point of something, in this context representing a dangerous low in international relations."
+   },
+   {
+    "id": "2026-12-29-r5",
+    "question": "What underlying assumption does the author make about global stability?",
+    "options": [
+     "Global stability is best maintained when powerful nations act entirely alone.",
+     "Adherence to international law and recognized diplomatic channels is essential for peace.",
+     "Exiled leaders should never be accommodated by any neighboring country.",
+     "Economic sanctions are always completely ineffective against authoritarian regimes."
+    ],
+    "answer": "B",
+    "explanation": "The author assumes and asserts that sustainable global order relies heavily on adherence to international law and peaceful resolution through diplomacy."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Nadir",
+   "meaning": "The lowest point in the fortunes of a person or organization.",
+   "pos": "Noun",
+   "sentence": "The recent military escalation marked a dangerous nadir in contemporary international relations.",
+   "synonyms": "Rock bottom, lowest point, depths",
+   "antonyms": "Zenith, peak, summit"
+  },
+  {
+   "word": "Unilateralism",
+   "meaning": "The practice of conducting foreign affairs without consulting other countries.",
+   "pos": "Noun",
+   "sentence": "As global powers lean toward muscular unilateralism, international peace is threatened.",
+   "synonyms": "Unilateral action, isolationism",
+   "antonyms": "Multilateralism, cooperation"
+  },
+  {
+   "word": "Precipitate",
+   "meaning": "Cause an undesirable event to happen suddenly or unexpectedly.",
+   "pos": "Verb",
+   "sentence": "Such unilateralism frequently precipitates unintended humanitarian crises in the region.",
+   "synonyms": "Trigger, provoke, accelerate",
+   "antonyms": "Prevent, halt, block"
+  },
+  {
+   "word": "Exile",
+   "meaning": "The state of being barred from one's native country, typically for political reasons.",
+   "pos": "Noun",
+   "sentence": "The former prime minister faced an uncertain future after arriving at the border in exile.",
+   "synonyms": "Banishment, deportation, expatriation",
+   "antonyms": "Repatriation, welcoming, integration"
+  },
+  {
+   "word": "Escalation",
+   "meaning": "A rapid increase or a rise in the intensity of a conflict.",
+   "pos": "Noun",
+   "sentence": "The military escalation in Havana Harbor triggered widespread global condemnation.",
+   "synonyms": "Intrusion, intensification, surge",
+   "antonyms": "De-escalation, reduction, calming"
+  },
+  {
+   "word": "Pragmatic",
+   "meaning": "Dealing with things sensibly and realistically based on practical considerations.",
+   "pos": "Adjective",
+   "sentence": "India adopted a pragmatic approach in handling the arrival of the exiled leader.",
+   "synonyms": "Realistic, practical, sensible",
+   "antonyms": "Impractical, idealistic, utopian"
+  },
+  {
+   "word": "Sever",
+   "meaning": "Put an end to a connection or relationship completely.",
+   "pos": "Verb",
+   "sentence": "Cuba chose to sever diplomatic relations with the United States following the strikes.",
+   "synonyms": "Cut off, break off, disconnect",
+   "antonyms": "Connect, unite, forge"
+  },
+  {
+   "word": "Interventionist",
+   "meaning": "Favoring government intervention or interference in economic or political affairs.",
+   "pos": "Adjective",
+   "sentence": "Proponents of the interventionist model believe in proactive military security measures.",
+   "synonyms": "Meddling, active, intrusive",
+   "antonyms": "Non-interventionist, passive, isolated"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-29-q1",
+   "question": "Which country recently launched an attack on Havana Harbor, triggering diplomatic severance?",
+   "options": [
+    "United Kingdom",
+    "United States",
+    "France",
+    "Canada"
+   ],
+   "answer": "B",
+   "explanation": "The United States launched an attack on Havana Harbor, leading Cuba to sever diplomatic relations.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-29-q2",
+   "question": "Who was recently sworn in as the commander-in-chief of the Libyan Arab Armed Forces?",
+   "options": [
+    "Khalifa Haftar",
+    "Saddam Haftar",
+    "Fayez al-Sarraj",
+    "Abdul Hamid Dbeibeh"
+   ],
+   "answer": "B",
+   "explanation": "Saddam Haftar was sworn in as commander-in-chief, succeeding his father Khalifa Haftar.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-29-q3",
+   "question": "At which border crossing did former Bangladeshi prime minister Sheikh Hasina arrive?",
+   "options": [
+    "Benapole",
+    "Petrapole",
+    "Hilli",
+    "Changrabandha"
+   ],
+   "answer": "B",
+   "explanation": "Sheikh Hasina arrived at the Petrapole border crossing in West Bengal, India.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-29-q4",
+   "question": "Which country recently carried out the execution of Satoshi Uematsu and Shozo Nishiyama?",
+   "options": [
+    "Japan",
+    "South Korea",
+    "Singapore",
+    "China"
+   ],
+   "answer": "A",
+   "explanation": "Japan executed Satoshi Uematsu and Shozo Nishiyama for separate murder convictions.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-29-q5",
+   "question": "Under the Indian Constitution, which Article guarantees the right to equality before law?",
+   "options": [
+    "Article 12",
+    "Article 14",
+    "Article 19",
+    "Article 21"
+   ],
+   "answer": "B",
+   "explanation": "Article 14 of the Indian Constitution guarantees equality before law and equal protection of laws.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-29-q6",
+   "question": "What is the capital city of Cuba, which was recently the site of military strikes?",
+   "options": [
+    "Santiago de Cuba",
+    "Camaguey",
+    "Havana",
+    "Holguin"
+   ],
+   "answer": "C",
+   "explanation": "Havana is the capital city of Cuba, where the harbor attacks took place.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-29-q7",
+   "question": "Legal Principle: A sovereign state has the absolute right to deny entry to foreign nationals at its borders. Fact: India denied entry to Sheikh Hasina at the border post. Applying the principle:",
+   "options": [
+    "India acted unlawfully under international treaties.",
+    "India acted within its sovereign right to deny entry.",
+    "India must accept all foreign political leaders unconditionally.",
+    "The border crossing is exempt from sovereign rules."
+   ],
+   "answer": "B",
+   "explanation": "Under the principle, a sovereign state possesses the right to deny entry at its borders.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-29-q8",
+   "question": "Legal Principle: Diplomatic relations can be unilaterally severed by any sovereign nation when national security is invoked. Fact: Cuba severed ties with the US after an attack. Applying the principle:",
+   "options": [
+    "Cuba's action violates international commercial agreements.",
+    "Cuba acted within its sovereign prerogative to sever ties.",
+    "The US can legally force Cuba to maintain embassies.",
+    "Diplomatic ties can only be severed by the United Nations."
+   ],
+   "answer": "B",
+   "explanation": "Sovereign nations retain the inherent right to sever diplomatic ties in response to security threats.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-29-q9",
+   "question": "Choose the closest synonym for the word 'sever' as used in international diplomacy contexts.",
+   "options": [
+    "Establish",
+    "Strengthen",
+    "Disconnect",
+    "Prolong"
+   ],
+   "answer": "C",
+   "explanation": "Sever means to cut off or disconnect completely, matching option C.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-29-q10",
+   "question": "Choose the closest antonym for the word 'pragmatic' as used in statecraft discussions.",
+   "options": [
+    "Practical",
+    "Realistic",
+    "Utopian",
+    "Sensible"
+   ],
+   "answer": "C",
+   "explanation": "Utopian or idealistic is the antonym of pragmatic, which means practical and realistic.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Imperial arrogance: On the U.S. strikes on Cuba",
+   "url": "https://www.thehindu.com/opinion/editorial/imperial-arrogance-on-the-us-strikes-on-cuba/article71865323.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Taken by storm: On Jammu and Kashmir and climate change",
+   "url": "https://www.thehindu.com/opinion/editorial/taken-by-storm-on-jammu-and-kashmir-and-climate-change/article71865301.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Hazardous dive: On safety regulations in mines in India",
+   "url": "https://www.thehindu.com/opinion/editorial/hazardous-dive-on-safety-regulations-in-mines-in-india/article71862106.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "False flag: On the restrictions on OCI cardholders",
+   "url": "https://www.thehindu.com/opinion/editorial/false-flag-on-the-restrictions-on-oci-cardholders/article71862078.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Year of layoffs, stagnant pay for Keralam’s salaried class",
+   "url": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+   "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+   "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Morocco’s Israel ties face public opposition over Gaza war",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "US strikes Cuba live: Havana slams imperial aggression, vows no concessions",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "British couple imprisoned in Iran plead for international help",
+   "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Why did Trump strike Cuba now?",
+   "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Yes Bank rises as Japan's SMFG aims to increase stake",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObEJPNUJWRmxsLTNlSVhJMDhET0lSVUstYlhlNGZJWVMweHpVY0E2RkJOUUZrWUMtRGxScGlsZ2JCcW9CZGliaUdESTZFOG9XZ0t5TVNYUzJEWnZSU21LenRfaktjbXJuekNfN3VsWG9PVGFTM2ppbUhoTGJKNHZfYUx3VG93S3JUeUxkdlYzSGxnOFdEN3VUMzBZRVkzZUl3RWR3?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The United States launches an attack on Havana Harbor in Havana, Cuba, triggering widespread international concern and condemnation. One person is injured in the strikes.",
+  "Cuba severs diplomatic relations with the United States in response to the attacks, plus expelling U.S. personnel and suspending deportation flights.",
+  "Japan executes Satoshi Uematsu, convicted of 19 counts of murder in a 2016 stabbing attack on residents of an assisted living facility in Sagamihara, Kanagawa Prefecture, and Shozo Nishiyama, convicted of murdering a woman during a robbery in 1992. [https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556 (AP))",
+  "Former Bangladeshi prime minister Sheikh Hasina arrives at the Petrapole border crossing in West Bengal, India, addresses the media for the first time since her 2024 ousting, and is denied entry into Bangladesh after waiting at the immigration check post, despite facing a death sentence for her role in the July massacre, and announces she will return to New Delhi.",
+  "Saddam Haftar is sworn in as the commander-in-chief of the Libyan Arab Armed Forces, succeeding his father Khalifa Haftar to become the de facto leader of the Government of National Stability."
+ ]
+}
