@@ -1,0 +1,600 @@
+{
+ "version": 1,
+ "date": "2026-12-31",
+ "summary": "Today's legal and global developments feature crucial shifts across international conflict, environmental trade regulations, and transnational cybercrime. Russia and Ukraine initiated a substantial exchange of 700 prisoners along the Belarus border, showcasing procedural applications of international humanitarian law. In the Americas, unilateral US airstrikes against a Cuban shipyard in Havana raised critical questions regarding executive war prerogatives and international restrictions on the extraterritorial use of armed force. Meanwhile, the European Union's Deforestation Regulation took effect for medium and large businesses, enforcing strict due diligence standards on global supply chains. Lastly, intelligence revelations detailing massive state-sponsored cryptocurrency breaches highlight evolving international cyber threats and regulatory enforcement gaps.",
+ "motivation": "Consistency builds legal brilliance. Today, review UN Charter Articles 2(4) and 51 alongside international conventions on armed conflict, noting how treaty provisions govern state actions.",
+ "stories": [
+  {
+   "id": "2026-12-31-s1",
+   "headline": "Russia and Ukraine Begin Major Prisoner Exchange Along Belarus Border",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Russia and Ukraine carried out a swap of 350 prisoners of war from each side.",
+    "The handover took place along the international border between Belarus and Ukraine.",
+    "This marks the first stage of an intended two-day exchange involving 1,400 combatants in total.",
+    "Such bilateral repatriations represent rare diplomatic breakthroughs amidst active armed hostilities.",
+    "Both parties have intermittently engaged in mediated negotiations to repatriate captured service personnel."
+   ],
+   "why_it_matters": "Understanding prisoner of war exchanges is vital for international humanitarian law topics, particularly the Third Geneva Convention of 1949, tested regularly in CLAT international relations sections.",
+   "static_link": "The Geneva Convention relative to the Treatment of Prisoners of War (Third Geneva Convention, 1949) mandates the humane treatment and repatriation of captives.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  },
+  {
+   "id": "2026-12-31-s2",
+   "headline": "US President Formally Notifies Congress Over Airstrikes on Cuban Facility",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "US President Donald Trump formally informed the US Congress regarding military airstrikes in Cuba.",
+    "The strikes targeted a naval shipyard located in Havana as part of Operation Southern Spear.",
+    "The operation follows an escalating fuel blockade imposed by Washington against the island nation.",
+    "The US administration cited the constitutional duty to safeguard citizens and national security interests.",
+    "The notification relates to statutory war powers oversight between the US executive branch and legislature."
+   ],
+   "why_it_matters": "Highlights principles of separation of powers, executive war prerogatives, and international norms governing state sovereignty and the use of force under the UN Charter.",
+   "static_link": "Article 2(4) of the UN Charter prohibits the threat or use of force against the territorial integrity or political independence of any state, except under self-defence (Article 51).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  },
+  {
+   "id": "2026-12-31-s3",
+   "headline": "EU Deforestation Regulation Takes Effect for Medium and Large Enterprises",
+   "category": "Environment",
+   "region": "International",
+   "notes": [
+    "The European Union's Deforestation Regulation entered into force for medium and large commercial firms.",
+    "The law bans the trade and import of designated agricultural products linked to forest clearing.",
+    "It sets a strict benchmark prohibiting commodities sourced from land deforested after December 31, 2020.",
+    "Regulated commodities encompass primary drivers of global deforestation like timber, cattle, soy, and palm oil.",
+    "Companies must carry out stringent due diligence and trace origin supply chains to prove deforestation-free status."
+   ],
+   "why_it_matters": "International environmental jurisprudence and non-tariff trade barriers significantly impact emerging economies and multilateral trade law under WTO frameworks, which are frequent CLAT topics.",
+   "static_link": "Under the Indian Constitution, Article 48A directs the State to protect and improve the environment and safeguard forests, while Article 51A(g) places a duty on citizens.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  },
+  {
+   "id": "2026-12-31-s4",
+   "headline": "North Korea Allegedly Steals Record Seven Billion Dollars in Cyberattacks",
+   "category": "Sci-Tech",
+   "region": "International",
+   "notes": [
+    "South Korean intelligence reported North Korea amassed approximately 7 billion dollars via crypto hacks in 2026.",
+    "The record sum includes an alleged 6 billion dollar breach targeting cryptocurrency exchange Binance.",
+    "Intelligence officials stated the funds are deployed to bypass international economic sanctions.",
+    "State-sponsored cyber espionage syndicates increasingly focus on decentralized digital asset protocols.",
+    "The scale of illicit crypto acquisition underscores systemic vulnerabilities in global virtual asset infrastructure."
+   ],
+   "why_it_matters": "Financial Action Task Force (FATF) anti-money laundering norms and international sanctions compliance are essential current affairs areas for legal aptitude tests.",
+   "static_link": "In India, virtual digital assets are regulated under the Prevention of Money Laundering Act, 2002 (PMLA), mandating reporting entities to maintain strict KYC standards.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Third Geneva Convention of 1949 specifically governs the rights and protections afforded to Prisoners of War (POWs).",
+   "type": "Static",
+   "topic": "International Humanitarian Law",
+   "verify": false
+  },
+  {
+   "fact": "Article 51 of the United Nations Charter preserves the inherent right of individual or collective self-defence if an armed attack occurs.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "The European Union Deforestation Regulation (EUDR) enforces a cutoff date of December 31, 2020, for determining deforestation-free commodities.",
+   "type": "Dynamic",
+   "topic": "Environmental Law",
+   "verify": false
+  },
+  {
+   "fact": "The Financial Action Task Force (FATF), established in 1989 by the G7, sets global standards to combat money laundering and terror financing.",
+   "type": "Static",
+   "topic": "Global Governance",
+   "verify": false
+  },
+  {
+   "fact": "The United States War Powers Resolution of 1973 requires the US President to notify Congress within 48 hours of deploying military forces into hostilities.",
+   "type": "Static",
+   "topic": "Comparative Constitutional Law",
+   "verify": false
+  },
+  {
+   "fact": "In India, the Information Technology Act of 2000 serves as the primary legislation dealing with cybercrime and electronic commerce.",
+   "type": "Static",
+   "topic": "Cyber Law",
+   "verify": false
+  },
+  {
+   "fact": "A total of 1,400 prisoners of war were scheduled for bilateral exchange between Russia and Ukraine in late December 2026.",
+   "type": "Dynamic",
+   "topic": "Current Affairs",
+   "verify": false
+  },
+  {
+   "fact": "The International Committee of the Red Cross (ICRC), founded in 1863, acts as an independent guardian of international humanitarian law.",
+   "type": "Static",
+   "topic": "International Organisations",
+   "verify": false
+  },
+  {
+   "fact": "Havana is the capital and largest port city of Cuba, situated on the Gulf of Mexico.",
+   "type": "Static",
+   "topic": "World Geography",
+   "verify": false
+  },
+  {
+   "fact": "South Korean intelligence estimated North Korea obtained seven billion US dollars in cryptocurrency through illicit cyber operations in 2026.",
+   "type": "Dynamic",
+   "topic": "Security & Cyber Affairs",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2026-12-31-l1",
+   "question": "Is State Alpha's military strike legally permissible under the stated principle?",
+   "options": [
+    "Yes, because safeguarding a sovereign nation's national security interests justifies military action abroad.",
+    "No, because economic interests alone do not constitute an actual or imminent armed attack permitting unilateral force in self-defence.",
+    "Yes, provided State Alpha formally reported the military action to its own domestic national legislature.",
+    "No, because international law never permits the use of military force under any circumstances whatsoever."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle strictly, unilateral military force is unlawful unless authorized by the UN Security Council or carried out in necessary self-defence against an actual or imminent armed attack. Preemptively protecting broad economic interests without any armed attack from State Beta fails to satisfy the legal condition for self-defence.",
+   "title": "Use of Force and Self-Defence in Public International Law",
+   "area": "International Law",
+   "principle": "Under public international law, the unilateral use of military force by one sovereign state against the territory of another state is unlawful, except when authorized by the United Nations Security Council or carried out strictly in necessary and proportionate self-defence against an imminent or actual armed attack.",
+   "facts": "State Alpha unilaterally launched precision airstrikes against an industrial shipyard in sovereign State Beta. State Alpha claimed the strikes were conducted to preemptively protect its economic interests and maritime shipping routes, though State Beta had neither launched nor prepared any armed attack against State Alpha.",
+   "context": "Relates to Item 1 regarding the US military airstrikes on a shipyard in Havana, Cuba, and the legal limits governing sovereign military action under international norms.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  },
+  {
+   "id": "2026-12-31-l2",
+   "question": "Can AgroGlobal Ltd escape statutory liability by demonstrating it relied in good faith on its supplier's assurances?",
+   "options": [
+    "Yes, because the importer possessed no knowledge of the deforestation and acted in genuine good faith.",
+    "Yes, because liability must be transferred exclusively to the overseas grower who cleared the forest.",
+    "No, because under strict statutory liability, absence of negligent intent or reliance on good faith does not excuse a violation.",
+    "No, unless the importer can prove that the cocoa beans were intended for charitable redistribution rather than sale."
+   ],
+   "answer": "C",
+   "explanation": "The principle establishes strict liability for placing prohibited commodities on the market regardless of intent or good faith. Because the cocoa was conclusively proven to come from land deforested after the cutoff date, AgroGlobal's good-faith reliance on supplier certificates provides no legal defence.",
+   "title": "Strict Statutory Environmental Due Diligence",
+   "area": "Environmental & Commercial Law",
+   "principle": "An importer or commercial trader is strictly liable for penalties if it places on the market regulated agricultural commodities derived from land deforested after a statutory cutoff date, irrespective of whether the trader acted with negligent intent or exercised good faith.",
+   "facts": "AgroGlobal Ltd imported twenty metric tons of cocoa into a jurisdiction with an absolute ban on commodities grown on plots deforested after December 31, 2020. AgroGlobal obtained standard supplier certificates affirming compliance. However, independent forensic satellite auditing subsequently proved the plantation was carved out of virgin forest in mid-2022.",
+   "context": "Directly mirrors the European Union Deforestation Regulation (EUDR) taking effect on December 31, 2026, holding companies strictly liable for deforestation supply chains.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_30"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Green Mandates and Global Trade: The Double-Edged Sword of Deforestation Rules",
+  "passage": [
+   "As the European Union’s landmark deforestation regulation takes full effect for medium and large enterprises, the global trading architecture faces a pivotal test. The policy strictly proscribes the import and domestic sale of core commodities—ranging from soy and palm oil to cocoa and timber—unless companies verify that their supply chains originate from land spared from deforestation after December 2020. Proponents herald this framework as an indispensable leap forward in ecological stewardship, weaponizing market access to stem the catastrophic hemorrhaging of tropical rainforests. By requiring rigorous geospatial tracking and chain-of-custody documentation, Brussels seeks to decouple consumer affluence from distant environmental destruction.",
+   "Yet, beneath this pristine ethical posture lies an uncomfortable geopolitical friction. Critics from developing economies rightly contend that the framework embodies a unilateral, paternalistic imposition that borders on green protectionism. Emerging nations, particularly in Southeast Asia, Latin America, and Africa, argue that such stringent compliance burdens operate as non-tariff trade barriers. Smallholder farmers, who lack the capital, technical literacy, and administrative infrastructure to generate granular satellite mapping data, risk being abruptly severed from lucrative European markets. In punishing poverty alongside environmental degradation, the regulation threatens to exacerbate rural distress across the Global South.",
+   "Furthermore, this unilateral mandate subtly sidesteps the cornerstone principle of modern international environmental law: Common But Differentiated Responsibilities (CBDR). Western industrialized nations amassed their modern wealth through centuries of unrestrained domestic deforestation and carbon emissions. To now penalize developing states for utilizing their natural endowments—without offering proportionate technology transfers or compensatory transition funding—is an exercise in moral asymmetry. If environmental compliance is enforced strictly through punitive trade embargoes rather than cooperative investment, it risks alienating key international partners.",
+   "Ultimately, combating ecological ruin demands genuine global solidarity rather than regulatory extraterritoriality. The European Union must not treat trade access purely as a coercive bludgeon. To make sustainability durable and equitable, the Global North must channel substantial financial aid, digital infrastructure, and institutional capacity to vulnerable agrarian producers. Without meaningful burden-sharing, well-intentioned conservation edicts will merely fracture multilateral cooperation and displace illicit commodity trading toward less scrupulous global markets."
+  ],
+  "central_argument": "While the EU deforestation regulation targets crucial ecological conservation, its unilateral and burdensome trade compliance risks harming developing economies and smallholders unless accompanied by financial and technological support.",
+  "arguments_for": [
+   "It halts the importation of goods tied to tropical habitat destruction and biodiversity loss.",
+   "It forces multinational corporations to ensure traceability and transparency across opaque supply chains.",
+   "It compels consumer markets to take direct responsibility for their ecological footprint."
+  ],
+  "counterpoints": [
+   "It imposes disproportionate compliance costs on vulnerable smallholder farmers in developing nations.",
+   "It breaches the ethical spirit of Common But Differentiated Responsibilities by ignoring historical emissions.",
+   "It acts as a unilateral non-tariff trade barrier that could disrupt multilateral trade relations."
+  ],
+  "tone": "Critically-evaluative",
+  "key_terms": [
+   "Green Protectionism - The use of environmental regulations as disguised barriers to protect domestic markets or disadvantage foreign competitors.",
+   "Common But Differentiated Responsibilities - The environmental law principle that all nations share environmental duties, but developed nations bear greater responsibility due to historical actions.",
+   "Non-Tariff Barrier - A trade restriction, such as a quota, embargo, or technical standard, that impedes imports without levying direct customs duties.",
+   "Extraterritoriality - The application of domestic laws and legal standards beyond a nation's sovereign geographical borders.",
+   "Chain-of-Custody - The chronological and logistical tracking that documents the custody, transfer, and origin of a commodity throughout its lifecycle."
+  ],
+  "questions": [
+   {
+    "id": "2026-12-31-r1",
+    "question": "What is the central idea conveyed by the author in the passage?",
+    "options": [
+     "The EU regulation is completely flawed and should be dismantled immediately by international bodies.",
+     "Environmental preservation must be subordinated to uninterrupted trade flows from agrarian states.",
+     "Unilateral environmental regulations risk inequity unless matched with financial and technological support for developing nations.",
+     "Multinational corporations have successfully eradicated deforestation through voluntary supply chain auditing."
+    ],
+    "answer": "C",
+    "explanation": "The passage argues that while the conservation objective is noble, unilateral mandates harm smallholders unless backed by financial and technical aid."
+   },
+   {
+    "id": "2026-12-31-r2",
+    "question": "Based on the text, what can be inferred about the primary challenge faced by smallholder farmers under the new EU mandate?",
+    "options": [
+     "They are ideologically opposed to preserving tropical rainforests and biodiversity.",
+     "They lack the capital and technological capacity to provide rigorous geospatial verification.",
+     "They cultivate crops that are universally banned from entering international global commerce.",
+     "They face immediate military blockades orchestrated by European naval authorities."
+    ],
+    "answer": "B",
+    "explanation": "The second paragraph explicitly states that smallholders lack capital, technical literacy, and administrative infrastructure for satellite mapping data."
+   },
+   {
+    "id": "2026-12-31-r3",
+    "question": "Which of the following best characterizes the author's tone toward the EU's unilateral regulatory posture?",
+    "options": [
+     "Unreservedly celebratory",
+     "Analytical and skeptical",
+     "Dismissive and cynical",
+     "Passive and indifferent"
+    ],
+    "answer": "B",
+    "explanation": "The author critically weighs the environmental intentions against the negative socioeconomic fallout and unilateral imposition, showing a skeptical, analytical stance."
+   },
+   {
+    "id": "2026-12-31-r4",
+    "question": "In the context of the third paragraph, what does the phrase 'moral asymmetry' most nearly mean?",
+    "options": [
+     "An unfair discrepancy where historically high-polluting nations impose strict ethical burdens on poorer states.",
+     "A complete absence of ethical and legal codes in global environmental governance.",
+     "A disagreement among European nations regarding trade tariffs on manufactured goods.",
+     "The legal equivalence between developing and developed nations under maritime law."
+    ],
+    "answer": "A",
+    "explanation": "'Moral asymmetry' refers to industrialized states penalizing poorer nations for resource use despite having enriched themselves through historical deforestation."
+   },
+   {
+    "id": "2026-12-31-r5",
+    "question": "The author's argument that the regulation could displace illicit trading assumes that:",
+    "options": [
+     "Alternative international markets exist that do not enforce strict deforestation compliance.",
+     "Every country in the world will soon replicate the European Union's regulatory model.",
+     "Smallholder farmers will refuse to sell their goods outside European jurisdictions.",
+     "The World Trade Organization has officially banned bilateral agricultural contracts."
+    ],
+    "answer": "A",
+    "explanation": "For trade to be displaced to 'less scrupulous global markets', such alternative buyers with lower regulatory standards must exist."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Proscribe",
+   "meaning": "To officially forbid or prohibit something by law.",
+   "pos": "Verb",
+   "sentence": "The European Union's new environmental rules proscribe the importation of commodities grown on newly deforested land.",
+   "synonyms": "ban, forbid, prohibit, outlaw",
+   "antonyms": "permit, allow, authorize, endorse"
+  },
+  {
+   "word": "Stewardship",
+   "meaning": "The responsible overseeing and protection of resources entrusted to one's care.",
+   "pos": "Noun",
+   "sentence": "True planetary stewardship requires multilateral cooperation rather than unilateral economic coercion.",
+   "synonyms": "custodianship, conservation, guardianship, management",
+   "antonyms": "neglect, squandering, destruction, negligence"
+  },
+  {
+   "word": "Paternalistic",
+   "meaning": "Restricting the freedom and responsibilities of subordinates or others in what is claimed to be their best interest.",
+   "pos": "Adjective",
+   "sentence": "Developing nations criticized the unilateral trade conditions as paternalistic interference in their economic growth.",
+   "synonyms": "condescending, patronizing, intrusive, authoritarian",
+   "antonyms": "egalitarian, empowering, non-interfering, permissive"
+  },
+  {
+   "word": "Asymmetry",
+   "meaning": "A lack of equality, balance, or equivalence between two opposing sides.",
+   "pos": "Noun",
+   "sentence": "The geopolitical asymmetry between wealthy consumer states and low-income agrarian economies often stymies climate negotiations.",
+   "synonyms": "imbalance, disparity, inequality, disproportion",
+   "antonyms": "symmetry, balance, equilibrium, parity"
+  },
+  {
+   "word": "Extraterritoriality",
+   "meaning": "The state or condition of extending legal authority and domestic statutes beyond one's own national boundaries.",
+   "pos": "Noun",
+   "sentence": "The extraterritoriality of Western trade laws has led to frequent friction with Asian and Latin American exporters.",
+   "synonyms": "extraterritorial jurisdiction, outreach, external reach",
+   "antonyms": "territorial limitation, domestic jurisdiction"
+  },
+  {
+   "word": "Coercive",
+   "meaning": "Relating to or using force, intimidation, or threats to achieve compliance.",
+   "pos": "Adjective",
+   "sentence": "Trade measures perceived as coercive often provoke retaliatory tariffs instead of genuine environmental reform.",
+   "synonyms": "compulsory, forceful, intimidating, browbeating",
+   "antonyms": "persuasive, voluntary, consensual, cooperative"
+  },
+  {
+   "word": "Granular",
+   "meaning": "Characterized by a high level of fine, specific detail.",
+   "pos": "Adjective",
+   "sentence": "Suppliers must now furnish granular satellite imagery detailing the geographical coordinates of every harvest.",
+   "synonyms": "detailed, minute, precise, specific",
+   "antonyms": "broad, generalized, imprecise, vague"
+  },
+  {
+   "word": "Scrupulous",
+   "meaning": "Diligent, thorough, and attentive to moral integrity or fine details.",
+   "pos": "Adjective",
+   "sentence": "Without global enforcement, uncertified commodities will simply move toward less scrupulous buyers.",
+   "synonyms": "meticulous, principled, conscientious, upright",
+   "antonyms": "unscrupulous, careless, dishonest, negligent"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2026-12-31-q1",
+   "question": "Under the EU deforestation regulation taking effect for larger companies, commodities from land deforested after which date are prohibited?",
+   "options": [
+    "December 31, 2020",
+    "January 1, 2022",
+    "December 31, 2024",
+    "June 30, 2025"
+   ],
+   "answer": "A",
+   "explanation": "The EU's deforestation regulation prohibits trade in specified commodities sourced from land deforested after December 31, 2020.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-31-q2",
+   "question": "Which two warring nations recently carried out an exchange of 350 prisoners of war each along the Belarus border?",
+   "options": [
+    "Armenia and Azerbaijan",
+    "Russia and Ukraine",
+    "Sudan and South Sudan",
+    "Israel and Lebanon"
+   ],
+   "answer": "B",
+   "explanation": "Russia and Ukraine exchanged 350 prisoners of war each along the Belarus-Ukraine border as part of a larger planned exchange.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-31-q3",
+   "question": "According to reports by South Korean intelligence, which country obtained $7 billion via cyberattacks against foreign firms in 2026?",
+   "options": [
+    "Iran",
+    "Russia",
+    "North Korea",
+    "Syria"
+   ],
+   "answer": "C",
+   "explanation": "South Korean intelligence reported that North Korea accumulated $7 billion via cryptocurrency cyberattacks, including Binance, to bypass sanctions.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-31-q4",
+   "question": "In December 2026, the United States launched airstrikes targeting a naval shipyard located in which foreign capital?",
+   "options": [
+    "Caracas",
+    "Managua",
+    "Tehran",
+    "Havana"
+   ],
+   "answer": "D",
+   "explanation": "US military airstrikes struck a naval shipyard in Havana, Cuba, under executive orders formally reported to Congress.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-31-q5",
+   "question": "The international legal status and protection of Prisoners of War (POWs) is primarily governed by which landmark international instrument?",
+   "options": [
+    "Third Geneva Convention of 1949",
+    "Kyoto Protocol of 1997",
+    "Rome Statute of 1998",
+    "Vienna Convention of 1969"
+   ],
+   "answer": "A",
+   "explanation": "The Third Geneva Convention of 1949 establishes the international legal protections, humane treatment, and rights of prisoners of war.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2026-12-31-q6",
+   "question": "Under the Indian Constitution, which Article empowers Parliament to make laws implementing international treaties and agreements?",
+   "options": [
+    "Article 245",
+    "Article 253",
+    "Article 356",
+    "Article 370"
+   ],
+   "answer": "B",
+   "explanation": "Article 253 gives Parliament exclusive power to make any law for the whole or any part of India to implement international treaties or agreements.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-31-q7",
+   "question": "Principle: Sovereign states have inherent rights of self-defense only if an armed attack occurs, unless authorized by the UN Security Council.\n\nFact: State A strikes a naval facility in State B without UN authorization, citing long-term economic instability. Is the strike legally justified?",
+   "options": [
+    "Yes, economic instability is equivalent to an ongoing armed attack under all circumstances.",
+    "Yes, sovereign nations possess unconstrained authority to strike foreign bases anytime.",
+    "No, self-defense requires an armed attack or UN Security Council authorization.",
+    "No, because naval shipyards are completely immune from wartime attacks."
+   ],
+   "answer": "C",
+   "explanation": "Applying the principle strictly, lawful self-defense necessitates an armed attack or explicit authorization from the UN Security Council.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2026-12-31-q8",
+   "question": "Principle: A regulation is discriminatory if it treats identical commodities differently based solely on country of origin without environmental justification.\n\nFact: Country X bans coffee from Country Y due to verified recent deforestation, but permits zero-deforestation coffee from Country Z. Is Country X's act discriminatory?",
+   "options": [
+    "Yes, because Country X must treat all foreign agricultural exporters uniformly regardless of facts.",
+    "No, because the distinction is based on verified deforestation criteria, not origin alone.",
+    "Yes, because coffee is an essential food staple exempt from international scrutiny.",
+    "No, because sovereign countries can ban imports arbitrarily without justification."
+   ],
+   "answer": "B",
+   "explanation": "The principle defines discrimination as differing treatment based solely on origin; here, the distinction rests on objective environmental verification.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-31-q9",
+   "question": "Choose the word most SIMILAR in meaning to 'proscribe' as used in international legal and regulatory texts:",
+   "options": [
+    "Interdict",
+    "Sanction",
+    "Mandate",
+    "Recommend"
+   ],
+   "answer": "A",
+   "explanation": "'Proscribe' means to prohibit or outlaw officially; 'interdict' is an exact synonym denoting authoritative prohibition.",
+   "section": "English",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2026-12-31-q10",
+   "question": "Choose the word most OPPOSITE in meaning to 'scrupulous' as used in regulatory governance:",
+   "options": [
+    "Meticulous",
+    "Punctilious",
+    "Conscientious",
+    "Derelict"
+   ],
+   "answer": "D",
+   "explanation": "'Scrupulous' implies rigorous moral or procedural care; 'derelict' means shameful neglect of duty or principles.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+   "url": "https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Chill and fog: On the winter session of Parliament",
+   "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Back from the border: on Sheikh Hasina’s bid to return to Bangladesh",
+   "url": "https://www.thehindu.com/opinion/editorial/back-from-the-border-on-sheikh-hasinas-bid-to-return-to-bangladesh/article71869020.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Coming of age: on the three GST amendment Bills",
+   "url": "https://www.thehindu.com/opinion/editorial/coming-of-age-on-the-three-gst-amendment-bills/article71869041.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
+   "url": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+   "url": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
+   "url": "https://www.thehindu.com/news/national/karnataka/congress-coordination-panel-managing-power-equations-preparing-for-2028-polls/article71872474.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Modi writes to Jayakumar’s wife offering condolence",
+   "url": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Israeli president condemns racism after attacks on Palestinian citizens",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "How are Cubans reacting to the US attack on Havana?",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+   "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "EXCLUSIVE: India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHJfTTlVbzFzRXJhN1dWVm1UVGd3enN4MVpFWlE0SUVjTmZCQTFfMDhfWlktUW9wT3R5MjNFTVRldVc5LXVfQnV5NVlZTjljRTE3b1Q1QXo3QkhBTXlNeWZCSkZGSEg4WTY2SWNrX3gwTFVkQ3I1aHBobWxsNmdpXzhFa2ZkcksydmkycHJ1RENWbkhkRldnS0JySHotT3JNcTFIbExPT09pVnktSktGZ0NSWG84Vmd3ZmJBa3FtNC0?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "World shares stay down after hawkish Fed minutes, oil drops",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Jio Financial Services reports cyber incident at payments bank unit",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV3JXdkJHcmhXTlRzM0RBMGxtNzlEYU00czA5SkhQa3Q4bmZHRzFfTVlCaGl6WjMzbmNXSWtnUnFrLXp0TWhxR3owQl9lTDh3YnQ0cm9jR1M2TnB1MGFudE81VkNtQmwxbTc1MlE2Nk5aa2JGSFl1S2NkY2UwM0VaLXFMTDdQYjZxYmtIWWtvZ1Q3Q1ZORXJDeVRmUEVrMzlvWXNuTmJ6eG5BQmJEaThfeUJVQ2V0QVFod3lKQkh5azVnQQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5"
+  }
+ ],
+ "source_titles": [
+  "Russia and Ukraine exchange 350 prisoners of war each along the Belarus–Ukraine border, completing the first stage of a two-day exchange involving a total of 1,400 prisoners.",
+  "Donald Trump has formally notified the Congress of the United States government of his military action in Cuba, calling airstrikes on a naval shipyard in Havana \"consistent with my responsibility to protect Americans and the United States' interests both at home and abroad and in furtherance of the United States' national security\".",
+  "The European Union's regulation on deforestation takes effect for large and medium-sized companies, prohibiting trade in specified commodities sourced from land deforested after December 31, 2020.",
+  "The South Korean intelligence service reports that North Korea obtained an unprecedented US$7 billion in cryptocurrency through cyberattacks against foreign companies in 2026, including the alleged theft of $6 billion from Binance, to circumvent international sanctions."
+ ]
+}
