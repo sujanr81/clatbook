@@ -1,0 +1,548 @@
+{
+ "version": 1,
+ "date": "2027-01-01",
+ "summary": "Today's current affairs cover critical developments across international security, economics, and natural disasters. In international news, the deployment of naval mines by Houthi forces in the southern Red Sea poses severe threats to global shipping lanes and maritime commerce. In regional economic updates, Bangladesh Bank has ordered the historic liquidation of Padma Bank after an astounding 89 percent of its loans defaulted. Domestically, a massive avalanche in Gurez, Jammu and Kashmir, tragically claimed dozens of lives while rescue operations continue amidst harsh conditions. Aspirants should focus on maritime laws, central banking regulations, and disaster management frameworks for CLAT preparation.",
+ "motivation": "Keep pushing forward with unwavering focus; every single mock test brings you closer to your dream National Law University. Study Tip: Practice summarizing lengthy editorial paragraphs into five crisp key points daily.",
+ "stories": [
+  {
+   "id": "2027-01-01-s1",
+   "headline": "Houthis Deploy Naval Mines in Southern Red Sea",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Item 0: The Saudi-led coalition and Yemen government revealed that Houthi forces have begun laying naval mines in the southern Red Sea.",
+    "Item 0: Coalition naval forces successfully intercepted and disarmed 26 naval mines along critical international shipping routes.",
+    "Item 0: Additionally, the Yemeni Navy discovered four more mines that had washed ashore in the Midi district.",
+    "Item 0: These explosive devices pose a grave hazard to commercial vessel transit, global trade supply chains, and crew safety.",
+    "Item 0: The Red Sea crisis continues to escalate, threatening maritime security in one of the world's most vital commercial corridors."
+   ],
+   "why_it_matters": "Crucial for CLAT questions on international law of the sea, maritime security, freedom of navigation, and Middle Eastern geopolitics.",
+   "static_link": "United Nations Convention on the Law of the Sea (UNCLOS) and the strategic importance of the Bab-el-Mandeb strait.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+   }
+  },
+  {
+   "id": "2027-01-01-s2",
+   "headline": "Bangladesh Bank Orders Liquidation of Padma Bank",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "Item 1: Bangladesh Bank announced the formal liquidation of Padma Bank following an unprecedented crisis of bad loans.",
+    "Item 1: Approximately 89 percent of the total loans disbursed by the commercial bank had defaulted, triggering insolvency.",
+    "Item 1: This marks a historic milestone as the very first closure of a commercial bank in the history of Bangladesh.",
+    "Item 1: Central banking regulators intervened to protect financial stability and address deep-seated asset quality problems.",
+    "Item 1: The collapse highlights systemic vulnerabilities within South Asian banking sectors and non-performing asset pressures."
+   ],
+   "why_it_matters": "Important for CLAT economics and current affairs sections covering central banking, financial regulation, and regional economies.",
+   "static_link": "Role of Central Banks in regulating commercial banking institutions and managing non-performing assets (NPAs).",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+   }
+  },
+  {
+   "id": "2027-01-01-s3",
+   "headline": "Tragic Gurez Avalanche Claims Dozens of Lives in J&K",
+   "category": "Environment",
+   "region": "India",
+   "notes": [
+    "Item 2: A devastating avalanche struck the Gurez region in Jammu and Kashmir, resulting in at least 65 fatalities.",
+    "Item 2: Dozens of local residents and travelers remain reported missing as rescue teams navigate extreme weather conditions.",
+    "Item 2: Search and rescue operations have been severely hampered by heavy snow, blocked roads, and freezing temperatures.",
+    "Item 2: Authorities and disaster response forces are working relentlessly to locate survivors trapped under snow debris.",
+    "Item 2: The disaster underscores the severe winter vulnerabilities and climate challenges faced by high-altitude Himalayan regions."
+   ],
+   "why_it_matters": "Relevant for questions on disaster management frameworks in India, national geography, and climate-induced tragedies.",
+   "static_link": "National Disaster Management Authority (NDMA) guidelines and geography of the Himalayan mountain ranges.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "The Red Sea is connected to the Mediterranean Sea via the Suez Canal, forming a critical trade corridor for global shipping.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Bangladesh Bank is the central bank and apex regulatory authority of Bangladesh, established shortly after independence.",
+   "type": "Static",
+   "topic": "Banking",
+   "verify": false
+  },
+  {
+   "fact": "Gurez Valley is situated in the high Himalayas along the Line of Control in the northern part of Jammu and Kashmir.",
+   "type": "Static",
+   "topic": "Indian Geography",
+   "verify": false
+  },
+  {
+   "fact": "The United Nations Convention on the Law of the Sea (UNCLOS) defines the rights and responsibilities of nations regarding world oceans.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "Padma Bank liquidation marks the first instance of a commercial bank closure in Bangladesh due to extreme loan defaults.",
+   "type": "Dynamic",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Bab-el-Mandeb is a strait connecting the Red Sea to the Gulf of Aden in the Indian Ocean, vital for international maritime transit.",
+   "type": "Static",
+   "topic": "International Relations",
+   "verify": false
+  },
+  {
+   "fact": "The National Disaster Management Act in India was enacted in the year 2005 to establish institutional mechanisms for disaster mitigation.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "Non-Performing Assets (NPAs) refer to loans or advances that are in default or arrears for a prolonged period, typically 90 days.",
+   "type": "Static",
+   "topic": "Economics",
+   "verify": false
+  },
+  {
+   "fact": "An avalanche is a rapid flow of snow down a slope, typically triggered by a sudden overload or structural weakness in the snowpack.",
+   "type": "Static",
+   "topic": "Environment",
+   "verify": false
+  },
+  {
+   "fact": "The capital city of Bangladesh is Dhaka, which also serves as the headquarters for the nation's major financial institutions.",
+   "type": "Static",
+   "topic": "World Capitals",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2027-01-01-l1",
+   "question": "Will Oceanic Shipping Ltd succeed in establishing liability against the militant group under the law of torts?",
+   "options": [
+    "No, because naval warfare activities and militant actions enjoy absolute sovereign immunity from civil tort suits.",
+    "Yes, because placing unchartered explosive mines along public commercial routes constitutes a clear breach of duty resulting in actionable damage.",
+    "No, because shipping companies assume all risks of navigating international waters regardless of man-made hazards.",
+    "Yes, but only if the United Nations Security Council formally passes a resolution recognizing the shipping company's damages."
+   ],
+   "answer": "B",
+   "explanation": "Applying the principle, the group recklessly created a hidden artificial hazard along a public transit route, causing direct material damage. Therefore, liability for negligence and public nuisance is established.",
+   "title": "Maritime Endangerment and Tortious Negligence",
+   "area": "Law of Torts",
+   "principle": "Any person or entity that intentionally or recklessly creates a hidden artificial hazard along a known public transit route, thereby causing direct material damage or impeding lawful navigation, is liable for public nuisance and civil tortious negligence.",
+   "facts": "A rebel militant group deployed unregistered naval explosive mines across international commercial shipping lanes in the southern Red Sea without warning. A commercial cargo vessel operated by Oceanic Shipping Ltd struck a drifting mine, suffering severe hull damage and loss of cargo. Oceanic Shipping Ltd sued the faction leaders for maritime tort and public nuisance.",
+   "context": "Based on Item 0 regarding Houthi naval mine deployments in the southern Red Sea threatening international shipping routes.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+   }
+  },
+  {
+   "id": "2027-01-01-l2",
+   "question": "Is the central bank's order to liquidate Alpha Commercial Bank legally defensible under banking governance norms?",
+   "options": [
+    "No, because shareholders must unanimously approve any corporate winding-up petition regardless of default rates.",
+    "Yes, because central banking regulators have statutory powers to liquidate insolvent institutions burdened by massive loan defaults to protect the financial system.",
+    "No, because commercial banks can never be liquidated by central authorities once they receive a government charter.",
+    "Yes, but only if the Supreme Court of the country directly administers the bank's daily lending operations for a year."
+   ],
+   "answer": "B",
+   "explanation": "The principle states that central banks can order compulsory liquidation when non-performing loans cross insolvency thresholds. With an 89% default rate, Apex Bank acted well within its statutory powers.",
+   "title": "Central Banking Regulatory Authority and Liquidation",
+   "area": "Banking Law",
+   "principle": "A national central bank possesses statutory authority to order the compulsory liquidation of a commercial banking institution when non-performing loans exceed critical insolvency thresholds, provided due regulatory procedure is followed.",
+   "facts": "Apex Bank, the central regulatory authority of a nation, discovered that Alpha Commercial Bank had accumulated a staggering 89% default rate on its loan portfolio, rendering it entirely insolvent. Despite protests from a section of shareholders, Apex Bank issued an immediate executive order directing the complete liquidation of Alpha Commercial Bank to safeguard national financial stability.",
+   "context": "Based on Item 1 regarding Bangladesh Bank ordering the liquidation of Padma Bank due to massive loan defaults.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_31"
+   }
+  }
+ ],
+ "reading": {
+  "title": "Navigating Economic Frailty and Financial Insolvency: The Closure of Padma Bank",
+  "passage": [
+   "The recent decision by Bangladesh Bank to liquidate Padma Bank following an alarming default rate of approximately 89 percent marks a historic and sobering moment for the nation's financial sector. As the very first commercial bank closure in the country's history, this action highlights the deep systemic vulnerabilities that can plague emerging economies when regulatory oversight fails to keep pace with aggressive lending practices. For decades, financial institutions have operated under the implicit assumption that systemic banks are too big to fail, often leading to moral hazard where risky loans are disbursed without adequate collateral or rigorous credit appraisal.",
+   "On one hand, supporters of this decisive liquidation argue that letting a chronically insolvent bank die is essential for maintaining market discipline. Proponents assert that propping up dead institutions using public funds creates a dangerous precedent, rewarding poor management and punishing prudent savers. By enforcing strict insolvency rules, the central bank sends a strong signal to the entire banking industry that non-performing assets cannot be ignored indefinitely. This shock therapy, painful as it is, aims to purge toxic debt from the system and restore long-term confidence among international investors who monitor governance standards closely.",
+   "Conversely, critics and depositors express profound apprehension regarding the immediate fallout of such an abrupt shutdown. When a commercial bank collapses, ordinary citizens bear the brunt of the crisis, facing frozen savings and immense anxiety over the recovery of their hard-earned money. Furthermore, detractors warn that a lack of robust deposit insurance schemes can trigger widespread panic, leading to contagion effects where healthy institutions experience sudden bank runs. Critics contend that a structured merger or a carefully managed bailout might have protected retail customers better while restructuring the underlying bad loans over a longer horizon.",
+   "Ultimately, the Padma Bank liquidation serves as a critical wake-up call for regulators across South Asia. It underscores the delicate balance central banks must maintain between enforcing strict market discipline and safeguarding systemic stability. As developing nations strive for rapid economic growth, strengthening risk management frameworks and insulating financial institutions from political interference must remain paramount priorities to prevent future economic catastrophes."
+  ],
+  "central_argument": "The liquidation of Padma Bank due to massive defaults is a necessary yet painful step to enforce market discipline, highlighting the urgent need for stringent banking regulations.",
+  "arguments_for": [
+   "1. Ends the moral hazard of using public money to rescue poorly managed banks.",
+   "2. Purges toxic non-performing assets from the national financial system.",
+   "3. Sends a strong deterrent signal to other financial institutions regarding risk management."
+  ],
+  "counterpoints": [
+   "1. Ordinary depositors face severe distress and immediate loss of access to savings.",
+   "2. Sudden closures risk triggering contagion effects and widespread bank runs.",
+   "3. A structured merger could have protected retail customers better than liquidation."
+  ],
+  "tone": "Pragmatic",
+  "key_terms": [
+   "Liquidation - The process of bringing a business to an end and distributing its assets to claimants.",
+   "Default - Failure to repay a loan or interest on due date.",
+   "Contagion - The spread of economic crisis from one institution to another.",
+   "Moral hazard - Increased willingness to take risks when insured against consequences."
+  ],
+  "questions": [
+   {
+    "id": "2027-01-01-r1",
+    "question": "What is the primary argument presented in the passage regarding the Padma Bank liquidation?",
+    "options": [
+     "It is a catastrophic mistake that will destroy the economy.",
+     "It is a necessary step to enforce market discipline despite being painful.",
+     "It was entirely motivated by political interference.",
+     "It proves that commercial banks should never lend money."
+    ],
+    "answer": "B",
+    "explanation": "The passage argues that liquidation is a necessary step to purge toxic debt and enforce discipline, even though it causes pain."
+   },
+   {
+    "id": "2027-01-01-r2",
+    "question": "Which of the following can be inferred about the state of Padma Bank before its liquidation?",
+    "options": [
+     "It had exceptional asset quality and high profits.",
+     "It was heavily burdened by non-performing loans and financial insolvency.",
+     "It was the largest bank in South Asia.",
+     "It had strong backing from international depositors."
+    ],
+    "answer": "B",
+    "explanation": "The text notes an 89 percent default rate and describes it as chronically insolvent and burdened with toxic debt."
+   },
+   {
+    "id": "2027-01-01-r3",
+    "question": "What is the overall tone of the author towards the central bank's action?",
+    "options": [
+     "Farcical",
+     "Pragmatic",
+     "Soothesome",
+     "Indifferent"
+    ],
+    "answer": "B",
+    "explanation": "The author weighs both sides objectively while acknowledging the necessity and painful fallout, matching a pragmatic tone."
+   },
+   {
+    "id": "2027-01-01-r4",
+    "question": "In the context of the passage, what does the word 'contagion' imply?",
+    "options": [
+     "A medical viral infection spreading in hospitals",
+     "The rapid spread of financial panic and bank runs to other institutions",
+     "An international trade embargo",
+     "A legal dispute between shareholders"
+    ],
+    "answer": "B",
+    "explanation": "Contagion in finance refers to panic spreading from one failing institution to healthy ones, causing widespread runs."
+   },
+   {
+    "id": "2027-01-01-r5",
+    "question": "Which of the following is an underlying assumption made by critics of the liquidation?",
+    "options": [
+     "Central banks should never interfere in commercial banking.",
+     "Protecting retail depositors and preventing panic is more important than pure market discipline.",
+     "All banks have default rates of 89 percent.",
+     "Mergers always fail to resolve financial crises."
+    ],
+    "answer": "B",
+    "explanation": "Critics argue that ordinary customers face severe distress and advocate for structured protection, assuming depositor safety is paramount."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Liquidation",
+   "meaning": "Winding up a company's affairs and dissolving it by selling assets.",
+   "pos": "Noun",
+   "sentence": "The central bank announced the liquidation of Padma Bank following massive loan defaults.",
+   "synonyms": "Winding up, dissolution, closure",
+   "antonyms": "Establishment, formation, continuation"
+  },
+  {
+   "word": "Insolvent",
+   "meaning": "Unable to pay debts owed.",
+   "pos": "Adjective",
+   "sentence": "Due to skyrocketing defaults, the commercial institution was declared insolvent.",
+   "synonyms": "Bankrupt, ruined, broke",
+   "antonyms": "Solvent, wealthy, prosperous"
+  },
+  {
+   "word": "Contagion",
+   "meaning": "The spreading of a harmful idea or practice, such as financial panic.",
+   "pos": "Noun",
+   "sentence": "Regulators worked swiftly to prevent financial contagion across other lenders.",
+   "synonyms": "Spread, transmission, diffusion",
+   "antonyms": "Containment, isolation"
+  },
+  {
+   "word": "Prudent",
+   "meaning": "Acting with or showing care for the future.",
+   "pos": "Adjective",
+   "sentence": "Prudent savers demand strict oversight from financial regulators.",
+   "synonyms": "Wise, judicious, careful",
+   "antonyms": "Imprudent, reckless, foolish"
+  },
+  {
+   "word": "Appraisal",
+   "meaning": "An act of assessing something or someone.",
+   "pos": "Noun",
+   "sentence": "The bank failed to conduct a rigorous credit appraisal before disbursing loans.",
+   "synonyms": "Assessment, evaluation, estimation",
+   "antonyms": "Neglect, ignorance"
+  },
+  {
+   "word": "Apprehension",
+   "meaning": "Anxiety or fear that something bad will happen.",
+   "pos": "Noun",
+   "sentence": "Depositors expressed deep apprehension regarding their frozen savings.",
+   "synonyms": "Anxiety, dread, misgiving",
+   "antonyms": "Confidence, calmness, assurance"
+  },
+  {
+   "word": "Paramount",
+   "meaning": "More important than anything else; supreme.",
+   "pos": "Adjective",
+   "sentence": "Safeguarding financial stability remains paramount for developing nations.",
+   "synonyms": "Supreme, primary, chief",
+   "antonyms": "Secondary, minor, trivial"
+  },
+  {
+   "word": "Detractor",
+   "meaning": "A person who disparages someone or something.",
+   "pos": "Noun",
+   "sentence": "Detractors argued that a government bailout would have been preferable.",
+   "synonyms": "Critic, disparager, denigrator",
+   "antonyms": "Supporter, proponent, admirer"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2027-01-01-q1",
+   "question": "Which bank recently announced its liquidation following massive loan defaults in Bangladesh?",
+   "options": [
+    "Padma Bank",
+    "Sonali Bank",
+    "Brac Bank",
+    "Mutual Trust Bank"
+   ],
+   "answer": "A",
+   "explanation": "Bangladesh Bank announced the liquidation of Padma Bank after about 89% of its loans defaulted.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-01-q2",
+   "question": "In which region of India did a massive avalanche recently cause dozens of fatalities?",
+   "options": [
+    "Shimla, Himachal Pradesh",
+    "Gurez, Jammu and Kashmir",
+    "Tawang, Arunachal Pradesh",
+    "Leh, Ladakh"
+   ],
+   "answer": "B",
+   "explanation": "A devastating avalanche struck Gurez in Jammu and Kashmir, resulting in at least 65 deaths.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-01-q3",
+   "question": "Naval forces recently disarmed marine mines along international shipping routes in which body of water?",
+   "options": [
+    "Persian Gulf",
+    "Southern Red Sea",
+    "Strait of Malacca",
+    "Gulf of Oman"
+   ],
+   "answer": "B",
+   "explanation": "The Saudi-led coalition disarmed naval mines laid by Houthis in the southern Red Sea.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-01-q4",
+   "question": "What percentage of loans defaulted at Padma Bank leading to its historic liquidation?",
+   "options": [
+    "Approximately 50%",
+    "Approximately 75%",
+    "Approximately 89%",
+    "Approximately 95%"
+   ],
+   "answer": "C",
+   "explanation": "Roughly 89% of Padma Bank's loans defaulted, prompting the first commercial bank liquidation in Bangladesh.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-01-q5",
+   "question": "Which constitutional body or entity acts as India's central banking institution?",
+   "options": [
+    "State Bank of India",
+    "Reserve Bank of India",
+    "Securities and Exchange Board",
+    "Ministry of Finance"
+   ],
+   "answer": "B",
+   "explanation": "The Reserve Bank of India (RBI) is India's central bank established under the RBI Act, 1934.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-01-q6",
+   "question": "What is the capital city of Bangladesh, where Bangladesh Bank is headquartered?",
+   "options": [
+    "Chittagong",
+    "Sylhet",
+    "Dhaka",
+    "Rajshahi"
+   ],
+   "answer": "C",
+   "explanation": "Dhaka is the capital and financial hub of Bangladesh, housing the central bank headquarters.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-01-q7",
+   "question": "Legal Principle: A contract is void if its performance becomes impossible due to an unforeseen event. Fact: A bank is liquidated by regulatory order. Is the bank liable for unperformed future loan contracts?",
+   "options": [
+    "Yes, liquidation does not affect contracts.",
+    "No, regulatory liquidation legally terminates ongoing commercial operations.",
+    "Yes, depositors must pay penalties.",
+    "No, only if the Supreme Court orders it."
+   ],
+   "answer": "B",
+   "explanation": "When a bank undergoes statutory liquidation, its operations wind down and executory contracts are terminated.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2027-01-01-q8",
+   "question": "Legal Principle: Directors of a company owe a fiduciary duty to act in good faith. Fact: Directors knowingly approve loans with an 89% default risk. Can they be held liable for breach?",
+   "options": [
+    "No, business decisions are immune from scrutiny.",
+    "Yes, reckless lending violating prudent norms constitutes a breach of duty.",
+    "No, only shareholders face liability.",
+    "Yes, but only if criminal fraud is proven in international court."
+   ],
+   "answer": "B",
+   "explanation": "Directors must act with care and diligence; reckless disregard of default risks breaches fiduciary duty.",
+   "section": "Legal",
+   "difficulty": "Hard"
+  },
+  {
+   "id": "2027-01-01-q9",
+   "question": "Choose the word most nearly OPPOSITE in meaning to 'Insolvent'.",
+   "options": [
+    "Bankrupt",
+    "Indigent",
+    "Solvent",
+    "Destitute"
+   ],
+   "answer": "C",
+   "explanation": "Solvent means having enough money to pay debts, making it the direct antonym of insolvent.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-01-q10",
+   "question": "Choose the word that best defines 'Contagion' in an economic context.",
+   "options": [
+    "Healing process",
+    "Spreading financial crisis",
+    "Monetary policy expansion",
+    "Tax reduction"
+   ],
+   "answer": "B",
+   "explanation": "Economic contagion refers to the spread of financial shocks or panics across markets or institutions.",
+   "section": "English",
+   "difficulty": "Medium"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "A test of transparency: on the Delimitation Commission",
+   "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Inadequate signals: on industrial production data for November 2026",
+   "url": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Caught in drought: On Tamil Nadu’s declaration of Statewide drought",
+   "url": "https://www.thehindu.com/opinion/editorial/caught-in-drought-on-tamil-nadus-declaration-of-statewide-drought/article71873190.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Chill and fog: On the winter session of Parliament",
+   "url": "https://www.thehindu.com/opinion/editorial/chill-and-fog-on-the-winter-session-of-parliament/article71873171.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Oocyte racket: lookout circular issued against Kalvakuntla Shailima",
+   "url": "https://www.thehindu.com/news/national/telangana/oocyte-racket-lookout-circular-issued-against-kalvakuntla-shailima/article71877607.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Thane Crime Branch arrests ATM fraud accused who targeted people aged above 50; over 25 cases solved",
+   "url": "https://www.thehindu.com/news/national/maharashtra/thane-crime-branch-arrests-atm-fraud-accused-who-targeted-people-aged-above-50-over-25-cases-solved/article71877442.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Bihar to install one lakh biogas plants",
+   "url": "https://www.thehindu.com/news/national/bihar/bihar-to-install-one-lakh-biogas-plants/article71876623.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "New Year celebrations LIVE: India rings in 2027",
+   "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+   "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Lula excludes former environment minister from new cabinet",
+   "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+   "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+   "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
+  }
+ ],
+ "source_titles": [
+  "The Saudi-led coalition and Yemen's internationally-recognized government announce that the Houthis have started laying naval mines in the southern Red Sea. The coalition's naval forces disarmed 26 mines along international shipping routes, and the Yemeni Navy found four mines washed ashore in the Midi district.",
+  "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
+  "At least 65 people are killed and dozens are reported missing after an avalanche struck in the past days in Gurez, Jammu and Kashmir, India."
+ ]
+}
