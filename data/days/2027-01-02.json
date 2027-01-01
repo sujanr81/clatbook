@@ -1,0 +1,663 @@
+{
+ "version": 1,
+ "date": "2027-01-02",
+ "summary": "Today's developments spotlight major legal, economic, and geopolitical shifts. The UK brought the landmark Tobacco and Vapes Act 2026 into force, pioneering a generational prohibition on tobacco sales for anyone born in 2009 or later. In global commerce, a Chinese court officially declared Evergrande's core developer Hengda Real Estate bankrupt, marking a critical stage in China's protracted property debt crisis. In intellectual property, Public Domain Day 2027 unlocked historic cultural works, including classic 1931 horror films and iconic characters like Pluto and Babar. Meanwhile, escalating hostilities shook the Middle East with airstrikes reported in Yemen and across Iranian military hubs, while Malaysia tightened entry protocols for Singaporeans.",
+ "motivation": "Mastering legal principles requires patient daily practice. Review how statutory limitations operate in intellectual property and corporate insolvency today; consistent analysis of real-world legal mechanisms will make your CLAT reasoning sharp and instinctive.",
+ "stories": [
+  {
+   "id": "2027-01-02-s1",
+   "headline": "Yemeni Air Force Strikes Houthi Targets in Taiz Amid Renewed Clashes",
+   "category": "Defence",
+   "region": "International",
+   "notes": [
+    "The Yemeni Air Force conducted five aerial bombardments targeting Houthi rebel positions in the Taiz Governorate.",
+    "The military operation comes amid ongoing hostilities in the Yemeni civil conflict that escalated through late 2026.",
+    "Taiz Governorate remains a strategic battleground commanding access to southern maritime routes.",
+    "The Houthi movement, backed by regional actors, controls substantial territory across northern and western Yemen.",
+    "Renewed confrontations disrupt fragile regional truce negotiations and escalate humanitarian concerns across the country."
+   ],
+   "why_it_matters": "Understanding regional armed conflicts and rebel groups in West Asia is essential for international affairs questions in CLAT.",
+   "static_link": "Yemen sits strategically along the Bab-el-Mandeb strait, a crucial global maritime choke point connecting the Red Sea to the Gulf of Aden.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-s2",
+   "headline": "Public Domain Day 2027 Frees Classic 1931 Works and Cultural Icons",
+   "category": "Judiciary",
+   "region": "International",
+   "notes": [
+    "Public Domain Day marks the annual expiration of copyright terms on significant artistic and literary creations.",
+    "Iconic 1931 horror film classics Frankenstein and Dracula have entered the public domain under US copyright provisions.",
+    "Disney's popular character Pluto, in his first named appearance, is now free from copyright restrictions.",
+    "The famous French literary character Babar the Elephant also entered the public domain internationally.",
+    "Once in the public domain, creative works can be adapted, remixed, and performed without royalty payments or creator licenses."
+   ],
+   "why_it_matters": "Intellectual Property Rights and statutory copyright durations are frequently tested in CLAT legal reasoning sections.",
+   "static_link": "In India, copyright in published literary, dramatic, musical, and artistic works lasts for the lifetime of the author plus 60 years under the Copyright Act, 1957.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-s3",
+   "headline": "Chinese Court Declares Evergrande's Flagship Unit Hengda Real Estate Bankrupt",
+   "category": "Economy",
+   "region": "International",
+   "notes": [
+    "An intermediate people's court located in Guangzhou declared Hengda Real Estate Group officially bankrupt.",
+    "Hengda operated as the primary domestic property development engine of the embattled Evergrande Group.",
+    "The court established that the entity had completely failed to meet debt obligations and possessed insufficient assets.",
+    "Evergrande's protracted collapse has exerted severe systemic strain on China's massive domestic real estate sector.",
+    "The ruling triggers formal liquidation procedures to address immense claims by domestic and overseas creditors."
+   ],
+   "why_it_matters": "Insolvency, restructuring frameworks, and corporate default crises are prominent topics in commercial and economic awareness for law aspirants.",
+   "static_link": "In India, corporate insolvency resolution and liquidation processes are governed by the Insolvency and Bankruptcy Code (IBC), 2016.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-s4",
+   "headline": "UK Enforces Generational Tobacco Ban Under Tobacco and Vapes Act 2026",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "The United Kingdom brought into legal force the Tobacco and Vapes Act 2026 to systematically phase out smoking.",
+    "The law strictly prohibits selling combustible tobacco items to any individual born on or after January 1, 2009.",
+    "The phased ban ensures that the legal age to purchase cigarettes will steadily rise by one year each calendar year.",
+    "The statute aims to cultivate the country's first completely smoke-free generation and reduce national healthcare burdens.",
+    "Retailers face severe financial penalties and license cancellations for non-compliance with identity verification rules."
+   ],
+   "why_it_matters": "Statutory bans, public health legislation, and state paternalism are core themes in jurisprudence and constitutional rights evaluation.",
+   "static_link": "Under Article 47 of the Indian Constitution, the State is directed to endeavour to bring about prohibition of the consumption of intoxicating drinks and drugs injurious to health.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-s5",
+   "headline": "Malaysia Ends Travel Card Exemption for Singaporean Citizens at Borders",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Malaysia ended the special exemption previously granted to Singaporean nationals regarding digital entry documentation.",
+    "Singaporean citizens must now submit the Malaysia Digital Arrival Card (MDAC) online before crossing land and sea checkpoints.",
+    "The Malaysia-Singapore border via the Johor Causeway and Second Link is among the busiest land border corridors worldwide.",
+    "The initiative standardizes entry monitoring, border security compliance, and migration databases across all incoming foreign travellers.",
+    "Travellers must fill the mandatory electronic registration prior to border arrival to prevent severe crossing delays."
+   ],
+   "why_it_matters": "Immigration rules and cross-border agreements in the ASEAN region are vital touchpoints for regional cooperation questions in CLAT.",
+   "static_link": "Singapore and Malaysia are founding members of the Association of Southeast Asian Nations (ASEAN), established in 1967.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-s6",
+   "headline": "US and Israel Carry Out Joint Air Raids Targeting Iranian Strategic Sites",
+   "category": "International",
+   "region": "International",
+   "notes": [
+    "Military forces from the United States and Israel resumed joint aerial strikes hitting several locations in Iran.",
+    "Airstrikes reportedly targeted military facilities in Tehran, Mashhad, Ilam, Qazvin, and Marivan.",
+    "The operations mark a critical escalation in the ongoing wider West Asian military confrontation.",
+    "Regional air defence systems were activated across multiple western and northern Iranian provinces.",
+    "The incident raises international alarms regarding critical energy transit lanes and broader regional instability."
+   ],
+   "why_it_matters": "International humanitarian law, sovereignty, and West Asian geopolitics feature extensively in CLAT analytical passages.",
+   "static_link": "Article 2(4) of the UN Charter prohibits member states from the threat or use of force against the territorial integrity or political independence of any state.",
+   "verify": false,
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2"
+   }
+  }
+ ],
+ "gk": [
+  {
+   "fact": "Public Domain Day is celebrated internationally every year on January 1st as copyrights expire.",
+   "type": "Static",
+   "topic": "Intellectual Property",
+   "verify": false
+  },
+  {
+   "fact": "Under the Indian Copyright Act of 1957, copyright in cinematograph films subsists for 60 years from the year of publication.",
+   "type": "Static",
+   "topic": "Indian Judiciary",
+   "verify": false
+  },
+  {
+   "fact": "The UK Tobacco and Vapes Act 2026 creates a generational ban by outlawing sales to anyone born on or after January 1, 2009.",
+   "type": "Dynamic",
+   "topic": "International Law",
+   "verify": false
+  },
+  {
+   "fact": "The Insolvency and Bankruptcy Code (IBC) was enacted by the Indian Parliament in 2016 to consolidate corporate insolvency laws.",
+   "type": "Static",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Evergrande Group was formerly one of the most indebted real estate developers in the world with liabilities surpassing 300 billion dollars.",
+   "type": "Static",
+   "topic": "Economy",
+   "verify": false
+  },
+  {
+   "fact": "Taiz is the third most populous city in Yemen and has witnessed extensive siege conditions during the Yemeni civil war.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Strait of Hormuz connects the Persian Gulf with the Gulf of Oman and handles around a fifth of global petroleum consumption.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "Article 47 of the Indian Constitution lists public health improvement and prohibition of harmful substances as Directive Principles.",
+   "type": "Static",
+   "topic": "Polity",
+   "verify": false
+  },
+  {
+   "fact": "The Johor Causeway links the town of Johor Bahru in Malaysia to Woodlands in Singapore across the Straits of Johor.",
+   "type": "Static",
+   "topic": "Geography",
+   "verify": false
+  },
+  {
+   "fact": "The Berne Convention for the Protection of Literary and Artistic Works is an international treaty adopted in 1886.",
+   "type": "Static",
+   "topic": "International Law",
+   "verify": false
+  }
+ ],
+ "legal": [
+  {
+   "id": "2027-01-02-l1",
+   "question": "Will the legal heirs of the author succeed in their suit against Alex?",
+   "options": [
+    "Yes, because creating a derivative work always requires express prior consent from the author's legal heirs.",
+    "No, because the copyright in the novel has lapsed, placing it in the public domain and freeing it for adaptation without permission.",
+    "Yes, because the legal heirs retain moral and commercial rights over adaptations in perpetuity under common law.",
+    "No, provided Alex donates a fixed statutory percentage of movie profits to the original author's estate."
+   ],
+   "answer": "B",
+   "explanation": "Applying the stated principle, once statutory copyright expires, the work enters the public domain and any person is free to adapt or copy it without obtaining permissions or paying royalties. Therefore, the heirs have no surviving copyright claim.",
+   "title": "Public Domain Works and Intellectual Property Rights",
+   "area": "Intellectual Property Law",
+   "principle": "A creative work enters the public domain upon the expiration of its statutory copyright term. Once a work enters the public domain, any person may copy, distribute, perform, or adapt that work without seeking authorization from or paying royalties to the former copyright holder.",
+   "facts": "A classic horror novel was published in 1930 and its statutory copyright protection expired on January 1, 2027. A modern filmmaker, Alex, creates and releases a direct cinematic adaptation of the novel in February 2027 without taking consent from the deceased author's legal heirs. The heirs file a suit for copyright infringement against Alex demanding profits and an injunction.",
+   "context": "Relates to item 1 regarding Public Domain Day 2027, where landmark creative works such as the 1931 films Frankenstein and Dracula entered the public domain.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-l2",
+   "question": "Can the court declare Zenith Developers bankrupt based on the principle?",
+   "options": [
+    "No, because a court must give a commercial company a ten-year grace period before initiating bankruptcy.",
+    "Yes, because Zenith is unable to pay its currently due debts and its existing liabilities clearly exceed its assets.",
+    "No, because pending construction projects can never be liquidated by a judicial tribunal.",
+    "Yes, but only if every single creditor unanimously files a joint petition requesting the declaration."
+   ],
+   "answer": "B",
+   "explanation": "According to the principle, insolvency is established when an entity cannot pay its debts as they fall due and liabilities exceed realizable assets. Zenith owes immediately overdue debts and its liabilities (600M) exceed assets (200M); future speculative revenue does not negate current insolvency.",
+   "title": "Corporate Insolvency and Liability to Repay Debts",
+   "area": "Commercial Law",
+   "principle": "An entity is legally insolvent when it is demonstrably unable to pay its financial debts as and when they fall due, and its total liabilities exceed the fair market value of its realizable assets. In such cases, an authorized commercial court may declare bankruptcy and freeze debtor operations to protect creditors.",
+   "facts": "Zenith Developers owes 500 million dollars to various banking institutions, with immediate repayments of 50 million dollars overdue. The total realizable assets of Zenith Developers are assessed at 200 million dollars, whereas its total debt liabilities stand at 600 million dollars. Zenith argues in court that bankruptcy cannot be declared because it expects to generate revenue from incomplete building projects within the next decade.",
+   "context": "Reflects item 2 on the Guangzhou court declaring Evergrande subsidiary Hengda Real Estate bankrupt due to severe debt defaults and asset deficits.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  },
+  {
+   "id": "2027-01-02-l3",
+   "question": "Is the statute enacted by Pravinia legally defensible under the principle?",
+   "options": [
+    "No, because the State cannot discriminate between citizens based on their year of birth in commercial transactions.",
+    "Yes, because tobacco is hazardous to health and the State may impose trade restrictions rationally aimed at safeguarding public health.",
+    "No, because commercial freedoms guaranteed under fundamental rights override public health objectives completely.",
+    "Yes, but only if the government compensates every vendor for the reduction in future tobacco sales."
+   ],
+   "answer": "B",
+   "explanation": "Under the principle, the State is empowered to impose reasonable trade restrictions on hazardous goods for public health purposes. Banning tobacco sales to future generations is directly linked to the rational objective of curbing addiction, making it a valid restriction.",
+   "title": "Reasonable Restrictions and State Regulation of Injurious Goods",
+   "area": "Constitutional Law",
+   "principle": "The State may enact laws prohibiting or restricting trade in goods that are hazardous to public health. Such laws are constitutionally valid reasonable restrictions even if they curtail the freedom of business of vendors dealing in such goods, provided the classification bears a rational nexus to the objective of protecting public health.",
+   "facts": "The State of Pravinia passes a statute making it an offence to sell tobacco products to anyone born after the year 2010, aiming to prevent youth nicotine addiction and improve community health. Tobacco vendor Association challenges the statute, claiming it unconstitutionally violates their fundamental right to practice any trade or business and creates arbitrary age classifications.",
+   "context": "Drawn from item 3 concerning the enforcement of the UK Tobacco and Vapes Act 2026, which outlaws cigarette sales to anyone born in 2009 or later.",
+   "source": {
+    "name": "Wikipedia Current events",
+    "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1"
+   }
+  }
+ ],
+ "reading": {
+  "title": "The Smoke-Free Generation: Public Health Triumph or State Overreach?",
+  "passage": [
+   "With the commencement of the new year, the United Kingdom has brought into force the historic Tobacco and Vapes Act, effectively outlawing the sale of tobacco products to anyone born on or after January 1, 2009. By creating an annually rising legal age of sale, the statutory framework ensures that an entire generation will never legally be permitted to purchase cigarettes. Proponents hail this policy as a momentous triumph for preventive public healthcare, capable of drastically curtailing preventable mortality and unburdening strained healthcare infrastructures. However, while the altruistic intent of eradicating tobacco-related disease is commendable, the measure introduces troubling precedents regarding personal liberty, paternalism, and state intrusion into adult agency.",
+   "At the core of the justification lies the undeniable harm caused by nicotine addiction. Tobacco remains a primary contributor to chronic cardiopulmonary illness, cancer, and premature mortality, imposing staggering economic costs on the National Health Service. Unlike recreational substances where consumption can theoretically be moderated without physical dependence, tobacco is engineered to addict its users swiftly and tenaciously. Viewed through the lens of utilitarian ethics, eliminating this public scourge provides immense aggregate utility. Preventing young citizens from taking up smoking protects the collective welfare, liberating individuals from lifelong dependencies contracted during impressionable adolescent years.",
+   "Yet, this legislation marks a philosophical departure from traditional harm reduction toward coercive prohibition. Under this statutory design, two fully grown adults could eventually sit side-by-side in a café, wherein a thirty-five-year-old enjoys the right to buy tobacco, while a thirty-four-year-old is strictly prohibited simply by virtue of birth year. Such age-stratified permanent disenfranchisement creates an untenable constitutional anomaly. It diminishes personal autonomy, presuming that adult citizens lack the rational faculty to assess risk and make self-regarding lifestyle decisions, even detrimental ones. The liberal democratic tradition has long maintained that the state may educate, disincentivise through punitive excise taxation, and regulate public smoking, but outright prohibition of personal consumption overreaches sovereign boundaries.",
+   "Furthermore, the pragmatic enforceability of generational bans remains deeply suspect. History demonstrates that banning deeply entrenched vices seldom eliminates demand; rather, it displaces supply into unregulated black markets dominated by illicit syndicates, evading statutory quality controls and depleting fiscal revenues. If public authorities can decree a perpetual ban on adult consumption of tobacco, the slippery slope toward criminalising ultra-processed sugars, trans-fats, or alcohol cannot be dismissed as fanciful alarmism. Genuine public health progress must emanate from informed persuasion and robust social education, not from infantilising the citizenry through legislative fiat."
+  ],
+  "central_argument": "While intended to eradicate preventable disease, the UK's phased smoking ban infringes upon adult autonomy, sets a perilous precedent of state paternalism, and risks expanding illicit markets.",
+  "arguments_for": [
+   "It permanently breaks the cycle of nicotine addiction and shields younger generations from preventable lethal illnesses.",
+   "It dramatically alleviates long-term economic burdens and capacity constraints on national public healthcare systems.",
+   "Nicotine's severe addictive properties render smoking an involuntary physiological dependency rather than a truly free adult choice."
+  ],
+  "counterpoints": [
+   "It creates an irrational, permanent divide between adult citizens based solely on arbitrary birthdates, eroding fundamental equality.",
+   "It embraces coercive state paternalism by stripping adult individuals of their autonomy to make personal, self-regarding health decisions.",
+   "Prohibition inevitably fosters dangerous black markets and establishes a slippery slope for criminalising other legal consumer goods."
+  ],
+  "tone": "Critical",
+  "key_terms": [
+   "State Paternalism - The policy or practice of governing people by restricting their freedom and responsibilities for their presumed benefit.",
+   "Utilitarian Ethics - A moral philosophy advocating actions that foster happiness or pleasure while preventing harm for the greatest number.",
+   "Adult Agency - The capacity of an adult individual to act independently and make their own self-determined choices.",
+   "Excise Taxation - An indirect tax levied on specific goods or commodities, often used as a pigouvian deterrent against harmful habits.",
+   "Legislative Fiat - An arbitrary or authoritative decree issued through statutory enactments rather than consensus and choice."
+  ],
+  "questions": [
+   {
+    "id": "2027-01-02-r1",
+    "question": "Which of the following best captures the central thesis of the author's argument in the passage?",
+    "options": [
+     "Generational smoking bans are bound to fail completely because nicotine is impossible to ban effectively.",
+     "The generational tobacco ban, despite its health goals, dangerously undermines adult agency and autonomy.",
+     "The United Kingdom's health service will experience fiscal collapse without stringent lifestyle bans.",
+     "Democratic governments possess an unconditional duty to prohibit all commodities that cause physiological addiction."
+    ],
+    "answer": "B",
+    "explanation": "The passage acknowledges the health benefits of eradicating tobacco but primarily argues that coercive prohibition undermines adult autonomy and establishes a concerning precedent."
+   },
+   {
+    "id": "2027-01-02-r2",
+    "question": "Based on the passage, the author's critique of the generational nature of the ban primarily stems from which consideration?",
+    "options": [
+     "It fails to address older smokers who currently utilize the greatest portion of health resources.",
+     "It produces an inequitable permanent disparity in legal rights among adult citizens based on age.",
+     "It completely ignores the commercial viability of international tobacco manufacturers.",
+     "It was passed without sufficient legislative debate in the British parliament."
+    ],
+    "answer": "B",
+    "explanation": "Paragraph 3 explicitly points out that adults of similar maturity will experience unequal rights based entirely on birth year, creating an untenable constitutional and ethical anomaly."
+   },
+   {
+    "id": "2027-01-02-r3",
+    "question": "What is the tone of the author towards the UK's phased prohibition policy?",
+    "options": [
+     "Unreservedly celebratory and optimistic",
+     "Objective and indifferent",
+     "Analytically critical and apprehensive",
+     "Dismissive and derisive"
+    ],
+    "answer": "C",
+    "explanation": "The author systematically examines the policy, appreciates its preventive aims, but critically analyses its legal, ethical, and practical hazards."
+   },
+   {
+    "id": "2027-01-02-r4",
+    "question": "What does the word 'infantilising' most nearly mean in the context of the concluding paragraph?",
+    "options": [
+     "Protecting minors from harmful industrial marketing tactics.",
+     "Treating mature adults as if they are helpless children incapable of independent judgment.",
+     "Promoting early childhood nutrition and pedagogical interventions.",
+     "Encouraging youth participation in civic and democratic movements."
+    ],
+    "answer": "B",
+    "explanation": "In this context, 'infantilising the citizenry' refers to the state denying adults the capacity to make their own choices, treating them as children."
+   },
+   {
+    "id": "2027-01-02-r5",
+    "question": "Which assumption underlies the author's warning regarding a 'slippery slope' in the final paragraph?",
+    "options": [
+     "Governments will inevitably collapse if they attempt to regulate corporate food suppliers.",
+     "The legal principles used to ban tobacco could easily be extended to restrict other unhealthy consumer products.",
+     "Consuming sugar and trans-fats poses an identical immediate addiction threat as nicotine.",
+     "Citizens universally prefer illicit markets over regulated commercial retail outlets."
+    ],
+    "answer": "B",
+    "explanation": "The 'slippery slope' argument assumes that once state paternalism justifies banning a self-regarding harmful substance like tobacco, the same logic can justify banning foods high in sugar or fat."
+   }
+  ]
+ },
+ "vocab": [
+  {
+   "word": "Curtailing",
+   "meaning": "Reducing the quantity or extent of something; imposing restrictions.",
+   "pos": "Verb",
+   "sentence": "The UK enacted generational legislation aimed at drastically curtailing tobacco sales among future adults.",
+   "synonyms": "diminishing, restricting, abridging, truncating",
+   "antonyms": "expanding, augmenting, amplifying, prolonging"
+  },
+  {
+   "word": "Paternalism",
+   "meaning": "The policy of restricting freedom and responsibilities of subordinates or citizens in their supposed best interest.",
+   "pos": "Noun",
+   "sentence": "Critics argue that total prohibition represents state paternalism rather than genuine empowerment of citizens.",
+   "synonyms": "overprotection, authoritarianism, interventionism, tutelage",
+   "antonyms": "libertarianism, autonomy, laissez-faire, self-determination"
+  },
+  {
+   "word": "Scourge",
+   "meaning": "A person or thing that causes great trouble, suffering, or widespread devastation.",
+   "pos": "Noun",
+   "sentence": "Public health advocates viewed smoking as an intolerable societal scourge requiring decisive statutory intervention.",
+   "synonyms": "affliction, plague, curse, blight",
+   "antonyms": "blessing, boon, godsend, benefit"
+  },
+  {
+   "word": "Disenfranchisement",
+   "meaning": "The deprivation of a legal right, privilege, or immunity.",
+   "pos": "Noun",
+   "sentence": "Subjecting only individuals born after a specific date to criminal prohibitions results in selective civic disenfranchisement.",
+   "synonyms": "deprivation, disqualification, alienation, suppression",
+   "antonyms": "enfranchisement, empowerment, entitlement, liberation"
+  },
+  {
+   "word": "Autonomous",
+   "meaning": "Possessing the freedom and moral right to make independent decisions.",
+   "pos": "Adjective",
+   "sentence": "Liberal constitutional frameworks recognize adult individuals as autonomous agents entitled to choose their lifestyle.",
+   "synonyms": "sovereign, self-governing, independent, self-determining",
+   "antonyms": "subjugated, subservient, dependent, constrained"
+  },
+  {
+   "word": "Entrenched",
+   "meaning": "Firmly established and difficult or unlikely to change.",
+   "pos": "Adjective",
+   "sentence": "Banning socially entrenched habits often drives commerce underground rather than eradicating demand.",
+   "synonyms": "ingrained, deep-seated, rooted, indelible",
+   "antonyms": "transient, superficial, ephemeral, fleeting"
+  },
+  {
+   "word": "Syndicates",
+   "meaning": "Groups of individuals or organisations combined to promote some common business or illicit interest.",
+   "pos": "Noun",
+   "sentence": "When legal commerce is banned, illicit smuggling syndicates inevitably emerge to supply the black market.",
+   "synonyms": "cartels, rings, consortiums, conglomerates",
+   "antonyms": "individuals, competitors, rivals, dispersals"
+  },
+  {
+   "word": "Fiat",
+   "meaning": "An arbitrary decree or authoritative command issued by an authority.",
+   "pos": "Noun",
+   "sentence": "Public behavior modified solely by statutory fiat often generates public resistance and non-compliance.",
+   "synonyms": "edict, decree, mandate, injunction",
+   "antonyms": "consensus, plebiscite, agreement, referendum"
+  }
+ ],
+ "practice": [
+  {
+   "id": "2027-01-02-q1",
+   "question": "Under the UK Tobacco and Vapes Act 2026, the retail sale of tobacco products is permanently barred for individuals born in or after which year?",
+   "options": [
+    "2005",
+    "2007",
+    "2009",
+    "2012"
+   ],
+   "answer": "C",
+   "explanation": "The Tobacco and Vapes Act 2026 bans the sale of cigarettes and tobacco products to anyone born on or after January 1, 2009.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-02-q2",
+   "question": "Which primary property development subsidiary of Evergrande Group was officially declared bankrupt by a people's court in Guangzhou?",
+   "options": [
+    "Hengda Real Estate Group",
+    "Country Garden Holdings",
+    "Vanke Property Services",
+    "Sunac China Holdings"
+   ],
+   "answer": "A",
+   "explanation": "An intermediate people's court in Guangzhou declared Hengda Real Estate Group, Evergrande's principal subsidiary, bankrupt due to unpaid debts.",
+   "section": "Current Affairs",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-02-q3",
+   "question": "Under international copyright law conventions, which milestone event is observed annually on January 1 when intellectual property protections lapse?",
+   "options": [
+    "World Intellectual Property Day",
+    "Public Domain Day",
+    "Universal Copyright Observance Day",
+    "Creative Commons Open Day"
+   ],
+   "answer": "B",
+   "explanation": "January 1 is marked internationally as Public Domain Day, the date when copyright protections expire for works from specified historical years.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-02-q4",
+   "question": "Which foreign territory ended the border entry exemption for Singaporean citizens, mandating an online digital arrival card?",
+   "options": [
+    "Indonesia",
+    "Thailand",
+    "Brunei",
+    "Malaysia"
+   ],
+   "answer": "D",
+   "explanation": "Malaysia ended the exemption for Singaporean citizens, requiring them to complete the Malaysia Digital Arrival Card before crossing.",
+   "section": "Current Affairs",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-02-q5",
+   "question": "Under the Indian Copyright Act, 1957, what is the standard term of copyright protection for published literary and artistic works of individual authors?",
+   "options": [
+    "Life of the author plus 60 years",
+    "Life of the author plus 50 years",
+    "Exactly 70 years from first publication",
+    "Exactly 100 years from the date of registration"
+   ],
+   "answer": "A",
+   "explanation": "Section 22 of the Indian Copyright Act, 1957 provides that copyright subsists during the life of the author until 60 years after their death.",
+   "section": "GK",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-02-q6",
+   "question": "Which strategic strait connects the Red Sea to the Gulf of Aden, serving as a critical maritime chokepoint off the coast of Yemen?",
+   "options": [
+    "Strait of Hormuz",
+    "Bab-el-Mandeb Strait",
+    "Strait of Malacca",
+    "Bosphorus Strait"
+   ],
+   "answer": "B",
+   "explanation": "The Bab-el-Mandeb Strait links the Red Sea to the Gulf of Aden, flanking Yemen's western coast and commanding vital shipping routes.",
+   "section": "GK",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-02-q7",
+   "question": "Principle: A corporate entity is an artificial person having separate legal personality distinct from its shareholders.\nFact: Evergrande's subsidiary Hengda is declared bankrupt. Creditors demand Evergrande's directors pay Hengda's debts from personal assets.",
+   "options": [
+    "Directors are personally liable because Hengda is wholly owned by Evergrande.",
+    "Directors are not personally liable as corporate debts belong strictly to the company.",
+    "Evergrande's directors must sell their personal assets to repay all corporate debentures.",
+    "A parent corporation's board is criminally liable whenever a subsidiary goes bankrupt."
+   ],
+   "answer": "B",
+   "explanation": "A company is a separate legal entity with limited liability; directors and shareholders are not personally liable for company debts absent fraud.",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-02-q8",
+   "question": "Principle: Ex post facto laws that criminalise actions retrospectively are unconstitutional.\nFact: A country passes a law on Jan 1, 2027 banning tobacco sales to persons born after 2008. A vendor sold tobacco in 2026 to someone born in 2009.",
+   "options": [
+    "The vendor can be penalised under the new act because smoking is a public nuisance.",
+    "The vendor cannot be prosecuted because the act was lawful when committed in 2026.",
+    "The vendor is liable only if the consumer suffered physical illness from the product.",
+    "The vendor must pay compensation to the state under strict liability principles."
+   ],
+   "answer": "B",
+   "explanation": "An act cannot be punished retroactively if it was entirely legal at the time of its commission (Article 20(1) of the Indian Constitution).",
+   "section": "Legal",
+   "difficulty": "Medium"
+  },
+  {
+   "id": "2027-01-02-q9",
+   "question": "Choose the word that is most nearly SYNONYMOUS with 'perpetual' as used in the context of state prohibitions.",
+   "options": [
+    "Transitory",
+    "Incessant",
+    "Ephemeral",
+    "Contingent"
+   ],
+   "answer": "B",
+   "explanation": "'Perpetual' means never-ending or continuous. 'Incessant' is the closest synonym among the given choices.",
+   "section": "English",
+   "difficulty": "Easy"
+  },
+  {
+   "id": "2027-01-02-q10",
+   "question": "Choose the word that is most nearly ANTONYMOUS to 'altruistic' as used to describe legislative intent.",
+   "options": [
+    "Benevolent",
+    "Philanthropic",
+    "Self-seeking",
+    "Magnanimous"
+   ],
+   "answer": "C",
+   "explanation": "'Altruistic' means showing selfless concern for the well-being of others. Its antonym is 'self-seeking' or selfish.",
+   "section": "English",
+   "difficulty": "Easy"
+  }
+ ],
+ "press": [
+  {
+   "source": "The Hindu",
+   "title": "Deadly slide: On the avalanches in Kashmir",
+   "url": "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Confront the bully: On the U.S. attack on Cuba",
+   "url": "https://www.thehindu.com/opinion/editorial/confront-the-bully-on-the-us-attack-on-cuba/article71880508.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "A test of transparency: on the Delimitation Commission",
+   "url": "https://www.thehindu.com/opinion/editorial/a-test-of-transparency-on-the-delimitation-commission/article71876716.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Inadequate signals: on industrial production data for November 2026",
+   "url": "https://www.thehindu.com/opinion/editorial/inadequate-signals-on-industrial-production-data-for-november-2026/article71876735.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Karnataka gets new Chief Justice",
+   "url": "https://www.thehindu.com/news/national/karnataka/karnataka-gets-new-chief-justice/article71881192.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "J&K avalanche updates on January 1, 2027: Death toll rises to 72; J&K CM says inquiry ordered into delay in mitigation works",
+   "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+   "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece"
+  },
+  {
+   "source": "The Hindu",
+   "title": "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+   "url": "https://www.thehindu.com/news/national/sbi-data-theft-case-maharashtra-cyber-arrests-20-year-old-polytechnic-student-from-madhya-pradesh/article71880729.ece"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Did Iran supply Cuba with drones? What we know about US claims",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+   "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss"
+  },
+  {
+   "source": "Al Jazeera",
+   "title": "Cuba relying on China to develop drones, US intel assessment claims",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+  },
+  {
+   "source": "Reuters",
+   "title": "India's Maruti Suzuki says dealer inventory at just one day amid fire incident at supplier",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdWRmMk82QU5aOUdmYndvbnRGREtmTU55R0s2RUFQOEs0bHo4MjBHQy1VaVZwaDR0LTF0UHV4d0JMOU1SWnJrQXdZcHl6elQxeGJPNkRFQWN4Y3R2dUZ2bzVfQTNBSGI1bUllVnV2UjlIOGswLXJhTUZFRTdwSk1MbDM1X3FIcmlkdEZCOVpFcDh5dEpJaWdVdkNncDNZYk5RMkl3ZjFEcHlEVG1NWEpiTnpBSHBwOWV2SXpwSjI2M00?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India RBI receives $166.88 billion under concessional forex swap schemes",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPa0VBbGJUREVNbjM1NXlYbGtGSnV3VFpLTzhWc2ZtZHY3QUdLMjQ5LVpQUkRJb1JkMk9ZanNObWlOZ3FORDRHQ3ZNZnNGZ3EtX3lxWFdyN2N4MTBrYTdfUDVHREZNUlFqUlFmXzQzTTVpS3lPRkx0WWV0eFlzU082aWtNcDNhQzgwS21sTTVWWWUtM2QwUmozNmtnMW9pdEExSldCSndPQXA3SHZ3bFpWWDN4Y01mdW1EUGc?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "World welcomes 2027 with fireworks and hopes for peace",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "India cuts windfall tax on diesel exports to zero",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5"
+  },
+  {
+   "source": "Reuters",
+   "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5"
+  }
+ ],
+ "source_titles": [
+  "The Yemeni Air Force launches five airstrikes on the Houthis in the Taiz Governorate, Yemen.",
+  "Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+  "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+  "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
+  "The exemption of Singaporean citizens from the Malaysia Digital Arrival Card ends, requiring them to fill out an online form before crossing the Malaysia–Singapore border.",
+  "The United States and Israel resume aerial offensives against Iran, launching strikes on Mashhad, Tehran, Ilam, Qazvin, and Marivan."
+ ]
+}
